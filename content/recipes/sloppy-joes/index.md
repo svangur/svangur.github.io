@@ -9,6 +9,9 @@ cookTime: 15
 servings: 5
 nutrition:
   calories: 589
+  protein: 30
+  fat: 23
+  sodium: 869
 tags: [dinner]
 cover:
   image: sloppy-joes.jpg
@@ -31,12 +34,7 @@ ingredients:
 
 ## Instructions
 
-
-> [!tip] Tips, tricks & ideas
-# Mise en place
-
-
-   ![Sloppy Joes](sloppy-joes-step3.jpg)
+![Sloppy Joes](sloppy-joes-step3.jpg)
 
 
    ![Sloppy Joes](sloppy-joes-step4.jpg)

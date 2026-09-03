@@ -18,8 +18,5 @@ ingredients:
 
 ## Instructions
 
-
-> [!tip] Tips, tricks & ideas
-
 1) Top leftover soup with parsley and parmesan
 2) Serve with grilled cheese sandwich

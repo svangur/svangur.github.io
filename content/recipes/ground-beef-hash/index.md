@@ -9,6 +9,9 @@ cookTime: 15
 servings: 3
 nutrition:
   calories: 1202
+  protein: 78
+  fat: 72
+  sodium: 244
 tags: [dinner]
 cover:
   image: ground-beef-hash.jpg
@@ -27,9 +30,6 @@ ingredients:
 ---
 
 ## Instructions
-
-
-> [!tip] Tips, tricks & ideas
 
 1)  Potatoes Steikur kjúklingur með ofn kartöflum og pönnu sósu#Kartöflur
 2)  When potatoes are in the oven fry the ground beef and onions.
