@@ -119,6 +119,13 @@ seconds" in a step gives it a timer button. The longest time in the step wins.
 `[Pico de Gallo]({{< relref "/recipes/pico-de-gallo" >}})`, which stops the
 build if the recipe does not exist.
 
+## Recipes from HQ
+
+Recipes can also come from the family's app, in two languages and with amounts
+as numbers. They have `origin: hq` at the top. Change those in HQ, not here. The
+format and the rules are in [docs/hq-recipes.md](docs/hq-recipes.md). A recipe
+written by hand can use the same fields, without the `origin` line.
+
 ## The front page
 
 - **Mood buttons** are listed in `hugo.toml` under `params.moods`. Most of them
@@ -165,7 +172,10 @@ unless Raggi says otherwise.
 | `layouts/_partials/functions/plate.html` | Cuts the plate out of the cover |
 | `layouts/_partials/functions/ingredient.html` | Splits an ingredient line |
 | `layouts/_markup/render-image.html` | Resizes photos in the text |
+| `layouts/_partials/functions/text.html` | Shows a text in one or both languages |
+| `layouts/_partials/functions/check-hq.html` | Checks recipes from HQ |
 | `layouts/term.html` | Old tag pages, sent to the front page |
 | `assets/css/site.css` | All styles, also for print |
 | `assets/js/` | `site.js` theme button, `home.js` front page, `recipe.js` recipe page |
 | `data/mealplan.yaml` | The weekly plan |
+| `data/units.yaml` | Units in both languages |

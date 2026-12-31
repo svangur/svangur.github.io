@@ -1,8 +1,2 @@
-{{- /* Photos in a recipe body: served as 720/1440px variants, so full-size
-phone photos never ship as they are. ![alt](img.jpg "caption") adds a caption.
-A photo that does not exist fails the build. */ -}}
-{{- $img := .PageInner.Resources.Get (strings.TrimPrefix "./" .Destination) -}}
-{{- if not $img }}{{ errorf "photo %q not found (%s)" .Destination .PageInner.File.Path }}{{ else }}
-{{- $s := $img.Resize (printf "%dx webp q76" (int (math.Min 720 $img.Width))) }}{{ $l := $img.Resize (printf "%dx webp q76" (int (math.Min 1440 $img.Width))) -}}
-<figure class="photo"><a href="{{ $l.RelPermalink }}" target="_blank" aria-label="Open the photo"><img src="{{ $s.RelPermalink }}" srcset="{{ $s.RelPermalink }} {{ $s.Width }}w, {{ $l.RelPermalink }} {{ $l.Width }}w" sizes="(min-width:860px) 320px, 92vw" width="{{ $s.Width }}" height="{{ $s.Height }}" alt="{{ .Text }}" loading="lazy"></a>{{ with .Title }}<figcaption>{{ . }}</figcaption>{{ end }}</figure>
-{{- end -}}
+{{- /* ![alt](img.jpg "caption") in a recipe body. */ -}}
+{{- partial "photo.html" (dict "page" .PageInner "src" .Destination "alt" .Text "caption" .Title) -}}

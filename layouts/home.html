@@ -1,19 +1,19 @@
 {{- define "main" }}
 {{- /* Finished recipes with a plate first, then the rest by how much is there. */}}
-{{- $scored := slice }}{{ $feat := slice }}
+{{- $scored := slice }}{{ $feat := slice }}{{ $both := false }}
 {{- range where site.RegularPages "Section" "recipes" }}
-  {{- $steps := in .RawContent "## Instructions" }}{{ $total := partial "functions/total.html" . }}
+  {{- $steps := or (in .RawContent "## Instructions") (ne .Params.steps nil) }}{{ $title := partial "functions/title.html" . }}{{ if reflect.IsMap $title }}{{ if and $title.en $title.is }}{{ $both = true }}{{ end }}{{ end }}{{ $total := partial "functions/total.html" . }}
   {{- $s := 0 }}{{ if $steps }}{{ $s = add $s 4 }}{{ end }}{{ if .Params.cover.plate }}{{ $s = add $s 2 }}{{ else if .Params.cover.image }}{{ $s = add $s 1 }}{{ end }}{{ if .Params.ingredients }}{{ $s = add $s 2 }}{{ end }}
-  {{- $scored = $scored | append (dict "p" . "s" $s "t" $total "steps" $steps "title" .Title) }}
+  {{- $scored = $scored | append (dict "p" . "s" $s "t" $total "steps" $steps "title" (partial "functions/plain.html" $title)) }}
   {{- if and $steps .Params.cover.plate .Params.nutrition $total }}
     {{- $pl := partialCached "functions/plate.html" . .RelPermalink }}
-    {{- $feat = $feat | append (dict "u" .RelPermalink "t" .Title "m" $total "k" .Params.nutrition.calories "s" $pl.src "ss" $pl.srcset "r" $pl.ratio) }}
+    {{- $feat = $feat | append (dict "u" .RelPermalink "t" (partial "functions/text.html" $title) "a" (partial "functions/plain.html" $title) "m" $total "k" .Params.nutrition.calories "s" $pl.src "ss" $pl.srcset "r" $pl.ratio) }}
   {{- end }}
 {{- end }}
 {{- $scored = sort (sort $scored "title") "s" "desc" }}
 <main>
 <section class="hi">
-  <header><a class="logo" href="{{ .RelPermalink }}"><img src="{{ "burger.svg" | relURL }}" alt="" width="34" height="34"><span>Svangur</span></a>{{ partial "theme_toggle.html" . }}</header>
+  <header><a class="logo" href="{{ .RelPermalink }}"><img src="{{ "burger.svg" | relURL }}" alt="" width="34" height="34"><span>Svangur</span></a><span class="tools">{{ if $both }}{{ partial "lang_toggle.html" . }}{{ end }}{{ partial "theme_toggle.html" . }}</span></header>
   <div class="hig">
     <div>
       <h1>Hungry?</h1>
@@ -45,9 +45,9 @@
   <p id="none" hidden>Nothing matches that. Try an ingredient instead.</p>
   <div class="plates" id="plates">
   {{- range $scored }}{{ $p := .p }}
-    <a class="pcard" href="{{ $p.RelPermalink }}" data-k="{{ delimit ($p.Params.tags | default slice) " " }}" data-m="{{ .t }}" data-p="{{ $p.Params.nutrition.protein | default 0 }}" data-s="{{ $p.Title }} | {{ $p.File.ContentBaseName }} | {{ delimit (partial "functions/flat-ingredients.html" $p) " | " }}">
+    <a class="pcard" href="{{ $p.RelPermalink }}" data-k="{{ delimit ($p.Params.tags | default slice) " " }}" data-m="{{ .t }}" data-p="{{ $p.Params.nutrition.protein | default 0 }}" data-s="{{ partial "functions/words.html" (partial "functions/title.html" $p) }} | {{ $p.File.ContentBaseName }}{{ range partial "functions/flat-ingredients.html" $p }} | {{ .words }}{{ end }}">
       {{- partial "plate.html" (dict "page" $p "sizes" "(min-width:860px) 260px, 45vw") }}
-      <h3>{{ $p.Title }}</h3>
+      <h3>{{ partial "functions/text.html" (partial "functions/title.html" $p) }}</h3>
       <p>{{ if $p.Draft }}Draft{{ else if .t }}{{ .t }} min{{ else if .steps }}Time not noted{{ else if $p.Params.ingredients }}Ingredients only{{ else if $p.Params.source }}Saved to try{{ else }}Not written down yet{{ end }}</p>
     </a>
   {{- end }}

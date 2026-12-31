@@ -1,7 +1,8 @@
 {{- /* args: page, sizes, eager */ -}}
+{{- $title := partial "functions/plain.html" (partial "functions/title.html" .page) -}}
 {{- $p := partialCached "functions/plate.html" .page .page.RelPermalink -}}
 {{- if $p -}}
-<span class="plate{{ if not $p.crop }} flat{{ end }}" style="aspect-ratio:{{ printf "%.3f" $p.ratio }}"><img src="{{ $p.src }}" srcset="{{ $p.srcset }}" sizes="{{ .sizes }}" alt="{{ if .eager }}{{ .page.Title }}{{ end }}"{{ if not .eager }} loading="lazy"{{ end }}></span>
+<span class="plate{{ if not $p.crop }} flat{{ end }}" style="aspect-ratio:{{ printf "%.3f" $p.ratio }}"><img src="{{ $p.src }}" srcset="{{ $p.srcset }}" sizes="{{ .sizes }}" alt="{{ if .eager }}{{ $title }}{{ end }}"{{ if not .eager }} loading="lazy"{{ end }}></span>
 {{- else -}}
-<span class="plate empty" aria-hidden="true"><b>{{ substr .page.Title 0 1 }}</b></span>
+<span class="plate empty" aria-hidden="true"><b>{{ substr $title 0 1 }}</b></span>
 {{- end -}}

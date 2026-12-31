@@ -1,0 +1,8 @@
+{{- /* 1.5 becomes "1½". Grams, kilos and millilitres keep their decimals. */ -}}
+{{- $x := float .amount }}{{ $w := int (math.Floor $x) }}{{ $r := sub $x $w }}{{ $f := "" -}}
+{{- if not (in (slice "g" "kg" "ml") .unit) -}}
+  {{- range $sign, $v := dict "¼" 0.25 "⅓" 0.3333 "½" 0.5 "⅔" 0.6667 "¾" 0.75 }}{{ if lt (math.Abs (sub $r $v)) 0.01 }}{{ $f = $sign }}{{ end }}{{ end -}}
+{{- end -}}
+{{- $out := string (div (math.Round (mul $x 100)) 100.0) -}}
+{{- if $f }}{{ $out = printf "%s%s" (cond (gt $w 0) (string $w) "") $f }}{{ end -}}
+{{- return $out -}}

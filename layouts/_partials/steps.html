@@ -1,0 +1,6 @@
+{{- /* Steps written as a list in the front matter, see docs/hq-recipes.md. */ -}}
+<ol>
+{{- range $i, $s := .Params.steps }}
+<li><p>{{ partial "functions/text.html" $s.text }}</p>{{ with $s.photo }}{{ partial "photo.html" (dict "page" $ "src" . "alt" (printf "Step %d" (add $i 1))) }}{{ end }}</li>
+{{- end }}
+</ol>

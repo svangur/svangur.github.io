@@ -3,15 +3,15 @@ the recipe as a rich result (photo, cook time, calories) in search. */ -}}
 {{- $schema := dict
   "@context" "https://schema.org"
   "@type" "Recipe"
-  "name" .Title
+  "name" (partial "functions/plain.html" (partial "functions/title.html" .))
   "datePublished" (.Date.Format "2006-01-02")
 }}
-{{- with .Description }}{{ $schema = merge $schema (dict "description" .) }}{{ end }}
+{{- with partial "functions/plain.html" (.Params.about | default .Description) }}{{ $schema = merge $schema (dict "description" .) }}{{ end }}
 {{- with site.Params.author }}{{ $schema = merge $schema (dict "author" (dict "@type" "Person" "name" .)) }}{{ end }}
 {{- with .Params.prepTime }}{{ $schema = merge $schema (dict "prepTime" (printf "PT%dM" (int .))) }}{{ end }}
 {{- with .Params.cookTime }}{{ $schema = merge $schema (dict "cookTime" (printf "PT%dM" (int .))) }}{{ end }}
-{{- if and .Params.prepTime .Params.cookTime }}
-{{- $schema = merge $schema (dict "totalTime" (printf "PT%dM" (add (int .Params.prepTime) (int .Params.cookTime)))) }}
+{{- if or .Params.totalTime (and .Params.prepTime .Params.cookTime) }}
+{{- $schema = merge $schema (dict "totalTime" (printf "PT%dM" (partial "functions/total.html" .))) }}
 {{- end }}
 {{- with .Params.servings }}{{ $schema = merge $schema (dict "recipeYield" (printf "%v servings" .)) }}{{ end }}
 {{- $n := .Params.nutrition | default dict }}
@@ -25,7 +25,10 @@ the recipe as a rich result (photo, cook time, calories) in search. */ -}}
 {{- with $n.sodium }}{{ $nut = merge $nut (dict "sodiumContent" (printf "%v mg" .)) }}{{ end }}
 {{- if gt (len $nut) 1 }}{{ $schema = merge $schema (dict "nutrition" $nut) }}{{ end }}
 {{- with .Params.tags }}{{ $schema = merge $schema (dict "keywords" (delimit . ", ")) }}{{ end }}
-{{- with (partial "functions/flat-ingredients.html" .) }}{{ $schema = merge $schema (dict "recipeIngredient" .) }}{{ end }}
+{{- $lines := slice }}{{ range partial "functions/flat-ingredients.html" . }}{{ $lines = $lines | append .line }}{{ end }}
+{{- with $lines }}{{ $schema = merge $schema (dict "recipeIngredient" .) }}{{ end }}
 {{- with .Params.cover.image }}{{ with $.Resources.Get . }}{{ $schema = merge $schema (dict "image" (.Resize "1200x q75").Permalink) }}{{ end }}{{ end }}
+{{- $steps := slice }}{{ range .Params.steps }}{{ $steps = $steps | append (partial "functions/plain.html" .text) }}{{ end }}
+{{- with $steps }}{{ $schema = merge $schema (dict "recipeInstructions" .) }}{{ end }}
 {{- with .Plain }}{{ $schema = merge $schema (dict "recipeInstructions" (. | htmlUnescape | chomp)) }}{{ end }}
 <script type="application/ld+json">{{ $schema | jsonify | safeJS }}</script>

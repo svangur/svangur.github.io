@@ -1,0 +1,16 @@
+# Units for ingredients that are written as {amount, unit, name}. The keys are
+# the same as in HQ. An empty name shows only the number, such as "2 onions".
+g: { en: g, is: g }
+kg: { en: kg, is: kg }
+ml: { en: ml, is: ml }
+dl: { en: dl, is: dl }
+l: { en: l, is: l }
+tsp: { en: tsp, is: tsk }
+tbsp: { en: tbsp, is: msk }
+piece: { en: "", is: "" }
+clove: { en: clove, en_many: cloves, is: rif }
+slice: { en: slice, en_many: slices, is: sneið, is_many: sneiðar }
+bunch: { en: bunch, en_many: bunches, is: búnt }
+can: { en: can, en_many: cans, is: dós, is_many: dósir }
+package: { en: package, en_many: packages, is: pakki, is_many: pakkar }
+pinch: { en: pinch, en_many: pinches, is: klípa, is_many: klípur }

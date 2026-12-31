@@ -1,13 +1,13 @@
-{{- /* Accepts a flat list of strings or a list of {name, items}. */ -}}
+{{- /* Accepts a flat list of ingredients or a list of {name, items}. */ -}}
 {{- $groups := slice -}}
-{{- with .Params.ingredients }}{{ if reflect.IsMap (index . 0) }}{{ $groups = . }}{{ else }}{{ $groups = slice (dict "name" "" "items" .) }}{{ end }}{{ end -}}
+{{- with .Params.ingredients }}{{ $first := index . 0 }}{{ if and (reflect.IsMap $first) (isset $first "items") }}{{ $groups = . }}{{ else }}{{ $groups = slice (dict "name" "" "items" .) }}{{ end }}{{ end -}}
 {{- $id := 0 -}}
 {{- range $groups }}
 <section class="group">
-  {{- with .name }}<h3>{{ . }}</h3>{{ end }}
+  {{- with .name }}<h3>{{ partial "functions/text.html" . }}</h3>{{ end }}
   <ul>
   {{- range .items }}{{ $i := partial "functions/ingredient.html" . }}{{ $id = add $id 1 }}
-    <li><label class="ing"><input type="checkbox" data-tick="{{ $id }}"><span class="box">{{ partial "icon.html" "check" }}</span><span class="nm">{{ $i.name }}</span><span class="am">{{ with $i.q }}<b><span data-q="{{ . }}"{{ with $i.unit }} data-u="{{ . }}"{{ end }}>{{ . }}</span>{{ with $i.unit }} {{ . }}{{ end }}</b>{{ end }}{{ with $i.hint }}<small data-hint="{{ . }}">{{ . }}</small>{{ end }}</span></label></li>
+    <li><label class="ing"><input type="checkbox" data-tick="{{ $id }}"><span class="box">{{ partial "icon.html" "check" }}</span><span class="nm">{{ partial "functions/text.html" $i.name }}</span><span class="am">{{ with $i.q }}<b><span data-q="{{ . }}"{{ with $i.unit }} data-u="{{ . }}"{{ end }}>{{ . }}</span>{{ if $i.label }}{{ range $l := slice "en" "is" }}{{ with index $i.label $l }}{{ $many := index $i.label (printf "%s_many" $l) | default . }} <span lang="{{ $l }}" data-sg="{{ . }}" data-pl="{{ $many }}">{{ cond $i.many $many . }}</span>{{ end }}{{ end }}{{ else }}{{ with $i.unit }} {{ . }}{{ end }}{{ end }}</b>{{ end }}{{ with $i.hint }}<small data-hint="{{ . }}">{{ . }}</small>{{ end }}{{ with $i.note }}<small>{{ partial "functions/text.html" . }}</small>{{ end }}</span></label></li>
   {{- end }}
   </ul>
 </section>

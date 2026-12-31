@@ -4,6 +4,10 @@
 [data-theme=dark]{--bg:#1f2430;--card:#262c3a;--ink:#f0ede1;--text:#cccac2;--mute:#9aa4b5;--line:#343b4c;--soft:#2b3242;--acc:#ffcc66;--acctx:#ffcc66;--top:#262c3a;--topink:#ffcc66;--topsub:#e8e5d9;--chip:#ffcc66;--chipink:#1f2430;--field:#1f2430;color-scheme:dark}
 *{box-sizing:border-box}
 [hidden]{display:none!important}
+/* Texts in both languages: only the picked one shows. */
+[data-lang=is] body [lang=en],:root:not([data-lang=is]) body [lang=is]{display:none}
+.tools{display:flex}
+.lang{font-weight:700;font-size:16px}
 html{-webkit-text-size-adjust:100%;background:var(--bg);scrollbar-gutter:stable}
 body{margin:0;background:var(--bg);color:var(--text);font:16px/1.5 'Bricolage Grotesque',system-ui,-apple-system,'Segoe UI',sans-serif;overflow-wrap:break-word}
 h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0;padding:0}

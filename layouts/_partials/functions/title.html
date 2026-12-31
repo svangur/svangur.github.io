@@ -1,0 +1,3 @@
+{{- /* What a recipe is called: name in two languages, or else the plain title. */ -}}
+{{- $out := .Params.name | default .Title -}}
+{{- return $out -}}

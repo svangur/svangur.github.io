@@ -1,0 +1,4 @@
+{{- /* A text in one language, English first, for places that can't hold two. */ -}}
+{{- $out := . | default "" -}}
+{{- if reflect.IsMap . }}{{ $out = or .en .is "" }}{{ end -}}
+{{- return $out -}}

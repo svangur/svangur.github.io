@@ -12,7 +12,7 @@ build. Today is marked in the browser, so it stays right between builds. */ -}}
 {{- range $n, $d := slice "sunday" "monday" "tuesday" "wednesday" "thursday" "friday" "saturday" }}
   {{- with index $plan $d }}
     {{- with site.GetPage (printf "/recipes/%s" .) }}
-  <a data-dow="{{ $n }}" style="order:{{ mod (add $n 6) 7 }}" href="{{ .RelPermalink }}">{{ partial "plate.html" (dict "page" . "sizes" "64px") }}<span><small>{{ title $d }}</small><b>{{ .Title }}</b></span></a>
+  <a data-dow="{{ $n }}" style="order:{{ mod (add $n 6) 7 }}" href="{{ .RelPermalink }}">{{ partial "plate.html" (dict "page" . "sizes" "64px") }}<span><small>{{ title $d }}</small><b>{{ partial "functions/text.html" (partial "functions/title.html" .) }}</b></span></a>
     {{- else }}{{ errorf "meal plan: no recipe found for %q (data/mealplan.yaml)" . }}{{ end }}
   {{- end }}
 {{- end }}

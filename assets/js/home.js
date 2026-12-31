@@ -78,8 +78,8 @@
     if (!bag.length) { bag = feats.slice().sort(function () { return Math.random() - .5; }); if (bag[bag.length - 1] === now) bag.unshift(bag.pop()); }
     var f = now = bag.pop(), a = $('feat'), img = a.querySelector('img');
     a.href = f.u; a.firstChild.style.aspectRatio = f.r;
-    img.srcset = f.ss; img.src = f.s; img.alt = f.t;
-    stage.querySelector('.stcap b').textContent = f.t;
+    img.srcset = f.ss; img.src = f.s; img.alt = f.a;
+    stage.querySelector('.stcap b').innerHTML = f.t;
     stage.querySelector('.stcap b+span').textContent = f.m + ' min, ' + f.k + ' kcal';
     stage.classList.remove('go'); void stage.offsetWidth; stage.classList.add('go');
   }

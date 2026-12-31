@@ -1,0 +1,4 @@
+{{- /* A text in every language it has, for the search. */ -}}
+{{- $out := . | default "" -}}
+{{- if reflect.IsMap . }}{{ $out = strings.TrimSpace (printf "%s %s" (.en | default "") (.is | default "")) }}{{ end -}}
+{{- return $out -}}

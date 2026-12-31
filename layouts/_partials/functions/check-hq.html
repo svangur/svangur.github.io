@@ -1,0 +1,10 @@
+{{- /* Stops the build when a recipe from HQ is not as docs/hq-recipes.md says. */ -}}
+{{- $p := . }}{{ $id := .File.ContentBaseName -}}
+{{- if not (findRE `^[a-z0-9]+(-[a-z0-9]+)*$` $id) }}{{ errorf "%s: the folder name may only have a-z, 0-9 and hyphens" .File.Path }}{{ end -}}
+{{- if not (partial "functions/plain.html" .Params.name) }}{{ errorf "%s: the name is missing" .File.Path }}{{ end -}}
+{{- with .RawContent }}{{ if strings.TrimSpace . }}{{ errorf "%s: a recipe from HQ has no text below the front matter" $p.File.Path }}{{ end }}{{ end -}}
+{{- range .Resources.ByType "image" -}}
+  {{- if ne .MediaType.SubType "jpeg" }}{{ errorf "%s: %s is not a JPEG" $p.File.Path .Name }}{{ end -}}
+  {{- with .Meta }}{{ if or .Lat .Long }}{{ errorf "%s: a photo says where it was taken. Remove its metadata" $p.File.Path }}{{ end }}{{ end -}}
+{{- end -}}
+{{- return true -}}

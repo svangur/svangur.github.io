@@ -1,0 +1,14 @@
+{{- /* A text for the page. A plain string is escaped. {en: "...", is: "..."}
+gives both, and the CSS shows the one that was picked with the EN/IS button.
+With only one language, that one is always shown. */ -}}
+{{- $out := "" -}}
+{{- if reflect.IsMap . -}}
+  {{- if and .en .is (ne .en .is) -}}
+    {{- $out = printf `<span lang="en">%s</span><span lang="is">%s</span>` (htmlEscape .en) (htmlEscape .is) -}}
+  {{- else -}}
+    {{- $out = htmlEscape (or .en .is "") -}}
+  {{- end -}}
+{{- else -}}
+  {{- $out = htmlEscape (. | default "") -}}
+{{- end -}}
+{{- return (safeHTML (replace $out "\n" "<br>")) -}}

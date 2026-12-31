@@ -15,6 +15,12 @@ disableKinds = ['rss', 'sitemap']
 [cascade.build]
 publishResources = false
 
+# Read where a photo was taken, so the build can refuse one from HQ that says it
+# (layouts/_partials/functions/check-hq.html).
+[imaging.meta]
+fields = ['**']
+sources = ['exif', 'xmp']
+
 [markup.goldmark.parser]
 # Lets the image render hook emit <figure> without an invalid wrapping <p>.
 wrapStandAloneImageWithinParagraph = false

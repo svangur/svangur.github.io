@@ -32,6 +32,7 @@
     $$('[data-q]', document).forEach(function (e) { e.textContent = same ? e.dataset.q : scale(e.dataset.q, /^(g|ml)$/.test(e.dataset.u)); });
     // "100 g á mann", "12%" and "6/9" stay the same however many you cook for.
     $$('[data-hint]', document).forEach(function (e) { var h = e.dataset.hint; e.textContent = same || /mann|person|%|\d\d\/\d\d/.test(h) ? h : scale(h, /^\d+ (g|ml)$/.test(h), true); });
+    $$('[data-sg]', document).forEach(function (e) { var q = $('[data-q]', e.parentNode); e.textContent = parse(q.dataset.q) * sv / base > 1 ? e.dataset.pl : e.dataset.sg; });
     $$('[data-svn]', document).forEach(function (e) { e.textContent = show(sv); });
     $$('[data-svw]').forEach(function (e) { e.textContent = sv === 1 ? 'serving' : 'servings'; });
     $$('[data-sv="-1"]').forEach(function (b) { b.disabled = sv <= 1 && base > 1 || sv <= .5; });

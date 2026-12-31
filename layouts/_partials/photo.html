@@ -1,0 +1,8 @@
+{{- /* args: page, src, alt, caption. A photo in the steps, served as 720/1440px
+variants, so full-size phone photos never ship as they are. A photo that does
+not exist fails the build. */ -}}
+{{- $img := .page.Resources.Get (strings.TrimPrefix "./" .src) -}}
+{{- if not $img }}{{ errorf "photo %q not found (%s)" .src .page.File.Path }}{{ else }}
+{{- $s := $img.Resize (printf "%dx webp q76" (int (math.Min 720 $img.Width))) }}{{ $l := $img.Resize (printf "%dx webp q76" (int (math.Min 1440 $img.Width))) -}}
+<figure class="photo"><a href="{{ $l.RelPermalink }}" target="_blank" aria-label="Open the photo"><img src="{{ $s.RelPermalink }}" srcset="{{ $s.RelPermalink }} {{ $s.Width }}w, {{ $l.RelPermalink }} {{ $l.Width }}w" sizes="(min-width:860px) 320px, 92vw" width="{{ $s.Width }}" height="{{ $s.Height }}" alt="{{ .alt }}" loading="lazy"></a>{{ with .caption }}<figcaption>{{ . }}</figcaption>{{ end }}</figure>
+{{- end -}}

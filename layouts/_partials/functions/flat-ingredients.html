@@ -1,6 +1,6 @@
-{{- /* Ingredients as a flat list of strings, from the plain or grouped form. */ -}}
+{{- /* Every ingredient, read by functions/ingredient.html, without the groups. */ -}}
 {{- $flat := slice -}}
 {{- range .Params.ingredients -}}
-  {{- if reflect.IsMap . }}{{ range .items }}{{ $flat = $flat | append . }}{{ end }}{{ else }}{{ $flat = $flat | append . }}{{ end -}}
+  {{- if and (reflect.IsMap .) (isset . "items") }}{{ range .items }}{{ $flat = $flat | append (partial "functions/ingredient.html" .) }}{{ end }}{{ else }}{{ $flat = $flat | append (partial "functions/ingredient.html" .) }}{{ end -}}
 {{- end -}}
 {{- return $flat -}}
