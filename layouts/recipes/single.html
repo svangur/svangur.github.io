@@ -21,6 +21,7 @@
   <div class="rg">
     <div>
       <h1>{{ partial "functions/text.html" (partial "functions/title.html" .) }}</h1>
+      {{- partial "versions.html" . }}
       {{- with .Description }}<p class="sub">{{ partial "functions/text.html" . }}</p>{{ end }}
       {{- if or $total $n.calories $n.protein }}
       <div class="facts">
@@ -76,7 +77,7 @@
 {{- if $steps }}
 <div class="dock" hidden><button class="cta" type="button" data-cook>{{ partial "icon.html" "play" }}Start cooking</button></div>
 <dialog class="cook" id="cook" aria-label="Cooking view">
-  <header class="ctop"><button class="icon" type="button" data-close aria-label="Close cooking view">{{ partial "icon.html" "x" }}</button><span class="ctitle">{{ partial "functions/text.html" (partial "functions/title.html" .) }}</span>{{ if .Params.ingredients }}<button class="cing" type="button" data-drawer aria-expanded="false">{{ partial "icon.html" "list" }}<span>Ingredients</span></button>{{ end }}</header>
+  <header class="ctop"><button class="icon" type="button" data-close aria-label="Close cooking view">{{ partial "icon.html" "x" }}</button><span class="ctitle">{{ partial "functions/text.html" (partial "functions/title.html" .) }}{{ with .Params.version }} · {{ partial "functions/text.html" .label }}{{ end }}</span>{{ if .Params.ingredients }}<button class="cing" type="button" data-drawer aria-expanded="false">{{ partial "icon.html" "list" }}<span>Ingredients</span></button>{{ end }}</header>
   <div class="dots"></div>
   <div class="chips" aria-live="polite"></div>
   <div class="cmain"><div class="cimgs"></div><div class="ctext"><span class="csec"></span><p></p><button class="timer" type="button">{{ partial "icon.html" "clock" }}<span></span></button></div></div>

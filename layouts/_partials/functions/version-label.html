@@ -1,0 +1,2 @@
+{{- $out := dict "en" "Original" "is" "Upprunaleg" }}{{ with .Params.version }}{{ $out = .label }}{{ end -}}
+{{- return $out -}}

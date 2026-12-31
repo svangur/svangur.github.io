@@ -88,8 +88,11 @@ svg{flex:none}
 .rh .sub{font-size:20px;margin-top:18px;font-weight:500;line-height:1.35;max-width:32ch}
 .rh .plate.flat,.rh .plate.empty{max-width:520px;margin:0 auto}
 .rh .plate.empty b{font-size:140px}
+.vers{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.vers a,.vers .only{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:14px;border:2px solid var(--topink);color:var(--topink);font-size:16px;font-weight:650;text-decoration:none}
+.vers [aria-current]{background:var(--topink);color:var(--top)}
 .facts{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0 0}
-.facts+.cta,.sub+.cta{margin-top:24px}
+.facts+.cta,.sub+.cta,.vers+.cta{margin-top:24px}
 .fact{background:#1f2430;color:#f3f1ea;border-radius:16px;padding:10px 16px;font-size:15px;line-height:1.2}
 .fact b{display:block;color:#ffcc66;font-size:24px;letter-spacing:-.02em}
 .tabs{display:none}
@@ -248,6 +251,6 @@ h2{font-size:24px}
 @media (prefers-reduced-motion:reduce){*,::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none!important;transition:none!important}}
 @media print{
 :root{--bg:#fff;--card:#fff;--top:#fff;--topink:#000;--topsub:#000;--ink:#000;--text:#000}
-.rtop,.tabs,.dock,.cta,.stepper,.photo,.photos,.more,.src,.rp,details{display:none!important}
+.rtop,nav.vers,.tabs,.dock,.cta,.stepper,.photo,.photos,.more,.src,.rp,details{display:none!important}
 .rh{padding:0}.rg{display:block}.rh h1{font-size:32px}.js .body .ingp,.js .body .stepp{display:block!important;position:static;max-height:none}.body{display:block;padding:12px 0}.panel,.steps li{border-color:#bbb;break-inside:avoid}
 }

@@ -4,7 +4,8 @@ Only the fields listed here may be sent, so notes and comments can't slip in. */
 {{- if not (findRE `^[a-z0-9]+(-[a-z0-9]+)*$` $id) }}{{ errorf "%s: the folder name may only have a-z, 0-9 and hyphens" $file }}{{ end -}}
 {{- if not (partial "functions/plain.html" .Params.name) }}{{ errorf "%s: the name is missing" $file }}{{ end -}}
 {{- if strings.TrimSpace .RawContent }}{{ errorf "%s: a recipe from HQ has no text below the front matter" $file }}{{ end -}}
-{{- $parts := slice (dict "in" "the recipe" "has" .Params "may" (slice "origin" "name" "date" "servings" "totaltime" "preptime" "cooktime" "nutrition" "tags" "source" "cover" "ingredients" "steps")) -}}
+{{- $parts := slice (dict "in" "the recipe" "has" .Params "may" (slice "origin" "name" "version" "date" "servings" "totaltime" "preptime" "cooktime" "nutrition" "tags" "source" "cover" "ingredients" "steps")) -}}
+{{- with .Params.version }}{{ $parts = $parts | append (dict "in" "version" "has" . "may" (slice "of" "label")) }}{{ end -}}
 {{- with .Params.cover }}{{ $parts = $parts | append (dict "in" "cover" "has" . "may" (slice "image" "plate")) }}{{ end -}}
 {{- with .Params.nutrition }}{{ $parts = $parts | append (dict "in" "nutrition" "has" . "may" (slice "calories" "protein" "carbs" "sugar" "fiber" "fat" "sodium" "credit")) }}{{ end -}}
 {{- range .Params.steps }}{{ $parts = $parts | append (dict "in" "a step" "has" . "may" (slice "text" "photo")) }}{{ end -}}

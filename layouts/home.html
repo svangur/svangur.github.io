@@ -2,9 +2,11 @@
 {{- /* Finished recipes with a plate first, then the rest by how much is there. */}}
 {{- $scored := slice }}{{ $feat := slice }}{{ $both := false }}
 {{- range where site.RegularPages "Section" "recipes" }}
+  {{- /* A recipe with versions gets one card. */}}
+  {{- $versions := partial "functions/versions.html" . }}{{ if ne . (index $versions 0) }}{{ continue }}{{ end }}
   {{- $steps := or (in .RawContent "## Instructions") (ne .Params.steps nil) }}{{ $title := partial "functions/title.html" . }}{{ if reflect.IsMap $title }}{{ if and $title.en $title.is }}{{ $both = true }}{{ end }}{{ end }}{{ $total := partial "functions/total.html" . }}
   {{- $s := 0 }}{{ if $steps }}{{ $s = add $s 4 }}{{ end }}{{ if .Params.cover.plate }}{{ $s = add $s 2 }}{{ else if .Params.cover.image }}{{ $s = add $s 1 }}{{ end }}{{ if .Params.ingredients }}{{ $s = add $s 2 }}{{ end }}
-  {{- $scored = $scored | append (dict "p" . "s" $s "t" $total "steps" $steps "title" (partial "functions/plain.html" $title)) }}
+  {{- $scored = $scored | append (dict "p" . "v" $versions "s" $s "t" $total "steps" $steps "title" (partial "functions/plain.html" $title)) }}
   {{- if and $steps .Params.cover.plate .Params.nutrition $total }}
     {{- $pl := partialCached "functions/plate.html" . .RelPermalink }}
     {{- $feat = $feat | append (dict "u" .RelPermalink "t" (partial "functions/text.html" $title) "a" (partial "functions/plain.html" $title) "m" $total "k" .Params.nutrition.calories "s" $pl.src "ss" $pl.srcset "r" $pl.ratio) }}
@@ -45,10 +47,10 @@
   <p id="none" hidden>Nothing matches that. Try an ingredient instead.</p>
   <div class="plates" id="plates">
   {{- range $scored }}{{ $p := .p }}
-    <a class="pcard" href="{{ $p.RelPermalink }}" data-k="{{ delimit ($p.Params.tags | default slice) " " }}" data-m="{{ .t }}" data-p="{{ $p.Params.nutrition.protein | default 0 }}" data-s="{{ partial "functions/words.html" (partial "functions/title.html" $p) }} | {{ $p.File.ContentBaseName }}{{ range partial "functions/flat-ingredients.html" $p }} | {{ .words }}{{ end }}">
+    <a class="pcard" href="{{ $p.RelPermalink }}" data-k="{{ delimit ($p.Params.tags | default slice) " " }}" data-m="{{ .t }}" data-p="{{ $p.Params.nutrition.protein | default 0 }}" data-s="{{ partial "functions/words.html" (partial "functions/title.html" $p) }} | {{ $p.File.ContentBaseName }}{{ range .v }}{{ with .Params.version }} | {{ partial "functions/words.html" .label }}{{ end }}{{ range partial "functions/flat-ingredients.html" . }} | {{ .words }}{{ end }}{{ end }}">
       {{- partial "plate.html" (dict "page" $p "sizes" "(min-width:860px) 260px, 45vw") }}
       <h3>{{ partial "functions/text.html" (partial "functions/title.html" $p) }}</h3>
-      <p>{{ if $p.Draft }}Draft{{ else if .t }}{{ .t }} min{{ else if .steps }}Time not noted{{ else if $p.Params.ingredients }}Ingredients only{{ else if $p.Params.source }}Saved to try{{ else }}Not written down yet{{ end }}</p>
+      <p>{{ if $p.Draft }}Draft{{ else if .t }}{{ .t }} min{{ else if .steps }}Time not noted{{ else if $p.Params.ingredients }}Ingredients only{{ else if $p.Params.source }}Saved to try{{ else }}Not written down yet{{ end }}{{ if gt (len .v) 1 }}, {{ len .v }} versions{{ end }}</p>
     </a>
   {{- end }}
   </div>

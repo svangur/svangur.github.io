@@ -27,8 +27,8 @@ Made once, the first time a recipe is sent, and then kept in HQ:
 - If the folder is already there and HQ did not make it, ask: take over that
   recipe, or use another id, such as `curry-fish-2`.
 - If the recipe's `source` in HQ is an address on this site, suggest that id.
-- A version of a recipe is a recipe of its own, with its own id and a name that
-  tells them apart.
+- A version gets an id of its own, made from the original's id and the version's
+  name, such as `pancakes-vegan`.
 
 ## The file
 
@@ -73,6 +73,7 @@ Nothing goes below the last `---`.
 | `origin` | Always `hq` |
 | `name` | Needed. Not `title`, which Hugo only takes in one language |
 | `date` | The day it was first sent. Keep it on updates. Never a day ahead, because the page would be left out until then |
+| `version` | Only on a version, see [Versions](#versions) |
 | `servings` | What the amounts are for |
 | `totalTime` | Minutes. Or `prepTime` and `cookTime`, if they are known apart |
 | `nutrition` | For one serving, whole numbers. Only when HQ has everything it needs to work them out. `credit` names the food table when its numbers are used |
@@ -104,6 +105,49 @@ text the way JSON does (`serde_json::to_string`), which YAML reads the same way.
 `package`, `pinch`. A new unit in HQ has to be added there first. The note
 on an ingredient doesn't change with the servings.
 
+## Versions
+
+The same as in HQ: every version belongs to the original, never to another
+version, and is a whole recipe with its own ingredients, steps, photo and
+servings. Here, each one is its own folder and address. A version adds this:
+
+```yaml
+version:
+  of: pancakes
+  label: { en: "Vegan", is: "Vegan" }
+```
+
+- `of` is the id of the original, and `label` is the version's name in HQ. Both
+  are needed. The original has no `version`, and is called "Original" or
+  "Upprunaleg" on the page.
+- `name` is the dish, the same on all of them. Don't add the label to it.
+- What HQ keeps only on the original has to be written into every version: `name`,
+  `tags` and `source`.
+
+The front page shows the dish once and says how many versions there are. The card
+opens the original, and the search finds the ingredients of all of them. The
+recipe page has a button for each version. The original comes first, then the
+others by `date`, and by id on the same day.
+
+**Sending only some.** Any of them can be sent, with or without the original. Give
+the original its id the first time any version is sent, and keep it even if the
+original is never sent. That id must not be used for another recipe. Without the
+original, the oldest version is the one on the front page. If the original comes
+later, it takes its place by itself.
+
+`of` can also be an old recipe that is already here. Then it is shown as the
+original, and nothing in it changes.
+
+**The button** is about the version that is open. Each version has its own hash.
+Changing the name, tags or source of the original changes all of them, so offer
+to update every version that was already sent, in one commit. Don't send a
+version that has never been sent without asking.
+
+**Removing.** Ask if it is only this one, or all versions. Removing the original
+leaves the others working, and the oldest one takes its place on the front page.
+Its own address stops working. The same goes for archiving in HQ, where archiving
+the original hides all the versions.
+
 ## Photos
 
 - JPEG, at most 1600 px on the longer side, already turned the right way up.
@@ -128,9 +172,9 @@ anything else. Nothing is sent on a schedule.
 
 The site is updated a few minutes after the push.
 
-The check stops on a field that is not in this guide, an unknown unit, a missing
-name or photo, a photo with a location, text below the front matter, and links
-to a recipe that is gone.
+The check stops on a field that is not in this guide, a version of a version, an
+unknown unit, a missing name or photo, a photo with a location, text below the
+front matter, and links to a recipe that is gone.
 
 ## Staying in sync
 

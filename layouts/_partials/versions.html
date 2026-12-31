@@ -1,0 +1,11 @@
+{{- /* Switches between the versions of a recipe. Nothing when there is only one. */ -}}
+{{- $all := partial "functions/versions.html" . }}
+{{- if gt (len $all) 1 }}
+<nav class="vers" aria-label="Versions">
+{{- range $all }}
+  <a href="{{ .RelPermalink }}"{{ if eq . $ }} aria-current="page"{{ end }}>{{ partial "functions/text.html" (partial "functions/version-label.html" .) }}</a>
+{{- end }}
+</nav>
+{{- else if .Params.version }}
+<p class="vers"><span class="only">{{ partial "functions/text.html" .Params.version.label }}</span></p>
+{{- end }}

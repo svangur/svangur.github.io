@@ -1,0 +1,20 @@
+{{- /* A recipe with all its versions, the original first and then the oldest. A
+version says {of: <folder of the original>, label: {en, is}}. The original does
+not have to be here; then the oldest version comes first. */ -}}
+{{- $own := .File.ContentBaseName }}{{ $id := $own }}{{ $file := .File.Path -}}
+{{- with .Params.version -}}
+  {{- $id = .of -}}
+  {{- if or (not .of) (not (partial "functions/plain.html" .label)) }}{{ errorf "%s: a version needs both of and label" $file }}{{ end -}}
+  {{- if eq .of $own }}{{ errorf "%s: a recipe can't be a version of itself" $file }}{{ end -}}
+{{- end -}}
+{{- $main := slice }}{{ $rest := slice -}}
+{{- range where site.RegularPages "Section" "recipes" -}}
+  {{- if eq .File.ContentBaseName $id -}}
+    {{- $main = $main | append . -}}
+    {{- if and .Params.version (ne $id $own) }}{{ errorf "%s: %q is a version itself. Use the original, %q" $file $id .Params.version.of }}{{ end -}}
+  {{- else if .Params.version }}{{ if eq .Params.version.of $id -}}
+    {{- $rest = $rest | append (dict "page" . "key" (printf "%s %s" (.Date.Format "2006-01-02") .File.ContentBaseName)) -}}
+  {{- end }}{{ end -}}
+{{- end -}}
+{{- range sort $rest "key" }}{{ $main = $main | append .page }}{{ end -}}
+{{- return $main -}}

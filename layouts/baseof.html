@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
-{{- $title := .Title }}{{ if eq .Kind "page" }}{{ $title = partial "functions/plain.html" (partial "functions/title.html" .) }}{{ end }}
+{{- $title := .Title }}{{ if eq .Kind "page" }}{{ $title = partial "functions/plain.html" (partial "functions/title.html" .) }}{{ with .Params.version }}{{ $title = printf "%s · %s" $title (partial "functions/plain.html" .label) }}{{ end }}{{ end }}
 <title>{{ if not .IsHome }}{{ $title }} | {{ end }}{{ site.Title }}</title>
 <meta name="description" content="{{ .Description | default site.Params.description }}">
 <link rel="canonical" href="{{ .Permalink }}">

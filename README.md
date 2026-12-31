@@ -124,7 +124,8 @@ build if the recipe does not exist.
 Recipes can also come from the family's app, in two languages and with amounts
 as numbers. They have `origin: hq` at the top. Change those in HQ, not here. The
 format and the rules are in [docs/hq-recipes.md](docs/hq-recipes.md). A recipe
-written by hand can use the same fields, without the `origin` line.
+written by hand can use the same fields, without the `origin` line. That also goes
+for `version`, which puts versions of a dish together.
 
 ## The front page
 
