@@ -78,8 +78,9 @@
   function awake() { if (dlg.open && 'wakeLock' in navigator) navigator.wakeLock.request('screen').then(function (l) { if (dlg.open) lock = l; else l.release(); }).catch(function () {}); }
   document.addEventListener('visibilitychange', function () { if (dlg && !document.hidden) { awake(); if (timers.length) beat(); } });
   function open() { dlg.showModal(); document.documentElement.style.overflow = 'hidden'; go(step); awake(); }
-  function shut() { dlg.close(); }
-  if (dlg) dlg.addEventListener('close', function () { document.documentElement.style.overflow = ''; if (lock) { lock.release().catch(function () {}); lock = null; } drawer(false); });
+  function after() { document.documentElement.style.overflow = ''; if (lock) { lock.release().catch(function () {}); lock = null; } drawer(false); }
+  function shut() { dlg.close(); after(); }
+  if (dlg) dlg.addEventListener('close', after); // the Escape key and the phone's back gesture
 
   // Timers keep running when you move on to another step.
   function beep() {
