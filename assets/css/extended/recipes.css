@@ -995,3 +995,34 @@ button.recipe-chip {
         margin: 0;
     }
 }
+
+/* --- Theme button: a filled sun / moon in the Ayu colours --- */
+#theme-toggle svg {
+    width: 21px;
+    height: 21px;
+    transition: transform 0.25s ease;
+}
+
+#theme-toggle:hover svg {
+    transform: rotate(20deg);
+}
+
+#theme-toggle .sun {
+    stroke: var(--accent);
+    stroke-width: 2.4;
+}
+
+#theme-toggle .sun circle {
+    fill: var(--accent);
+}
+
+#theme-toggle .moon {
+    fill: #8fa3d9;
+    stroke: #5f76b8;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #theme-toggle svg {
+        transition: none;
+    }
+}

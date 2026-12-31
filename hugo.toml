@@ -52,7 +52,7 @@ apple_touch_icon = 'apple-touch-icon.png'
 
 [params.label]
 icon = 'burger.svg'
-iconHeight = 26
+iconHeight = 36
 
 [params.fuseOpts]
 # Default threshold (0.4) is too fuzzy: "chick" matches "whisk" and "chili".
