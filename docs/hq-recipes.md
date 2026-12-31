@@ -36,7 +36,6 @@ Made once, the first time a recipe is sent, and then kept in HQ:
 ---
 origin: hq
 name: { en: "Pancakes", is: "Pönnukökur" }
-about: { en: "Thin ones, for rolling up.", is: "Þunnar, til að rúlla upp." }
 date: 2026-12-31
 servings: 4
 totalTime: 40
@@ -73,7 +72,6 @@ Nothing goes below the last `---`.
 |---|---|
 | `origin` | Always `hq` |
 | `name` | Needed. Not `title`, which Hugo only takes in one language |
-| `about` | HQ's description. Shown under the name |
 | `date` | The day it was first sent. Keep it on updates. Never a day ahead, because the page would be left out until then |
 | `servings` | What the amounts are for |
 | `totalTime` | Minutes. Or `prepTime` and `cookTime`, if they are known apart |
@@ -85,9 +83,15 @@ Nothing goes below the last `---`.
 | `ingredients` | In order. For headings, use `- name: {...}` with `items:` for every group |
 | `steps` | In order, each with at most one `photo` |
 
+`note` on an ingredient says something about the ingredient, such as "400 ml can".
+
 Leave out what is not known. Only `origin`, `name` and `date` have to be there.
 
-**Languages.** `name`, `about`, `note` and `text` take `{ en: "...", is: "..." }`.
+**Notes and comments stay in HQ.** There is no field for them. That includes HQ's
+description, because the family writes things like "too much onion for" someone in
+it. Any field that is not listed here stops the check.
+
+**Languages.** `name`, `note` and `text` take `{ en: "...", is: "..." }`.
 With only one of them, leave the other out and that one is always shown. The site
 has an EN/IS button, starts in English and remembers the choice. The site's own
 words, such as "Ingredients", are in English.
@@ -97,8 +101,8 @@ text the way JSON does (`serde_json::to_string`), which YAML reads the same way.
 
 **Units** are the same words as in HQ, and are listed in `data/units.yaml`: `g`,
 `kg`, `ml`, `dl`, `l`, `tsp`, `tbsp`, `piece`, `clove`, `slice`, `bunch`, `can`,
-`package`, `pinch`. A new unit in HQ has to be added there first. Notes don't
-change with the servings, so keep amounts out of them.
+`package`, `pinch`. A new unit in HQ has to be added there first. The note
+on an ingredient doesn't change with the servings.
 
 ## Photos
 
@@ -124,10 +128,41 @@ anything else. Nothing is sent on a schedule.
 
 The site is updated a few minutes after the push.
 
-The check stops on an unknown unit, a missing name or photo, a photo with a
-location, text below the front matter, and links to a recipe that is gone.
+The check stops on a field that is not in this guide, an unknown unit, a missing
+name or photo, a photo with a location, text below the front matter, and links
+to a recipe that is gone.
 
-**Changed by hand here.** After each push, HQ keeps
+## Staying in sync
+
+It goes one way, from HQ to here, and only when someone presses the button.
+
+**Changed in HQ since it was sent.** Compare what would be sent now with what was
+sent last:
+
+1. Make the text of `index.md` with the same code that sends it. The same recipe
+   has to give the same text every time: fields in a fixed order, and the first
+   `date`.
+2. Take the SHA-256 of that text and of each photo's file name and id in HQ, in
+   order. Use the ids and not the photo files, because saving a JPEG again can
+   change it.
+3. Compare with the hash kept from the last push that went through.
+
+Don't go by the time the recipe was last saved. A renamed ingredient or new
+nutrition numbers change what is sent without the recipe being saved, and a vote
+changes nothing here. This needs no internet, so it can be done each time the
+recipe is opened.
+
+| | The button |
+|---|---|
+| Never sent, or removed | Add to svangur |
+| Same hash | Nothing to do, only a link to the page |
+| Another hash | Update on svangur |
+
+If a recipe is archived in HQ, it stays here until someone also removes it from
+svangur, so ask then.
+
+**Changed by hand here.** This shows when something is about to be sent, after the
+`git fetch`. After each push, HQ keeps
 `git rev-parse HEAD:content/recipes/<id>`. It only depends on what is in the
 folder, so it also survives a rewritten history. If it is different the next
 time, someone changed the recipe here. Ask before replacing it. The old text
@@ -145,15 +180,15 @@ same id.
 
 ## Never send
 
-Names of family members, votes, comments, who cooked what, the meal plan, what
-is at home, or any address of HQ. Family notes in a description become public,
-so show the whole text before the first time a recipe is sent.
+Names or initials of family members, votes, comments, descriptions, notes, who
+cooked what, the meal plan, what is at home, or any address of HQ. The check can't read what a step or an
+ingredient note says, so show the whole text before every send.
 
 ## If HQ stops sending
 
 Take away its deploy key. The recipes stay as they are. Delete the `origin: hq`
 line from a recipe to edit it here from then on.
 
-In HQ, keep the id, the plate box and the folder's hash in a table of their own,
-and not on the recipe. Then this can be removed from HQ by deleting that table,
+In HQ, keep the id, the plate box, the first date and the two hashes in a table
+of their own, and not on the recipe. Then this can be removed from HQ by deleting that table,
 the clone and the code that sends.

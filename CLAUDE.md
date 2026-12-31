@@ -10,6 +10,8 @@ Raggi's recipe site. README.md is the manual: read it before changing anything.
 - **A push to `main` publishes the site.** Ask Raggi first, every time.
 - **Never invent recipe facts.** Leave out times, servings, amounts and steps
   that are not known. The pages handle missing parts.
+- **No personal notes.** Nothing about who ate, liked or disliked something, no
+  initials, no diary lines. Real cooking tips are fine.
 - **`origin: hq` recipes belong to HQ.** Don't edit them here. The format is in
   docs/hq-recipes.md, and HQ is built to match it: don't change it on its own.
 - **Less is more.** One front page to browse from and one `tags` field.

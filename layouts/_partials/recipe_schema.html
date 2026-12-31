@@ -6,7 +6,7 @@ the recipe as a rich result (photo, cook time, calories) in search. */ -}}
   "name" (partial "functions/plain.html" (partial "functions/title.html" .))
   "datePublished" (.Date.Format "2006-01-02")
 }}
-{{- with partial "functions/plain.html" (.Params.about | default .Description) }}{{ $schema = merge $schema (dict "description" .) }}{{ end }}
+{{- with .Description }}{{ $schema = merge $schema (dict "description" .) }}{{ end }}
 {{- with site.Params.author }}{{ $schema = merge $schema (dict "author" (dict "@type" "Person" "name" .)) }}{{ end }}
 {{- with .Params.prepTime }}{{ $schema = merge $schema (dict "prepTime" (printf "PT%dM" (int .))) }}{{ end }}
 {{- with .Params.cookTime }}{{ $schema = merge $schema (dict "cookTime" (printf "PT%dM" (int .))) }}{{ end }}

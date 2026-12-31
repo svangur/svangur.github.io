@@ -26,4 +26,4 @@ ingredients:      # amount first, note in brackets
 
 ## Tips
 
-- A note for next time.
+- A cooking tip, not a personal note.

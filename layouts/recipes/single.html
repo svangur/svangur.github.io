@@ -21,7 +21,7 @@
   <div class="rg">
     <div>
       <h1>{{ partial "functions/text.html" (partial "functions/title.html" .) }}</h1>
-      {{- with .Params.about | default .Description }}<p class="sub">{{ partial "functions/text.html" . }}</p>{{ end }}
+      {{- with .Description }}<p class="sub">{{ partial "functions/text.html" . }}</p>{{ end }}
       {{- if or $total $n.calories $n.protein }}
       <div class="facts">
         {{- if $total }}<div class="fact"><b>{{ $total }}</b>{{ if or .Params.prepTime .Params.totalTime }}minutes{{ else }}min cooking{{ end }}</div>{{ end }}
@@ -67,7 +67,7 @@
     <p class="todo">{{ if .Params.source }}No steps written down here yet. The original recipe has them.{{ else }}No steps written down for this one yet.{{ end }}</p>
     {{- end }}
     {{- with .Params.source }}{{ if not (findRE `^https?://` .) }}<p class="mute">From {{ . }}</p>{{ else if not (in . "://svangur.github.io") }}<p><a class="src" href="{{ . }}" target="_blank" rel="noopener noreferrer">{{ partial "icon.html" "link" }}{{ if findRE `youtu` . }}Watch the video{{ else }}See the original recipe{{ end }}</a></p>{{ end }}{{ end }}
-    {{- with $sec.tips }}<div class="tips"><h2>Notes for next time</h2>{{ . | safeHTML }}</div>{{ end }}
+    {{- with $sec.tips }}<div class="tips"><h2>Tips</h2>{{ . | safeHTML }}</div>{{ end }}
     {{- with $sec.photos }}<div class="photos"><h2>Photos</h2><div>{{ . | safeHTML }}</div></div>{{ end }}
     {{- $more := slice }}{{ range site.Params.moods }}{{ if in ($.Params.tags | default slice) .key }}{{ $more = $more | append . }}{{ end }}{{ end }}
     {{- with $more }}<nav class="more" aria-label="More like this"><h2>More like this</h2>{{ range . }}<a class="pill" href="{{ site.Home.RelPermalink }}?mood={{ .key }}">{{ .name }}</a>{{ end }}</nav>{{ end }}

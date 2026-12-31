@@ -74,7 +74,7 @@ mealprep:                    # optional: yields, fridge, freezer, reheat
 
 ## Tips
 
-- Shown as "Notes for next time".
+- Real cooking tips. No names, and nothing about who liked what.
 ```
 
 **Ingredients**: amount, unit, name, then a note in brackets. The amount has to

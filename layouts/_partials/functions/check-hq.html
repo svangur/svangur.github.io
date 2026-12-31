@@ -1,10 +1,24 @@
-{{- /* Stops the build when a recipe from HQ is not as docs/hq-recipes.md says. */ -}}
-{{- $p := . }}{{ $id := .File.ContentBaseName -}}
-{{- if not (findRE `^[a-z0-9]+(-[a-z0-9]+)*$` $id) }}{{ errorf "%s: the folder name may only have a-z, 0-9 and hyphens" .File.Path }}{{ end -}}
-{{- if not (partial "functions/plain.html" .Params.name) }}{{ errorf "%s: the name is missing" .File.Path }}{{ end -}}
-{{- with .RawContent }}{{ if strings.TrimSpace . }}{{ errorf "%s: a recipe from HQ has no text below the front matter" $p.File.Path }}{{ end }}{{ end -}}
+{{- /* Stops the build when a recipe from HQ is not as docs/hq-recipes.md says.
+Only the fields listed here may be sent, so notes and comments can't slip in. */ -}}
+{{- $file := .File.Path }}{{ $id := .File.ContentBaseName -}}
+{{- if not (findRE `^[a-z0-9]+(-[a-z0-9]+)*$` $id) }}{{ errorf "%s: the folder name may only have a-z, 0-9 and hyphens" $file }}{{ end -}}
+{{- if not (partial "functions/plain.html" .Params.name) }}{{ errorf "%s: the name is missing" $file }}{{ end -}}
+{{- if strings.TrimSpace .RawContent }}{{ errorf "%s: a recipe from HQ has no text below the front matter" $file }}{{ end -}}
+{{- $parts := slice (dict "in" "the recipe" "has" .Params "may" (slice "origin" "name" "date" "servings" "totaltime" "preptime" "cooktime" "nutrition" "tags" "source" "cover" "ingredients" "steps")) -}}
+{{- with .Params.cover }}{{ $parts = $parts | append (dict "in" "cover" "has" . "may" (slice "image" "plate")) }}{{ end -}}
+{{- with .Params.nutrition }}{{ $parts = $parts | append (dict "in" "nutrition" "has" . "may" (slice "calories" "protein" "carbs" "sugar" "fiber" "fat" "sodium" "credit")) }}{{ end -}}
+{{- range .Params.steps }}{{ $parts = $parts | append (dict "in" "a step" "has" . "may" (slice "text" "photo")) }}{{ end -}}
+{{- range .Params.ingredients -}}
+  {{- $items := slice . -}}
+  {{- if isset . "items" }}{{ $items = .items }}{{ $parts = $parts | append (dict "in" "an ingredient group" "has" . "may" (slice "name" "items")) }}{{ end -}}
+  {{- range $items }}{{ $parts = $parts | append (dict "in" "an ingredient" "has" . "may" (slice "amount" "unit" "name" "note")) }}{{ end -}}
+{{- end -}}
+{{- range $part := $parts }}{{ range $key, $_ := $part.has -}}
+  {{- /* Hugo adds these by itself. */ -}}
+  {{- if not (in ($part.may | append "draft" "iscjklanguage" "build" "lastmod" "publishdate") (lower $key)) }}{{ errorf "%s: %q is not allowed in %s" $file $key $part.in }}{{ end -}}
+{{- end }}{{ end -}}
 {{- range .Resources.ByType "image" -}}
-  {{- if ne .MediaType.SubType "jpeg" }}{{ errorf "%s: %s is not a JPEG" $p.File.Path .Name }}{{ end -}}
-  {{- with .Meta }}{{ if or .Lat .Long }}{{ errorf "%s: a photo says where it was taken. Remove its metadata" $p.File.Path }}{{ end }}{{ end -}}
+  {{- if ne .MediaType.SubType "jpeg" }}{{ errorf "%s: %s is not a JPEG" $file .Name }}{{ end -}}
+  {{- with .Meta }}{{ if or .Lat .Long }}{{ errorf "%s: a photo says where it was taken. Remove its metadata" $file }}{{ end }}{{ end -}}
 {{- end -}}
 {{- return true -}}
