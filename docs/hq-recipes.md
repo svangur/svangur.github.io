@@ -81,7 +81,7 @@ Nothing goes below the last `---`.
 | `totalTime` | Minutes. Or `prepTime` and `cookTime`, if they are known apart |
 | `nutrition` | For one serving, whole numbers. Only when HQ has everything it needs to work them out. `credit` says where the numbers are from, see [Nutrition](#nutrition) |
 | `tags` | The English names, lowercase, with hyphens for spaces. Tags without an English name are left out. These also fill the mood buttons on the front page: `pasta`, `chicken`, `beef`, `fish`, `soup`, `handheld`, `sides`, `baking` |
-| `source` | A web address or a few words. An address on this site is not shown |
+| `source` | A web address, starting with `http://` or `https://`. Anything else stays in HQ, because it can hold a person's name. An address on this site is not shown |
 | `cover.image` | The main photo |
 | `ingredients` | In order. For headings, use `- name: {...}` with `items:` for every group |
 | `steps` | In order, each with at most one `photo` |
@@ -105,6 +105,8 @@ words, such as "Ingredients", are in English.
 
 **Text** is plain text. Markdown and HTML show up as they are written. Quote every
 text the way JSON does (`serde_json::to_string`), which YAML reads the same way.
+Each ingredient and step can be JSON on one line. It means the same as the longer
+form above.
 
 **Units** are the same words as in HQ, and are listed in `data/units.yaml`: `g`,
 `kg`, `ml`, `dl`, `l`, `tsp`, `tbsp`, `piece`, `clove`, `slice`, `bunch`, `can`,
@@ -210,8 +212,9 @@ anything else. Nothing is sent on a schedule.
    here may be rewritten.
 2. Compare, see [Staying in sync](#staying-in-sync).
 3. Empty the folder and write all of it again, photos too.
-4. One commit with everything in it, and push to `main`. If the push is refused,
-   start again from 1. Never force it.
+4. One commit with everything in it, and push to `main`. Never force it. If the push
+   is refused, don't try again by itself: show the preview again, and start from 1
+   when the person presses once more.
 5. Keep the id of the commit, and see if the site was built.
 
 **What HQ has to make sure of itself.** Everything is public the moment it is
@@ -222,7 +225,8 @@ build:
 - no metadata in the photos
 
 **What the build checks.** It stops on a field that is not in this guide, an
-unknown unit, credit or tag, a missing name or photo, a version of a version, a
+unknown unit or credit, a badly written tag, a source that is not a web address, a
+missing name or photo, a version of a version, a
 photo with a location, text below the front matter, and links to a recipe that is
 gone.
 
@@ -264,9 +268,10 @@ was last saved: a renamed ingredient changes what is sent without the recipe bei
 saved, and a vote changes nothing here.
 
 The same recipe has to give the same files every time. So the fields have a fixed
-order, `date` is the first one, and photos are cleaned once, when they are saved
-in HQ, and then copied as they are. A JPEG that is saved again is a different
-file.
+order, `date` is the first one, and cleaning a photo has to give the same bytes
+every time. HQ cleans them at each send. If the code or library that does it
+changes, every recipe with a photo can show as different once, though nobody
+changed it.
 
 **Changed by hand here.** Look when sending, after the fetch, if the files are
 different:
