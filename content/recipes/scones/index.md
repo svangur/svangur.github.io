@@ -1,29 +1,28 @@
 ---
-title: "Magn"
+title: "Skonsur"
 date: 2026-08-08
 draft: false
-description: "Magn recipe."
-summary: "Magn recipe."
-prepTime: 15
-cookTime: 30
-servings: 4
+description: "Thick, soft and cooked in a pan. Makes 6 to 7."
+summary: "Thick, soft and cooked in a pan. Makes 6 to 7."
 tags: [baking, dessert]
 cover:
   image: scones.jpg
-  alt: "Magn"
+  alt: "Skonsur"
+  plate: [20.8, 9.9, 76.8, 84.5]
 ingredients:
-  - "2,5 bollar hveiti (300gr) Bolla conversion"
-  - "0,5 bolli sykur (100gr)"
+  - "300 g hveiti (2.5 bollar)"
+  - "100 g sykur (0.5 bolli)"
   - "2 egg"
-  - "2 teskeiðar lyftiduft"
-  - "0,5 teskeið natron"
-  - "1,5 bolli mjólk (360gr)"
-  - "Smjör 50gr"
-  - "Pínku salt"
-  - "Vanillu dropar"
+  - "2 tsp lyftiduft"
+  - "0.5 tsp natron"
+  - "360 g mjólk (1.5 bolli)"
+  - "50 g smjör"
+  - "pínku salt"
+  - "vanilludropar"
 ---
 
-## Instructions
+## Photos
 
-# Magn
-- 6-7 stk
+![Skonsur](scones-step1.jpg)
+
+![Skonsur](scones-step2.jpg)

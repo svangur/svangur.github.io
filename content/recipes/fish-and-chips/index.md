@@ -2,20 +2,15 @@
 title: "Fish and chips"
 date: 2026-08-08
 draft: false
-description: "Fish and chips recipe."
-summary: "Fish and chips recipe."
-prepTime: 15
-cookTime: 30
-servings: 4
-tags: [dinner]
+description: "Battered fish and thick potato wedges."
+summary: "Battered fish and thick potato wedges."
+tags: [dinner, fish]
 cover:
   image: fish-and-chips.jpg
   alt: "Fish and chips"
-ingredients:
-  - "1 portion main ingredient"
-  - "Salt & pepper to taste"
+  plate: [24.6, 23.9, 91.1, 82]
 ---
 
-## Instructions
+## Tips
 
-Var soggy, þarf að steikja á hærri hita kannski ca. 190c
+- Var soggy, þarf að steikja á hærri hita, kannski um 190C.

@@ -1,26 +1,18 @@
 ---
-title: "White lasagne soup"
+title: "White lasagna soup"
 date: 2026-08-08
 draft: false
-description: "White lasagne soup recipe."
-summary: "White lasagne soup recipe."
-prepTime: 15
-cookTime: 30
-servings: 4
-tags: [dinner, soup]
+description: "Chicken, bacon and broken lasagne sheets in a creamy broth."
+summary: "Chicken, bacon and broken lasagne sheets in a creamy broth."
+tags: [dinner, soup, chicken, pasta]
+source: "https://youtube.com/shorts/A6gXjkbPsjY"
 ingredients:
-  - "1 portion main ingredient"
-  - "Salt & pepper to taste"
+  - "2 chicken breasts"
+  - "½ beikon"
+  - "250 ml rjómi"
+  - "1.2 l chicken stock"
+  - "1 laukur"
+  - "5 garlic cloves"
+  - "10 lasagne plates"
+  - "2 tsp hveiti"
 ---
-
-## Instructions
-
-2 chicken breast
-1/2 beikon
-250ml rjómi
-1.2 l chicken stock
-1 laukur
-5x garlic
-10 lasagne plates
-2 tsp hveiti
-https://youtube.com/shorts/A6gXjkbPsjY?si=thoYUYMXU0mwS1L6

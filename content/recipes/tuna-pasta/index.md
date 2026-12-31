@@ -1,27 +1,18 @@
 ---
-title: "Túna pasta"
+title: "Túnapasta"
 date: 2026-08-08
 draft: false
-description: "Túna pasta recipe."
-summary: "Túna pasta recipe."
-prepTime: 15
-cookTime: 30
-servings: 4
-tags: [dinner]
+description: "Tuna, mayo, sour cream and crunchy vegetables with cold pasta."
+summary: "Tuna, mayo, sour cream and crunchy vegetables with cold pasta."
+tags: [dinner, fish, pasta]
 ingredients:
-  - "1 portion main ingredient"
-  - "Salt & pepper to taste"
+  - "1 dós túna"
+  - "25 g mayo"
+  - "65 g sýrður"
+  - "hot sauce"
+  - "200 g soðið pasta"
+  - "50 g rauðlaukur"
+  - "iceberg"
+  - "gúrka"
+  - "tómatur"
 ---
-
-## Instructions
-
-- 1 dós tuna
-- Mayo 25gr
-- Sýrður 65gr
-- Hotsause
-- Soðið pasta 200gr.
-- Rauðlaukur 50gr
-- Iceberg
-- Gúrka
-- Tómatur
--

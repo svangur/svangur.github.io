@@ -2,24 +2,34 @@
 title: "Fried onion"
 date: 2026-08-08
 draft: false
-description: "Fried onion recipe."
-summary: "Fried onion recipe."
-prepTime: 15
-cookTime: 30
-servings: 4
-tags: [components, sauce]
+description: "Crisp onion strings for burgers and hot dogs."
+summary: "Crisp onion strings for burgers and hot dogs."
+tags: [components, sides]
 cover:
   image: fried-onions.jpg
   alt: "Fried onion"
 ingredients:
-  - "1x Onion"
-  - "1 Egg, milk"
-  - "Wheat"
-  - "A bunch of spices"
+  - "1 onion"
+  - "1 egg"
+  - "milk"
+  - "wheat flour"
+  - "a bunch of spices"
 ---
 
 ## Instructions
 
-1. Prepare ingredients as listed.
-2. Cook according to taste.
-3. Serve warm.
+1. Cut the onion and dip it in egg and milk.
+
+   ![Fried onion](fried-onions.jpg)
+
+2. Coat it in the spiced flour.
+
+   ![Fried onion](fried-onions-step1.jpg)
+
+3. Heat the oil.
+
+   ![Fried onion](fried-onions-step3.jpg)
+
+4. Fry until golden.
+
+   ![Fried onion](fried-onions-step4.jpg)

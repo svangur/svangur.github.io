@@ -1,0 +1,7 @@
+{{- /* Splits one ingredient line, "500 g ground beef (12%)", into
+{q, unit, name, hint}. Lines without a leading amount only get a name. */ -}}
+{{- $n := `(?:\d+/\d+|\d+(?:[.,]\d+)?[½¼¾⅓⅔]?|[½¼¾⅓⅔])` -}}
+{{- $u := `kg|g|ml|dl|l|tbsp|tsp|cans?|dós|dósir|krukka|pakki|slices?|squeeze|bunch|portions?` -}}
+{{- $re := printf `^(?:(%s(?:-%s)?)\s+(?:(%s)\s+)?)?(.+?)(?:\s+\(([^()]*)\))?$` $n $n $u -}}
+{{- $m := index (findRESubmatch $re (strings.TrimSpace .)) 0 -}}
+{{- return dict "q" (index $m 1) "unit" (index $m 2) "name" (index $m 3) "hint" (index $m 4) -}}

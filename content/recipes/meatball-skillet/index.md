@@ -1,33 +1,28 @@
 ---
-title: "Meatball something"
+title: "Meatballs, gravy and mash"
 date: 2026-08-08
 draft: false
-description: "Meatball something recipe."
-summary: "Meatball something recipe."
-prepTime: 15
-cookTime: 30
-servings: 4
-tags: [dinner]
+description: "Meatballs in brown gravy with mashed potatoes."
+summary: "Meatballs in brown gravy with mashed potatoes."
+tags: [dinner, beef]
 cover:
   image: meatball-skillet.jpg
-  alt: "Meatball something"
+  alt: "Meatballs, gravy and mash"
+  plate: [11.2, 11.2, 89.2, 92.8]
 ingredients:
-  - "1 portion main ingredient"
-  - "Salt & pepper to taste"
+  - name: "Gravy"
+    items:
+      - "4 tbsp butter"
+      - "4 tbsp flour"
+      - "600 ml beef and chicken stock (2 teningar)"
+      - "Worcestershire sauce"
+      - "Dijon"
+      - "sulta"
+      - "sósulitur"
+  - name: "Mashed potatoes"
+    items:
+      - "1 kg kartöflur"
+      - "3 tbsp butter"
+      - "150 ml mjólk"
+      - "parmesan (optional)"
 ---
-
-## Instructions
-
-Gravy
-- 4tablespoon butter
-- 4 tbs floor
--  600ml beef&chicken stock 2 teningar
-- w sauce
-- Dijon
-- Sulta
-- Sósulitur
-Mashed potato
-1 kg kart
-3 tbsp butter
-150ml mjólk
-Parmesan (optional)

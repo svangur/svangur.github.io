@@ -2,26 +2,19 @@
 title: "Grilled Cheese"
 date: 2026-08-08
 draft: false
-description: "Grilled Cheese recipe."
-summary: "Grilled Cheese recipe."
-prepTime: 15
-cookTime: 30
+description: "Three slices of cheese, two slices of bread, butter."
+summary: "Three slices of cheese, two slices of bread, butter."
 servings: 1
 nutrition:
   calories: 478
-tags: [components, sauce]
+tags: [handheld, sides]
 cover:
   image: grilled-cheese.jpg
   alt: "Grilled Cheese"
+  plate: [3.1, 7.3, 74.9, 90.3]
 ingredients:
-  - "2x Cheese slice (Skólaostur) (~ 40gr.)"
-  - "1x Burger cheddar (~ 20gr.)"
-  - "2x Slice of bread"
-  - "Butter (~14 gr.)"
+  - "40 g cheese slices (2, Skólaostur)"
+  - "20 g burger cheddar (1 slice)"
+  - "2 slices of bread"
+  - "14 g butter"
 ---
-
-## Instructions
-
-1. Prepare ingredients as listed.
-2. Cook according to taste.
-3. Serve warm.

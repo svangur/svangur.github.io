@@ -1,9 +1,9 @@
 ---
-title: "!IMG_3780.jpeg"
+title: "Fish burger"
 date: 2026-08-08
 draft: false
-description: "!IMG_3780.jpeg recipe."
-summary: "!IMG_3780.jpeg recipe."
+description: "Crispy fish patty with tartar sauce, and small potatoes from the oven."
+summary: "Crispy fish patty with tartar sauce, and small potatoes from the oven."
 prepTime: 20
 cookTime: 25
 servings: 1
@@ -12,23 +12,24 @@ nutrition:
   protein: 36
   fat: 67
   sodium: 2499
-tags: [dinner]
+tags: [dinner, fish, handheld]
 cover:
   image: fish-burger.jpg
-  alt: "!IMG_3780.jpeg"
+  alt: "Fish burger"
+  plate: [4.5, 15.6, 93.5, 71.9]
 ingredients:
   - "1 fish patty (Grímur kokkur)"
-  - "Slice of cheese"
-  - "Lettuce 30gr."
-  - "Chilli paste (Chu-Chum) 30gr."
-  - "Tartar sauce 2 portions"
-  - "Potato (small) 170gr."
-  - "Olive oil 10gr."
+  - "1 slice cheese"
+  - "30 g lettuce"
+  - "30 g chili paste (Chu-Chum)"
+  - "2 portions tartar sauce"
+  - "170 g small potatoes"
+  - "10 g olive oil"
 ---
 
 ## Instructions
 
-# !IMG_3780.jpeg
-1)  Boil potatoes for 15-20 mins
-2)  Coat potatoes with olive oil (1-2 tbsp) and toss with salt + pepper
-3)  Place fish patty and potatoes on oven tray and bake at 200c for +20mins
+1. Boil the potatoes for 15-20 mins.
+2. Coat the potatoes with olive oil (1-2 tbsp) and toss with salt and pepper.
+3. Place the fish patty and potatoes on an oven tray and bake at 200C for at least 20 mins.
+4. Serve with [tartar sauce]({{< relref "/recipes/tartar-sauce" >}}).

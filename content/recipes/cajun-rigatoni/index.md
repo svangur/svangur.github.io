@@ -1,22 +1,25 @@
 ---
-title: "Cajun riggatoni"
+title: "Cajun rigatoni"
 date: 2026-08-08
 draft: false
-description: "Cajun riggatoni recipe."
-summary: "Cajun riggatoni recipe."
-prepTime: 15
-cookTime: 30
-servings: 4
-tags: [dinner]
+description: "Creamy rigatoni with cajun chicken. The video has the recipe."
+summary: "Creamy rigatoni with cajun chicken. The video has the recipe."
+tags: [dinner, pasta, chicken]
+source: "https://youtu.be/_U9DNlw80W0"
 cover:
-  image: cajun-rigatoni.jpg
-  alt: "Cajun riggatoni"
-ingredients:
-  - "1 portion main ingredient"
-  - "Salt & pepper to taste"
+  image: cajun-rigatoni-step3.jpg
+  alt: "Cajun rigatoni"
+  plate: [10.3, 1.6, 91.6, 96.7]
 ---
 
-## Instructions
+## Photos
 
-https://www.allrecipes.com/recipe/149221/cajun-spice-mix/
-https://youtu.be/_U9DNlw80W0?si=lYeRG1-7SqxE-39g
+![Cajun rigatoni](cajun-rigatoni.jpg)
+
+![Cajun rigatoni](cajun-rigatoni-step1.jpg)
+
+![Cajun rigatoni](cajun-rigatoni-step2.jpg)
+
+## Tips
+
+- [Cajun spice mix](https://www.allrecipes.com/recipe/149221/cajun-spice-mix/)

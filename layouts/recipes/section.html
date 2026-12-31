@@ -1,13 +1,3 @@
-{{- /* /recipes/ merged into the home page — this renders a plain redirect
-(same shape as Hugo's alias template) so old links and the breadcrumb trail
-keep working. */ -}}
+{{- /* The front page is the only place to browse, so old links go there. */ -}}
 <!DOCTYPE html>
-<html lang="{{ site.Language.LanguageCode }}">
-<head>
-  <title>{{ site.Home.Permalink }}</title>
-  <link rel="canonical" href="{{ site.Home.Permalink }}">
-  <meta name="robots" content="noindex">
-  <meta charset="utf-8">
-  <meta http-equiv="refresh" content="0; url={{ site.Home.Permalink }}">
-</head>
-</html>
+<html lang="en"><head><meta charset="utf-8"><title>{{ site.Title }}</title><meta name="robots" content="noindex"><link rel="canonical" href="{{ site.Home.Permalink }}"><meta http-equiv="refresh" content="0; url={{ site.Home.Permalink }}"></head><body><a href="{{ site.Home.Permalink }}">Svangur</a></body></html>

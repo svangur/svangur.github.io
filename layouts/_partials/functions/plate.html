@@ -1,0 +1,28 @@
+{{- /* Returns the cover cut out around the plate, as {src, srcset, ratio, crop}.
+cover.plate = [left, top, right, bottom] in percent of the photo is the box
+around the plate; the CSS rounds it into an ellipse. Without it the whole
+photo is used with rounded corners. Returns false when there is no cover. */ -}}
+{{- $out := false -}}
+{{- $c := .Params.cover -}}
+{{- with $c.image -}}
+  {{- $img := $.Resources.Get . -}}
+  {{- if not $img }}{{ errorf "cover image %q not found for %s" . $.File.Path }}{{ end -}}
+  {{- $crop := false -}}
+  {{- with $c.plate -}}
+    {{- $W := $img.Width }}{{ $H := $img.Height -}}
+    {{- $x := int (div (mul $W (float (index . 0))) 100) }}{{ $y := int (div (mul $H (float (index . 1))) 100) -}}
+    {{- $w := sub (int (div (mul $W (float (index . 2))) 100)) $x }}{{ $h := sub (int (div (mul $H (float (index . 3))) 100)) $y -}}
+    {{- $img = $img.Crop (printf "%dx%d BottomRight q95" (sub $W $x) (sub $H $y)) -}}
+    {{- $img = $img.Crop (printf "%dx%d TopLeft q95" $w $h) -}}
+    {{- $crop = true -}}
+  {{- end -}}
+  {{- $set := slice }}{{ $src := "" -}}
+  {{- range slice 360 720 1080 -}}
+    {{- if or (le . $img.Width) (not $src) -}}
+      {{- $v := $img.Resize (printf "%dx webp q76" (int (math.Min . $img.Width))) -}}
+      {{- $set = $set | append (printf "%s %dw" $v.RelPermalink $v.Width) }}{{ $src = $v.RelPermalink -}}
+    {{- end -}}
+  {{- end -}}
+  {{- $out = dict "src" $src "srcset" (delimit $set ", ") "ratio" (cond $crop (div (float $img.Width) $img.Height) 1.25) "crop" $crop -}}
+{{- end -}}
+{{- return $out -}}

@@ -2,8 +2,8 @@
 title: "Tómat súpa"
 date: 2026-08-08
 draft: false
-description: "Tómat súpa recipe."
-summary: "Tómat súpa recipe."
+description: "Roasted tomato paste, rice for body and a splash of cream, with eggs and bread."
+summary: "Roasted tomato paste, rice for body and a splash of cream, with eggs and bread."
 prepTime: 40
 cookTime: 30
 servings: 3
@@ -13,62 +13,57 @@ nutrition:
   fiber: 12
   sugar: 13
 tags: [dinner, soup]
+source: "https://www.youtube.com/watch?v=Q3CPURWTfhg"
 cover:
   image: tomato-soup.jpg
   alt: "Tómat súpa"
+  plate: [44.3, 21.4, 92.1, 75.6]
 ingredients:
-  - "Olía 10 gr."
-  - "2x Chopped tomato can (Mutti)"
-  - "Tomat paste (Mutti) 35gr"
-  - "700 ml chicken broth"
-  - "Gulrætur 80-100gr"
-  - "Celery 170gr"
-  - "Laukur 140gr"
-  - "Hvítlaukur 20gr"
-  - "Rjómi 150gr."
-  - "hrísgrjón 4tbls 50gr"
-  - "Sykur 1tbls 15gr"
-  - "Krydd paprika"
-  - "Krydd reykt paprika"
-  - "Das soya"
-  - "Das epla edik"
-  - "Steinselja (optional)"
-  - "6 egg (2 á mann)"
-  - "6 brauð (2 á mann)"
-  - "Smjör 35 gr."
+  - name: "Súpan"
+    items:
+      - "10 g olía"
+      - "2 dósir chopped tomato (Mutti)"
+      - "35 g tomat paste (Mutti)"
+      - "700 ml kjúklingasoð"
+      - "80-100 g gulrætur"
+      - "170 g celery"
+      - "140 g laukur"
+      - "20 g hvítlaukur"
+      - "150 g rjómi"
+      - "50 g hrísgrjón (4 tbsp)"
+      - "15 g sykur (1 tbsp)"
+      - "paprika og reykt paprika"
+      - "das soya"
+      - "das epla edik"
+      - "steinselja (optional)"
+  - name: "Með súpunni"
+    items:
+      - "6 egg (2 á mann)"
+      - "6 brauð (2 á mann)"
+      - "35 g smjör"
 ---
 
 ## Instructions
 
-[See](https://www.youtube.com/watch?v=Q3CPURWTfhg)
-> [!info]
-> - Má nota smá soya í staðinn fyrir Worcestershire sauce.
-1) Mise en place
-	1) Skera lauk, celery, gulrætur og hvítlauk
-	2) Undirbúa soð
-	3) Vigta hrísgrjón
-	4) Vigta Sykur
+1. Skera lauk, celery, gulrætur og hvítlauk. Undirbúa soð. Vigta hrísgrjón og sykur.
 
    ![Tómat súpa](tomato-soup-step1.jpg)
 
-
    ![Tómat súpa](tomato-soup-step2.jpg)
 
-1) Steikja grænmeti "onion always number first"
-	1) Lauk í 3-5 mín
-	2) Svo gulrætur og celery í 5 mín í viðbót
-	3) Hvítlauk í 2 mín
-	4) Bæta kryddum
-2) Setja tómat paste og rista í smá stund
-3) Bæta útí tómötum og soði
-4) Ná upp suðu
-5) Hrísgrjón í loka á og sjóða í 20 mín
-	1) Kveikjá á ofn og byrja sjóða egg
-6) Blanda súpu vel með töfrasprota
+2. Steikja lauk í 3-5 mín.
+3. Bæta við gulrótum og celery og steikja í 5 mín í viðbót.
+4. Bæta við hvítlauk í 2 mín. Bæta kryddum við.
+5. Setja tómat paste út í og rista í smá stund.
+6. Bæta út í tómötum og soði og ná upp suðu.
+7. Hrísgrjón út í, lok á og sjóða í 20 mín. Kveikja á ofni og byrja að sjóða egg.
+8. Blanda súpuna vel með töfrasprota.
 
    ![Tómat súpa](tomato-soup-step3.jpg)
 
-8) Bæta útí sykur og rjóma 
-9) Salt og pipar to taste.
+9. Bæta út í sykri og rjóma.
+10. Salt og pipar to taste.
 
-# Lifesum
+## Tips
+
+- Má nota smá soya í staðinn fyrir Worcestershire sauce.

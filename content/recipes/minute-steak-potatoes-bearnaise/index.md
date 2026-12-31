@@ -1,9 +1,9 @@
 ---
-title: "Mínútu steik kartöflur og béarnaise"
+title: "Mínútusteik, kartöflur og béarnaise"
 date: 2026-08-08
 draft: false
-description: "Mínútu steik kartöflur og béarnaise recipe."
-summary: "Mínútu steik kartöflur og béarnaise recipe."
+description: "Thin steak, oven potatoes and béarnaise."
+summary: "Thin steak, oven potatoes and béarnaise."
 prepTime: 20
 cookTime: 25
 servings: 3
@@ -12,19 +12,22 @@ nutrition:
   protein: 53
   fat: 91
   sodium: 121
-tags: [dinner]
+tags: [dinner, beef]
 cover:
   image: minute-steak-potatoes-bearnaise.jpg
-  alt: "Mínútu steik kartöflur og béarnaise"
+  alt: "Mínútusteik, kartöflur og béarnaise"
+  plate: [2.2, 31.8, 88.3, 75.5]
 ingredients:
-  - "~500g (170g/per) Mínútu steik (sirloin eða eitthvað álíka)"
-  - "– 750g (250/per) Bökunar kartöflur"
-  - "~200g (70g/per) Béarnaise"
+  - "500 g mínútusteik (170 g á mann)"
+  - "750 g bökunarkartöflur (250 g á mann)"
+  - "200 g béarnaise (70 g á mann)"
 ---
 
 ## Instructions
 
-1) Kartöflur Ofn kartöflur
-2) Þegar það eru ~ 10 mín eftir af kartöflum byrja að steikja kjöt ~1.5 - 2 mín á hlið
+1. Kartöflurnar í ofninn, sjá [Ofn kartöflur]({{< relref "/recipes/roasted-potatoes" >}}).
+2. Þegar það eru um 10 mín eftir af kartöflunum, byrja að steikja kjötið, 1.5-2 mín á hlið.
 
-## Lifesum
+## Tips
+
+- Sirloin eða eitthvað álíka.

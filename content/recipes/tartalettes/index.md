@@ -2,8 +2,8 @@
 title: "Tartalettur"
 date: 2026-08-08
 draft: false
-description: "Tartalettur recipe."
-summary: "Tartalettur recipe."
+description: "Chicken and white asparagus in a creamy sauce, in crisp shells."
+summary: "Chicken and white asparagus in a creamy sauce, in crisp shells."
 prepTime: 20
 cookTime: 30
 servings: 3
@@ -12,24 +12,22 @@ nutrition:
   protein: 9
   fat: 13
   sodium: 1
-tags: [dinner]
+tags: [dinner, chicken]
 cover:
   image: tartalettes.jpg
   alt: "Tartalettur"
+  plate: [1.2, 9.3, 84.4, 90.3]
 ingredients:
-  - "Kjúklingalæri 400 - 500 gr."
-  - "Dós af hvítum aspas"
-  - "Nota vökvan líka"
-  - "65 gr. smjöra"
-  - "50 gr hveiti (4 tbsp)"
-  - "350 ml kjúklinga soð"
-  - "15 Tartalettur"
-  - "Salt & Pipar"
-  - "(Optional) Steinselja"
+  - "400-500 g kjúklingalæri"
+  - "1 dós hvítur aspas (nota vökvann líka)"
+  - "65 g smjör"
+  - "50 g hveiti (4 tbsp)"
+  - "350 ml kjúklingasoð"
+  - "15 tartalettur"
+  - "salt og pipar"
+  - "steinselja (optional)"
 ---
 
-## Instructions
+## Photos
 
-1. Prepare ingredients as listed.
-2. Cook according to taste.
-3. Serve warm.
+![Tartalettur](tartalettes-step1.jpg)

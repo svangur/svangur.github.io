@@ -3,32 +3,24 @@
 baseURL = 'https://example.org/'
 locale = 'en-us'
 title = 'Svangur'
-theme = 'PaperMod'
 
 enableRobotsTXT = true
 
-# Unlisted-site hardening: no feeds, no sitemap, and (via the cascade below +
-# layouts/robots.txt) noindex on every page — the site stays reachable by URL
-# but is not advertised to crawlers.
+# Unlisted-site hardening: no feeds, no sitemap. baseof.html adds noindex to
+# every page and layouts/robots.txt denies all crawling.
 disableKinds = ['rss', 'sitemap']
 
+# Publish only the resized photos, not the full-size originals.
 [[cascade]]
-[cascade.params]
-robotsNoIndex = true
-
-[pagination]
-pagerSize = 12
+[cascade.build]
+publishResources = false
 
 [markup.goldmark.parser]
-# Lets the image render hook emit <figure> without an invalid wrapping <p>,
-# and enables ![...](img.jpg){width=400}-style attributes on images.
+# Lets the image render hook emit <figure> without an invalid wrapping <p>.
 wrapStandAloneImageWithinParagraph = false
-[markup.goldmark.parser.attribute]
-block = true
 
 [outputs]
-# JSON output powers PaperMod's built-in Fuse.js search
-home = ['HTML', 'JSON']
+home = ['HTML']
 
 [taxonomies]
 tag = 'tags'
@@ -36,37 +28,40 @@ tag = 'tags'
 [params]
 description = 'A collection of recipes'
 author = 'Rom'
-defaultTheme = 'auto'
 mainSections = ['recipes']
-ShowReadingTime = false
-ShowShareButtons = false
-ShowBreadCrumbs = true
-ShowCodeCopyButtons = false
-hideSummary = false
 
-[params.assets]
-favicon = 'favicon.svg'
-favicon16x16 = 'favicon-16.png'
-favicon32x32 = 'favicon-32.png'
-apple_touch_icon = 'apple-touch-icon.png'
-theme_color = '#1f2430'
-msapplication_TileColor = '#1f2430'
-
-[params.label]
-icon = 'burger.svg'
-iconHeight = 36
-
-[params.fuseOpts]
-# Default threshold (0.4) is too fuzzy: "chick" matches "whisk" and "chili".
-threshold = 0.25
-minMatchCharLength = 2
-keys = [
-  { name = 'title', weight = 3 },
-  { name = 'ingredients', weight = 2.5 },
-  { name = 'tags', weight = 2 },
-  { name = 'summary', weight = 1 },
-  { name = 'content', weight = 0.5 },
-]
-
-# No menu — the home page is the single browse surface. Tag term pages stay
-# reachable through the chips on each recipe.
+# The "What are you in the mood for?" buttons on the front page, in order.
+# tag = a recipe tag; maxTime = total minutes; minProtein = grams a serving.
+# Buttons that match no recipe are left out.
+[[params.moods]]
+name = '45 min or less'
+key = 'quick'
+maxTime = 45
+[[params.moods]]
+name = 'High protein'
+key = 'protein'
+minProtein = 50
+[[params.moods]]
+name = 'Pasta'
+key = 'pasta'
+[[params.moods]]
+name = 'Chicken'
+key = 'chicken'
+[[params.moods]]
+name = 'Beef'
+key = 'beef'
+[[params.moods]]
+name = 'Fish'
+key = 'fish'
+[[params.moods]]
+name = 'Soup'
+key = 'soup'
+[[params.moods]]
+name = 'Handheld'
+key = 'handheld'
+[[params.moods]]
+name = 'Sides and sauces'
+key = 'sides'
+[[params.moods]]
+name = 'Baking'
+key = 'baking'

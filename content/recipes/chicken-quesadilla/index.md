@@ -1,23 +1,21 @@
 ---
-title: "Chicken quasadila"
+title: "Chicken quesadilla"
 date: 2026-08-08
 draft: true
-description: "Chicken quasadila recipe."
-summary: "Chicken quasadila recipe."
-prepTime: 15
-cookTime: 30
-servings: 4
-tags: [dinner]
+description: "Chicken, peppers and cheese in a crisp tortilla."
+summary: "Chicken, peppers and cheese in a crisp tortilla."
+tags: [dinner, chicken, handheld]
 cover:
   image: chicken-quesadilla.jpg
-  alt: "Chicken quasadila"
-ingredients:
-  - "1 portion main ingredient"
-  - "Salt & pepper to taste"
+  alt: "Chicken quesadilla"
 ---
 
-## Instructions
+## Photos
 
-1. Prepare ingredients as listed.
-2. Cook according to taste.
-3. Serve warm.
+![Chicken quesadilla](chicken-quesadilla-step1.jpg)
+
+![Chicken quesadilla](chicken-quesadilla-step2.jpg)
+
+![Chicken quesadilla](chicken-quesadilla-step3.jpg)
+
+![Chicken quesadilla](chicken-quesadilla-step4.jpg)

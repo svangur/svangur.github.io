@@ -1,26 +1,25 @@
 ---
-title: "Bolognese from Hakk og Spagetti"
+title: "Lasagna"
 date: 2026-08-08
 draft: true
-description: "Bolognese from Hakk og Spagetti recipe."
-summary: "Bolognese from Hakk og Spagetti recipe."
-prepTime: 15
-cookTime: 30
-servings: 4
-tags: [dinner]
+description: "Bolognese and a béchamel or Mornay."
+summary: "Bolognese and a béchamel or Mornay."
+tags: [dinner, pasta, beef]
 ingredients:
-  - "1 portion main ingredient"
-  - "Salt & pepper to taste"
+  - name: "Bolognese"
+    items:
+      - "bolognese (from Hakk og Spagetti)"
+  - name: "Béchamel or Mornay"
+    items:
+      - "50 g butter"
+      - "50 g wheat flour"
+      - "400 g milk"
+      - "100 g parmesan"
+      - "nutmeg"
+      - "salt"
+      - "pepper"
 ---
 
-## Instructions
+## Tips
 
-# Bolognese from Hakk og Spagetti
-# Bechamel or Mornay
-- Butter 50gr.
-- Wheat 50gr.
-- Milk 400gr.
-- Parmesan 100gr.
-- Nutmeg
-- Salt
-- Pepper
+- The bolognese is from [Hakk og Spagetti]({{< relref "/recipes/bolognese-spaghetti" >}}).

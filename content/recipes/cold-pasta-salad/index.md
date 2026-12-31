@@ -2,8 +2,8 @@
 title: "Kalt pasta salat"
 date: 2026-08-08
 draft: false
-description: "Kalt pasta salat recipe."
-summary: "Kalt pasta salat recipe."
+description: "Chicken, bacon, olives and crunchy vegetables in a basil and parmesan dressing."
+summary: "Chicken, bacon, olives and crunchy vegetables in a basil and parmesan dressing."
 prepTime: 30
 cookTime: 30
 servings: 4
@@ -11,36 +11,44 @@ nutrition:
   calories: 1032
   protein: 65
   fat: 51
-tags: [dinner]
+tags: [dinner, pasta, chicken]
+source: "https://www.youtube.com/watch?v=lkDat_Map10"
 cover:
   image: cold-pasta-salad.jpg
   alt: "Kalt pasta salat"
+  plate: [8.4, 9.3, 84.9, 81.3]
 ingredients:
-  - "400 gr. pasta"
-  - "2x Kjúlkinabringur (ca. 450g)"
-  - "Mayo (70gr.)"
-  - "Sýrður (100gr.)"
-  - "70gr. Parmesan (+ smá extra til að setja í endan)"
-  - "2 hvítlauk"
-  - "Slatti af Basil"
-  - "1/2 beikon (175g)"
-  - "!IMG_3522.jpeg"
-  - "1 Rauð paprika (ca. 120g)"
-  - "1 Gul paprika (ca. 120g)"
-  - "1 Stilka celery (ca. 60g)"
-  - "2 Stilka vorlauk (ca 20g)"
-  - "1 krukka kalmata ólífur"
-  - "!IMG_3525.jpeg|500"
+  - name: ""
+    items:
+      - "400 g pasta"
+      - "450 g kjúklingabringur (2)"
+      - "175 g beikon (½ pakki)"
+      - "1 krukka kalamata ólífur"
+      - "120 g rauð paprika (1)"
+      - "120 g gul paprika (1)"
+      - "60 g celery (1 stilkur)"
+      - "20 g vorlaukur (2 stilkar)"
+  - name: "Sósa"
+    items:
+      - "70 g mayo"
+      - "100 g sýrður"
+      - "70 g parmesan (og smá extra í endann)"
+      - "2 hvítlauksgeirar"
+      - "slatti af basil"
 ---
 
 ## Instructions
 
-[See](https://www.youtube.com/watch?v=lkDat_Map10)
-> [!info]
-- Setja Mayo, sýrðan, hvítlauk og basil í blandara
+1. Skera grænmetið og hafa allt klárt.
+
+   ![Kalt pasta salat](cold-pasta-salad-step1.jpg)
+
+   ![Kalt pasta salat](cold-pasta-salad-step2.jpg)
+
+2. Setja mayo, sýrðan, hvítlauk og basil í blandara.
 
    ![Kalt pasta salat](cold-pasta-salad-step3.jpg)
 
-- Mixa öllu saman og vola!
+   ![Kalt pasta salat](cold-pasta-salad-step4.jpg)
 
-# Lifesum
+3. Mixa öllu saman og voilà!

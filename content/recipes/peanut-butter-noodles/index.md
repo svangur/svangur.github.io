@@ -1,9 +1,9 @@
 ---
-title: "Peanut butter núður"
+title: "Peanut butter núðlur"
 date: 2026-08-08
 draft: false
-description: "Peanut butter núður recipe."
-summary: "Peanut butter núður recipe."
+description: "Oven roasted chicken thighs and noodles in a salty peanut sauce."
+summary: "Oven roasted chicken thighs and noodles in a salty peanut sauce."
 prepTime: 25
 cookTime: 30
 servings: 2
@@ -12,48 +12,46 @@ nutrition:
   protein: 36
   fat: 44
   sodium: 95
-tags: [dinner]
+tags: [dinner, chicken]
+source: "https://aaronandclaire.com/peanut-butter-noodles/"
 cover:
   image: peanut-butter-noodles.jpg
-  alt: "Peanut butter núður"
+  alt: "Peanut butter núðlur"
+  plate: [0.7, 28.5, 93.5, 73.7]
 ingredients:
-  - "Kjúlkingalæri 4 stykki  350 -400 gr."
-  - "Núðlur 250 gr.  (ca. 80-90 gr/mann)"
-  - "--- Aromatics & garnish (2 portion) ---"
-  - "2-3 vorlaukur 50 gr."
-  - "3 hvítlaukur (10g)"
-  - "Engifer (6 gr)"
-  - "Peanut (20 gr.)"
-  - "--- Peanut butter sósa (Portion) ---"
-  - "Creamy peanut butter 3tbsp ( 50 gr)"
-  - "Soya sause 1 tbsp (12 gr)"
-  - "Oyster sause 1 tbsp (12 gr)"
-  - "Vinager 1 tsp"
-  - "Toasted sesame 1 tbsp"
-  - "1/2 tbsp chicken bouillon powerder"
-  - "Chili pepper flakes  (gochugaru)"
+  - name: ""
+    items:
+      - "350-400 g kjúklingalæri (4 stykki)"
+      - "250 g núðlur (80-90 g á mann)"
+  - name: "Aromatics and garnish (2 portions)"
+    items:
+      - "50 g vorlaukur (2-3)"
+      - "10 g hvítlaukur (3 geirar)"
+      - "6 g engifer"
+      - "20 g peanuts"
+  - name: "Peanut butter sósa (1 portion)"
+    items:
+      - "50 g creamy peanut butter (3 tbsp)"
+      - "12 g soya sauce (1 tbsp)"
+      - "12 g oyster sauce (1 tbsp)"
+      - "1 tsp vinegar"
+      - "1 tbsp toasted sesame"
+      - "½ tbsp chicken bouillon powder"
+      - "chili pepper flakes (gochugaru)"
 ---
 
 ## Instructions
 
-> [!info]
-[See](https://aaronandclaire.com/peanut-butter-noodles/)
-- Krydda kjúklingalæri með salt og pipar
-- Setja á ofnplötu
-- Elda í 200c ofni i ca. 30 mín
+1. Krydda kjúklingalærin með salti og pipar og setja á ofnplötu.
+2. Elda í 200C ofni í um 30 mín.
+3. Blanda sósuna.
 
-- Blanda sósu
+   ![Peanut butter núðlur](peanut-butter-noodles-step1.jpg)
 
-- Byrja að sjóða núðlur
-- Hita smá olíu á pönnu
-- Steikja hvíta partinn af vorlauknum í olíunni.
-- Eftir smá stund 1-2 mín
-- Bæta við engiferi og hvítlauk
-- Eftir ca 2 mín hella sósunni út á.
-	- Má endilega bæta núðlu vatni útí
-- Lækka hita og bíða eftir núðlur er tilbúnar.
-- Setja núðlur útá pönnuna og hræra vel
-- Plate up
-	- Garnish með græna af vorlauk og chopped peanuts
-
-# Lifesum
+4. Byrja að sjóða núðlur.
+5. Hita smá olíu á pönnu og steikja hvíta partinn af vorlauknum í 1-2 mín.
+6. Bæta við engiferi og hvítlauk.
+7. Eftir um 2 mín hella sósunni út á. Má endilega bæta núðluvatni út í.
+8. Lækka hita og bíða þar til núðlurnar eru tilbúnar.
+9. Setja núðlur út á pönnuna og hræra vel.
+10. Plate up. Garnish með græna partinum af vorlauknum og chopped peanuts.

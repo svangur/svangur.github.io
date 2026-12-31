@@ -1,48 +1,43 @@
 ---
-title: "Púðurskykursmarengs með rjóma"
+title: "Púðursykursmarengs með rjóma"
 date: 2026-08-08
 draft: false
-description: "Púðurskykursmarengs með rjóma recipe."
-summary: "Púðurskykursmarengs með rjóma recipe."
-prepTime: 15
-cookTime: 30
-servings: 4
+description: "Two crisp brown sugar layers with whipped cream between."
+summary: "Two crisp brown sugar layers with whipped cream between."
+cookTime: 60
 tags: [baking, dessert]
 cover:
   image: brown-sugar-meringue.jpg
-  alt: "Púðurskykursmarengs með rjóma"
+  alt: "Púðursykursmarengs með rjóma"
+  plate: [21.8, 15, 73.4, 55.2]
 ingredients:
-  - "4-5 Eggjahvítur (eftir stærð)"
-  - "270 gr púðursykur (3.5 - 4dl)"
-  - "500ml rjómi"
+  - "4-5 eggjahvítur (eftir stærð)"
+  - "270 g púðursykur (3.5-4 dl)"
+  - "500 ml rjómi"
 ---
 
 ## Instructions
 
-- þeyta eggjahvítur aðeins
-- Bæta púðursykur útí rólega og halda áfram að þeyta
-- Þeyta þar til marengs er orðin stífur
-- Inní 145-150C ofn (ekki blástur) í 50-60mín
-- 2x 22.5cm hringir
+1. Teikna tvo 22,5 cm hringi á bökunarpappír.
 
-   ![Púðurskykursmarengs með rjóma](brown-sugar-meringue-step1.jpg)
+   ![Púðursykursmarengs með rjóma](brown-sugar-meringue-step1.jpg)
 
+2. Þeyta eggjahvíturnar aðeins.
 
+   ![Púðursykursmarengs með rjóma](brown-sugar-meringue-step2.jpg)
 
-   ![Púðurskykursmarengs með rjóma](brown-sugar-meringue-step2.jpg)
+3. Bæta púðursykri út í rólega og halda áfram að þeyta.
 
+   ![Púðursykursmarengs með rjóma](brown-sugar-meringue-step3.jpg)
 
+4. Þeyta þar til marengsinn er orðinn stífur.
 
-   ![Púðurskykursmarengs með rjóma](brown-sugar-meringue-step3.jpg)
+   ![Púðursykursmarengs með rjóma](brown-sugar-meringue-step4.jpg)
 
+5. Setja marengsinn á hringina.
 
+   ![Púðursykursmarengs með rjóma](brown-sugar-meringue-step5.jpg)
 
-   ![Púðurskykursmarengs með rjóma](brown-sugar-meringue-step4.jpg)
+6. Inn í 145-150C ofn (ekki blástur) í 50-60 mín.
 
-
-
-   ![Púðurskykursmarengs með rjóma](brown-sugar-meringue-step5.jpg)
-
-
-
-   ![Púðurskykursmarengs með rjóma](brown-sugar-meringue-step6.jpg)
+   ![Púðursykursmarengs með rjóma](brown-sugar-meringue-step6.jpg)

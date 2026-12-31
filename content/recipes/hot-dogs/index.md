@@ -2,8 +2,8 @@
 title: "Pylsur"
 date: 2026-08-08
 draft: false
-description: "Pylsur recipe."
-summary: "Pylsur recipe."
+description: "Eina með öllu."
+summary: "Eina með öllu."
 prepTime: 10
 cookTime: 30
 servings: 1
@@ -12,22 +12,17 @@ nutrition:
   protein: 15
   fat: 24
   sodium: 1214
-tags: [dinner]
+tags: [dinner, handheld, pork]
 cover:
   image: hot-dogs.jpg
   alt: "Pylsur"
+  plate: [7.4, 16.3, 84.4, 96]
 ingredients:
-  - "1 stk. Vínarpylsa (56 gr.)"
-  - "1 stk. Pylsubrauð (54 gr.)"
-  - "Steikur laukur (12 gr.)"
-  - "Laukur (12 gr.)"
-  - "Remólaði (12 gr.)"
-  - "Sinnep (12 gr.)"
-  - "Tómatsósa (22 gr.)"
+  - "1 vínarpylsa (56 g)"
+  - "1 pylsubrauð (54 g)"
+  - "12 g steiktur laukur"
+  - "12 g laukur"
+  - "12 g remúlaði"
+  - "12 g sinnep"
+  - "22 g tómatsósa"
 ---
-
-## Instructions
-
-1. Prepare ingredients as listed.
-2. Cook according to taste.
-3. Serve warm.

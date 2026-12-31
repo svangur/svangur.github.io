@@ -2,20 +2,19 @@
 title: "Sticky chili chicken"
 date: 2026-08-08
 draft: false
-description: "Sticky chili chicken recipe."
-summary: "Sticky chili chicken recipe."
-prepTime: 15
-cookTime: 30
-servings: 4
-tags: [dinner]
+description: "Sticky chicken with sesame rice and carrots."
+summary: "Sticky chicken with sesame rice and carrots."
+tags: [dinner, chicken]
 cover:
   image: sticky-chili-chicken.jpg
   alt: "Sticky chili chicken"
-ingredients:
-  - "1 portion main ingredient"
-  - "Salt & pepper to taste"
+  plate: [6, 4.1, 92.6, 97.9]
 ---
 
-## Instructions
+## Photos
 
-Hrísgrjón með sesam olíu og sesam fræjum
+![Sticky chili chicken](sticky-chili-chicken-step1.jpg)
+
+## Tips
+
+- Hrísgrjón með sesamolíu og sesamfræjum.

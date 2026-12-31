@@ -1,86 +1,89 @@
-{{- /* Custom two-column recipe layout: split hero (info | photo), then a
-sticky ingredients card beside the method column. Originally derived from
-PaperMod's single.html but intentionally divergent now — after theme updates
-only the shared partials (breadcrumbs, cover, post_meta, anchored_headings,
-share_icons…) need to keep working, not the page structure. */ -}}
+{{- define "head" }}
+{{ partial "recipe_schema.html" . }}
+{{- end }}
 {{- define "main" }}
-
-<article class="post-single recipe-page">
-  {{- $hasCover := .Params.cover.image }}
-  <div class="recipe-hero{{ if not $hasCover }} recipe-hero-nomedia{{ end }}">
-    <header class="recipe-hero-info post-header">
-      <h1 class="post-title entry-hint-parent">
-        {{- .Title }}
-        {{- if .Draft }} <span class="recipe-draft-hint">Draft</span>{{ end }}
-      </h1>
-      {{- with .Description }}
-      <div class="post-description">{{ . }}</div>
-      {{- end }}
-      {{- partial "recipe_meta.html" . }}
-      {{- if not (.Param "hideMeta") }}
-      <div class="post-meta">
-        {{- partial "post_meta.html" . -}}
-        {{- partial "translation_list.html" . -}}
+{{- $total := partial "functions/total.html" . }}
+{{- $n := .Params.nutrition | default dict }}
+{{- /* The body has up to three sections: Instructions, Photos and Tips. */}}
+{{- $sec := dict }}
+{{- range split .Content "<h2 " }}
+  {{- with index (findRESubmatch `(?s)^id="?([a-z]+)[^>]*>[^<]*</h2>(.*)$` .) 0 }}{{ $sec = merge $sec (dict (index . 1) (index . 2)) }}{{ end }}
+{{- end }}
+{{- range $k, $v := $sec }}{{ if not (in (slice "instructions" "photos" "tips") $k) }}{{ errorf "%s: unknown section %q. Use Instructions, Photos and Tips." $.File.Path $k }}{{ end }}{{ end }}
+{{- $steps := replaceRE `<li>(.+?)</li>` "<li><p>$1</p></li>" ($sec.instructions | default "") }}
+<main class="recipe" data-slug="{{ .File.ContentBaseName }}" data-title="{{ .Title }}" data-servings="{{ .Params.servings | default 1 }}">
+<section class="rh">
+  <div class="rtop"><a class="icon" href="{{ site.Home.RelPermalink }}" data-back aria-label="Back to recipes">{{ partial "icon.html" "back" }}</a>{{ partial "theme_toggle.html" . }}</div>
+  <div class="rg">
+    <div>
+      <h1>{{ .Title }}</h1>
+      {{- with .Description }}<p class="sub">{{ . }}</p>{{ end }}
+      {{- if or $total $n.calories $n.protein }}
+      <div class="facts">
+        {{- if $total }}<div class="fact"><b>{{ $total }}</b>{{ if .Params.prepTime }}minutes{{ else }}min cooking{{ end }}</div>{{ end }}
+        {{- with $n.calories }}<div class="fact"><b>{{ . }}</b>kcal</div>{{ end }}
+        {{- with $n.protein }}<div class="fact"><b>{{ . }} g</b>protein</div>{{ end }}
       </div>
       {{- end }}
-    </header>
-    {{- if $hasCover }}
-    <div class="recipe-hero-media">
-      {{- partial "cover.html" (dict "cxt" . "IsSingle" true "isHidden" false) }}
+      {{- if $steps }}<button class="cta" type="button" data-cook hidden>{{ partial "icon.html" "play" }}Start cooking</button>{{ end }}
     </div>
+    <div class="rp">{{ partial "plate.html" (dict "page" . "sizes" "(min-width:860px) 520px, 88vw" "eager" true) }}</div>
+  </div>
+</section>
+<div class="tabs" role="group" aria-label="Show"><button class="tab" type="button" data-tab="ing" aria-pressed="true">Ingredients</button><button class="tab" type="button" data-tab="steps" aria-pressed="false">Steps</button></div>
+<div class="body" data-show="ing">
+  <div class="ingp">
+    <div class="panel" id="ingredients">
+      <div class="inghead"><h2>Ingredients</h2>
+      {{- if .Params.ingredients }}
+        <div class="stepper" hidden><button type="button" data-sv="-1" aria-label="Fewer">{{ partial "icon.html" "minus" }}</button><span aria-live="polite">{{ if .Params.servings }}<b data-svn>{{ .Params.servings }}</b> <span data-svw>{{ cond (eq .Params.servings 1) "serving" "servings" }}</span>{{ else }}<b data-svn>1</b>× recipe{{ end }}</span><button type="button" data-sv="1" aria-label="More">{{ partial "icon.html" "plus" }}</button></div>
+      {{- end }}
+      </div>
+      {{ partial "ingredients.html" . }}
+    </div>
+    {{- with .Params.mealprep }}
+    <div class="panel"><h2>Leftovers</h2><dl class="rows">
+      {{- range slice (slice "yields" "Makes") (slice "fridge" "Fridge") (slice "freezer" "Freezer") (slice "reheat" "Reheat") }}{{ $r := . }}{{ with index $.Params.mealprep (index . 0) }}<div><dt>{{ index $r 1 }}</dt><dd>{{ . }}</dd></div>{{ end }}{{ end }}
+    </dl></div>
+    {{- end }}
+    {{- if $n }}
+    <details class="panel"><summary><h2>Nutrition</h2></summary><p class="mute">Per serving</p><dl class="rows">
+      {{- range slice (slice "calories" "Calories" "kcal") (slice "protein" "Protein" "g") (slice "carbs" "Carbohydrates" "g") (slice "sugar" "Sugar" "g") (slice "fiber" "Fiber" "g") (slice "fat" "Fat" "g") (slice "sodium" "Sodium" "mg") }}
+        {{- $r := . }}{{ with index $n (index . 0) }}<div><dt>{{ index $r 1 }}</dt><dd>{{ . }} {{ index $r 2 }}</dd></div>{{ end }}
+      {{- end }}
+    </dl></details>
     {{- end }}
   </div>
-
-  <div class="recipe-columns">
-    <aside class="recipe-ingredients-col" id="ingredients">
-      {{- if .Params.nutrition }}
-      {{- /* CSS-only tabs: hidden radios drive which panel is visible. */}}
-      <div class="recipe-tabs">
-        <input type="radio" name="recipe-tab" id="tab-ingredients" checked>
-        <input type="radio" name="recipe-tab" id="tab-nutrition">
-        <div class="recipe-tab-labels">
-          <label for="tab-ingredients">Ingredients</label>
-          <label for="tab-nutrition">Nutrition</label>
-        </div>
-        <div class="recipe-tab-panel recipe-tab-panel-ingredients">
-          {{- partial "recipe_ingredients.html" . }}
-        </div>
-        <div class="recipe-tab-panel recipe-tab-panel-nutrition">
-          {{- partial "recipe_nutrition.html" . }}
-        </div>
-      </div>
-      {{- else }}
-      {{- partial "recipe_ingredients.html" . }}
-      {{- end }}
-      {{- partial "recipe_mealprep.html" . }}
-    </aside>
-    <div class="recipe-method-col">
-      {{- if (.Param "ShowToc") }}
-      {{- partial "toc.html" . }}
-      {{- end }}
-      {{- if .Content }}
-      <div class="post-content md-content">
-        {{- if not (.Param "disableAnchoredHeadings") }}
-        {{- partial "anchored_headings.html" .Content -}}
-        {{- else }}{{ .Content }}{{ end }}
-      </div>
-      {{- end }}
-      {{- partial "extend_post_content.html" . }}
-    </div>
+  <div class="stepp">
+    <h2 class="sh">Steps</h2>
+    <p class="mute scaled" id="scaled" hidden>Amounts written inside the steps are for the original recipe.</p>
+    {{- if $steps }}
+    <div class="steps">{{ $steps | safeHTML }}</div>
+    {{- else }}
+    <p class="todo">{{ if .Params.source }}No steps written down here yet. The original recipe has them.{{ else }}No steps written down for this one yet.{{ end }}</p>
+    {{- end }}
+    {{- with .Params.source }}<p><a class="src" href="{{ . }}" target="_blank" rel="noopener noreferrer">{{ partial "icon.html" "link" }}{{ if findRE `youtu` . }}Watch the video{{ else }}See the original recipe{{ end }}</a></p>{{ end }}
+    {{- with $sec.tips }}<div class="tips"><h2>Notes for next time</h2>{{ . | safeHTML }}</div>{{ end }}
+    {{- with $sec.photos }}<div class="photos"><h2>Photos</h2><div>{{ . | safeHTML }}</div></div>{{ end }}
+    {{- $more := slice }}{{ range site.Params.moods }}{{ if in ($.Params.tags | default slice) .key }}{{ $more = $more | append . }}{{ end }}{{ end }}
+    {{- with $more }}<nav class="more" aria-label="More like this"><h2>More like this</h2>{{ range . }}<a class="pill" href="{{ site.Home.RelPermalink }}?mood={{ .key }}">{{ .name }}</a>{{ end }}</nav>{{ end }}
   </div>
-
-  {{- if (and site.Params.ShowShareButtons (ne .Params.disableShare true)) }}
-  <footer class="post-footer">
-    {{- partial "share_icons.html" . -}}
-  </footer>
-  {{- end }}
-
-  {{- if (.Param "comments") }}
-  {{- partial "comments.html" . }}
-  {{- end }}
-</article>
-{{- if .Params.servings }}
-{{- partial "recipe_scaler.html" . }}
+</div>
+{{- if $steps }}
+<div class="dock" hidden><button class="cta" type="button" data-cook>{{ partial "icon.html" "play" }}Start cooking</button></div>
+<dialog class="cook" id="cook" aria-label="Cooking view">
+  <header class="ctop"><button class="icon" type="button" data-close aria-label="Close cooking view">{{ partial "icon.html" "x" }}</button><span class="ctitle">{{ .Title }}</span>{{ if .Params.ingredients }}<button class="cing" type="button" data-drawer aria-expanded="false">{{ partial "icon.html" "list" }}<span>Ingredients</span></button>{{ end }}</header>
+  <div class="dots"></div>
+  <div class="chips" aria-live="polite"></div>
+  <div class="cmain"><div class="cimgs"></div><div class="ctext"><span class="csec"></span><p></p><button class="timer" type="button">{{ partial "icon.html" "clock" }}<span></span></button></div></div>
+  <div class="drawer" hidden></div>
+  <footer class="cnav"><button class="cprev" type="button">{{ partial "icon.html" "back" }}<span>Back</span></button><button class="cnext" type="button"><span>Next</span>{{ partial "icon.html" "next" }}</button></footer>
+</dialog>
 {{- end }}
-
-{{- end }}{{/* end main */}}
+</main>
+{{- end }}
+{{- define "scripts" }}
+{{- with resources.Get "js/recipe.js" | minify | fingerprint }}
+<script defer src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}"></script>
+{{- end }}
+{{- end }}

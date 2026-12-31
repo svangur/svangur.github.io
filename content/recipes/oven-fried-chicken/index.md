@@ -2,21 +2,19 @@
 title: "Oven \"fried\" chicken"
 date: 2026-08-08
 draft: false
-description: "Oven \"fried\" chicken recipe."
-summary: "Oven \"fried\" chicken recipe."
-prepTime: 15
-cookTime: 30
-servings: 4
-tags: [dinner]
+description: "Crisp chicken thighs without the deep fryer."
+summary: "Crisp chicken thighs without the deep fryer."
+cookTime: 35
+tags: [dinner, chicken]
+source: "https://www.thecookierookie.com/baked-fried-chicken/"
 cover:
   image: oven-fried-chicken.jpg
   alt: "Oven \"fried\" chicken"
 ingredients:
-  - "1 portion main ingredient"
-  - "Salt & pepper to taste"
+  - "kjúklingalæri"
 ---
 
 ## Instructions
 
-- kjúlalæri 205c 20mín, flip 15 220c
-https://www.thecookierookie.com/baked-fried-chicken/
+1. Kjúklingalæri í ofn, 205C í 20 mín.
+2. Snúa við og baka í 15 mín við 220C.

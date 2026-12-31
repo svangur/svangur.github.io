@@ -2,8 +2,8 @@
 title: "Carbonara"
 date: 2026-08-08
 draft: false
-description: "Carbonara recipe."
-summary: "Carbonara recipe."
+description: "Bacon, egg, parmesan and pasta water. Nothing else."
+summary: "Bacon, egg, parmesan and pasta water. Nothing else."
 prepTime: 20
 cookTime: 5
 servings: 3
@@ -12,43 +12,41 @@ nutrition:
   protein: 38
   fat: 36
   sodium: 2085
-tags: [dinner]
+tags: [dinner, pasta, pork]
 cover:
   image: carbonara.jpg
   alt: "Carbonara"
+  plate: [9.8, 19.5, 74.4, 69.9]
 ingredients:
-  - "200gr. Bacon"
-  - "2x Egg"
-  - "2x Egg yolk"
-  - "100gr Parmesan"
-  - "400gr. Spagetti"
+  - "200 g bacon"
+  - "2 eggs"
+  - "2 egg yolks"
+  - "100 g parmesan"
+  - "400 g spaghetti"
 ---
 
 ## Instructions
 
-1)  Fry bacon
-2)  Start boiling pasta
-3)  In a bowl mix egg, egg yolks and parmesan. Whisk and add pepper.
-4) Drain bacon fat
-5) Temper egg by adding hot starchy pasta cooking water. A little at a time to ensure not to cook the eggs.
-6) Add spagetti to pan with the bacon and toss with the carbonara mixture. Add pasta cooking water until smooth.
+1. Fry the bacon.
+2. Start boiling the pasta.
+3. In a bowl, mix eggs, egg yolks and parmesan. Whisk and add pepper.
 
    ![Carbonara](carbonara-step1.jpg)
 
+   ![Carbonara](carbonara-step3.jpg)
+
+4. Drain the bacon fat.
 
    ![Carbonara](carbonara-step2.jpg)
 
-
-   ![Carbonara](carbonara-step3.jpg)
-
+5. Temper the egg with hot, starchy pasta water. A little at a time, so the eggs do not cook.
 
    ![Carbonara](carbonara-step4.jpg)
 
+6. Add the spaghetti to the pan with the bacon and toss with the egg mixture. Add pasta water until smooth.
 
    ![Carbonara](carbonara-step5.jpg)
 
-# Lifesum
-
 ## Tips
 
-> - Hard in a small pan
+- Hard in a small pan.

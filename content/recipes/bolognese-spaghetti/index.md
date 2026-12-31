@@ -2,8 +2,8 @@
 title: "Hakk og Spagetti"
 date: 2026-08-08
 draft: false
-description: "Hakk og Spagetti recipe."
-summary: "Hakk og Spagetti recipe."
+description: "Low and slow for as long as you have time for. Parmesan is not optional."
+summary: "Low and slow for as long as you have time for. Parmesan is not optional."
 prepTime: 40
 cookTime: 20
 servings: 6
@@ -12,74 +12,76 @@ nutrition:
   protein: 44
   fat: 19
   sodium: 783
-tags: [dinner]
-cover:
-  image: bolognese-spaghetti.jpg
-  alt: "Hakk og Spagetti"
-ingredients:
-  - "500gr Ground beef (12%)"
-  - "~140gr. (1 stk.) Laukur"
-  - "~150gr. (2x stórar) Gulrætur"
-  - "~90gr. (2x stiklar) Celery"
-  - "10gr (5-6 cloves) Garlic"
-  - "~40-50gr. (3-4 tbsp) Tomato concentrate"
-  - "400gr. (1 can 'Mutti') Crushed tomato"
-  - "400ml Chicken or Beef stock"
-  - "100gr. Milk"
-  - "1tbsp. Worcestershire sauce"
-  - "1tbsp. Dijon"
-  - "2tbsp. Ketchup"
-  - "~120gr. /person Pasta"
-  - "~20gr. /person Parmesan"
-  - "1tbsp. Olive oil"
-  - "Garlic powder"
-  - "Onion powder"
-  - "Cumin"
-  - "Sweet paprika"
-  - "Herb de provence"
-  - "Salt & Pepper"
-  - "Mirepoix"
-  - "!IMG_3824.jpeg"
 mealprep:
   yields: "1400 gr."
   fridge: "3–4 days"
   freezer: "2–3 months"
+tags: [dinner, pasta, beef]
+cover:
+  image: bolognese-spaghetti.jpg
+  alt: "Hakk og Spagetti"
+  plate: [14.6, 17.5, 80.1, 64.1]
+ingredients:
+  - name: "Vegetables"
+    items:
+      - "140 g laukur (1)"
+      - "150 g gulrætur (2 stórar)"
+      - "90 g celery (2 stiklar)"
+      - "10 g garlic (5-6 cloves)"
+  - name: "Sauce"
+    items:
+      - "500 g ground beef (12%)"
+      - "40-50 g tomato concentrate (3-4 tbsp)"
+      - "400 g crushed tomato (1 can Mutti)"
+      - "400 ml stock (chicken or beef)"
+      - "100 g milk"
+      - "1 tbsp Worcestershire sauce"
+      - "1 tbsp Dijon"
+      - "2 tbsp ketchup"
+      - "1 tbsp olive oil"
+      - "garlic powder, onion powder, cumin, sweet paprika, herbs de Provence, salt and pepper"
+  - name: "To serve"
+    items:
+      - "720 g pasta (120 g a person)"
+      - "120 g parmesan (20 g a person)"
+      - "parsley (optional)"
 ---
 
 ## Instructions
 
-1) Cut vegetables
-2) Sauté onions in 1 tbsp. oil for ~5mins.
-3) Add carrots & celery and sauté for another ~5mins.
-4) Add garlic and sauté for 1-2min.
-5) Remove vegetables from pan and store in bowl
-6) Brown the beef
-	1) Spice to taste
-7) Add back vegetables mix well.
-8) Add tomato concentrate mix well and cooked for a few minutes
-9) Add crushed tomatoes and stock
-10) Worcestershire + Dijon + Ketchup + Milk
-11) Cook covered at low heat for as long as you have time for.
-12) Cook uncovered to desired thickens (~20 mins.)
-13) Cook pasta
+### Sauce
+
+1. Cut the vegetables.
+
+   ![Hakk og Spagetti](bolognese-spaghetti-step1.jpg)
+
+2. Sauté the onions in 1 tbsp of oil for about 5 mins.
+3. Add carrots and celery and sauté for another 5 mins.
 
    ![Hakk og Spagetti](bolognese-spaghetti-step2.jpg)
 
-
+4. Add garlic and sauté for 1-2 min. Take the vegetables out of the pan and set aside.
+5. Brown the beef. Spice to taste.
+6. Add the vegetables back and mix well.
 
    ![Hakk og Spagetti](bolognese-spaghetti-step3.jpg)
 
-
+7. Add tomato concentrate, mix well and cook for a few minutes.
+8. Add crushed tomatoes and stock.
+9. Add Worcestershire, Dijon, ketchup and milk.
+10. Cook covered at low heat for as long as you have time for.
+11. Cook uncovered until it is as thick as you want, about 20 mins.
 
    ![Hakk og Spagetti](bolognese-spaghetti-step4.jpg)
 
-1) Add on portion of bolognese (~233gr.) and portion of pasta (~250gr.) to a pan and add ~2 ladles of starchy pasta cooking water and toss till emulsified.
-2) Serve topped with parmesan (NOT optional) and parsley (optional)
- 
-# Lifesum
+### Pasta
+
+1. Cook the pasta.
+2. Put a portion of bolognese (about 233 g) and a portion of pasta (about 250 g) in a pan. Add about 2 ladles of starchy pasta water and toss until emulsified.
+3. Serve with parmesan (NOT optional) and parsley (optional).
 
 ## Tips
 
-> - - Dry pasta: 370gr - Cooked 790gr.
-> - -	~ 250gr. cooked pasta per/portion
-> - - 233gr.  Bolognese per/portion
+- 370 g of dry pasta is 790 g cooked.
+- About 250 g of cooked pasta per portion.
+- About 233 g of bolognese per portion.

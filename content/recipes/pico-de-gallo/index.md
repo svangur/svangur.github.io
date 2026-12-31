@@ -2,26 +2,25 @@
 title: "Pico de Gallo"
 date: 2026-08-08
 draft: false
-description: "Pico de Gallo recipe."
-summary: "Pico de Gallo recipe."
+description: "Tomato, red onion and cilantro. Goes on almost anything."
+summary: "Tomato, red onion and cilantro. Goes on almost anything."
 prepTime: 15
 cookTime: 5
 servings: 2
-tags: [components, sauce]
+tags: [components, sauce, sides]
 cover:
   image: pico-de-gallo.jpg
   alt: "Pico de Gallo"
+  plate: [11.2, 4.1, 90.2, 76.9]
 ingredients:
-  - "1/2 Red onion (50-60 gr.)"
-  - "10x Cherry tomatos (130 gr.)"
-  - "Bunch of koríander **Cilantro**"
-  - "Optional: **Jalapeño or serrano chilies**"
-  - "1 tbsp olive oil (~10 gr.)"
-  - "Salt & pepper"
+  - "50-60 g red onion (½)"
+  - "130 g cherry tomatoes (10)"
+  - "1 bunch kóríander / cilantro"
+  - "jalapeño or serrano chilies (optional)"
+  - "10 g olive oil (1 tbsp)"
+  - "salt and pepper"
 ---
 
-## Instructions
+## Photos
 
-1. Prepare ingredients as listed.
-2. Cook according to taste.
-3. Serve warm.
+![Pico de Gallo](pico-de-gallo-step1.jpg)

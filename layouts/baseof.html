@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>{{ if not .IsHome }}{{ .Title }} | {{ end }}{{ site.Title }}</title>
+<meta name="description" content="{{ .Description | default site.Params.description }}">
+<link rel="canonical" href="{{ .Permalink }}">
+<meta property="og:title" content="{{ .Title }}">
+<meta property="og:description" content="{{ .Description | default site.Params.description }}">
+{{- with .Params.cover.image }}{{ with $.Resources.Get . }}
+<meta property="og:image" content="{{ (.Resize "1200x q75").Permalink }}">
+{{- end }}{{ end }}
+<link rel="icon" href="{{ "favicon.svg" | relURL }}" type="image/svg+xml">
+<link rel="icon" type="image/png" sizes="32x32" href="{{ "favicon-32.png" | relURL }}">
+<link rel="icon" type="image/png" sizes="16x16" href="{{ "favicon-16.png" | relURL }}">
+<link rel="apple-touch-icon" href="{{ "apple-touch-icon.png" | relURL }}">
+<link rel="mask-icon" href="{{ "safari-pinned-tab.svg" | relURL }}" color="#1f2430">
+<meta name="theme-color" content="#ffaa33">
+<script>
+(function () {
+  var p; try { p = localStorage.getItem('pref-theme'); } catch (e) {}
+  var t = p === 'dark' || p === 'light' ? p : (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  document.documentElement.dataset.theme = t;
+  document.querySelector('meta[name=theme-color]').content = t === 'dark' ? '#262c3a' : '#ffaa33';
+})();
+</script>
+{{- /* The self-hosted font is optional: without the file the system font is used. */}}
+{{- with resources.Get "fonts/bricolage-grotesque.woff2" }}{{ $f := . | fingerprint }}
+<link rel="preload" href="{{ $f.RelPermalink }}" as="font" type="font/woff2" crossorigin>
+<style>@font-face{font-family:'Bricolage Grotesque';src:url({{ $f.RelPermalink }}) format('woff2');font-weight:200 800;font-display:swap}</style>
+{{- end }}
+{{- with resources.Get "css/site.css" | minify | fingerprint }}
+<link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}">
+{{- end }}
+{{- block "head" . }}{{ end }}
+</head>
+<body>
+{{ block "main" . }}{{ end }}
+{{- with resources.Get "js/site.js" | minify | fingerprint }}
+<script defer src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}"></script>
+{{- end }}
+{{- block "scripts" . }}{{ end }}
+</body>
+</html>

@@ -1,113 +1,62 @@
-{{- /* The one and only browse surface: weekly meal plan on top, then the
-full recipe grid with client-side search (Fuse.js over index.json),
-multi-select tag chips (AND semantics), and sorting — newest first by
-default, so the page works without JS. /recipes/ redirects here. Fuse tuning
-comes from [params.fuseOpts]. */ -}}
 {{- define "main" }}
-<div class="home-browse">
-  {{- partial "meal_plan.html" . }}
-
-  <div class="recipe-toolbar">
-    <input type="search" id="recipe-search" placeholder="Search recipes, ingredients&hellip;" autocomplete="off">
-    <label>Sort
-      <select id="sort-sel">
-        <option value="newest">Newest</option>
-        <option value="oldest">Oldest</option>
-        <option value="title">A&ndash;Z</option>
-        <option value="time">Quickest</option>
-        <option value="kcal">Lowest calories</option>
-      </select>
-    </label>
-    <span id="recipe-count"></span>
+{{- /* Finished recipes with a plate first, then the rest by how much is there. */}}
+{{- $scored := slice }}{{ $feat := slice }}
+{{- range where site.RegularPages "Section" "recipes" }}
+  {{- $steps := in .RawContent "## Instructions" }}{{ $total := partial "functions/total.html" . }}
+  {{- $s := 0 }}{{ if $steps }}{{ $s = add $s 4 }}{{ end }}{{ if .Params.cover.plate }}{{ $s = add $s 2 }}{{ else if .Params.cover.image }}{{ $s = add $s 1 }}{{ end }}{{ if .Params.ingredients }}{{ $s = add $s 2 }}{{ end }}
+  {{- $scored = $scored | append (dict "p" . "s" $s "t" $total "steps" $steps "title" .Title) }}
+  {{- if and $steps .Params.cover.plate .Params.nutrition $total }}
+    {{- $pl := partialCached "functions/plate.html" . .RelPermalink }}
+    {{- $feat = $feat | append (dict "u" .RelPermalink "t" .Title "m" $total "k" .Params.nutrition.calories "s" $pl.src "ss" $pl.srcset "r" $pl.ratio) }}
+  {{- end }}
+{{- end }}
+{{- $scored = sort (sort $scored "title") "s" "desc" }}
+<main>
+<section class="hi">
+  <header><a class="logo" href="{{ .RelPermalink }}"><img src="{{ "burger.svg" | relURL }}" alt="" width="34" height="34"><span>Svangur</span></a>{{ partial "theme_toggle.html" . }}</header>
+  <div class="hig">
+    <div>
+      <h1>Hungry?</h1>
+      <p class="sub">Pick a craving, search what is in the fridge, or let the plate decide.</p>
+      <label class="search">{{ partial "icon.html" "search" }}<input id="q" type="search" aria-label="Search recipes and ingredients" placeholder="Search recipes, ingredients" autocomplete="off" enterkeyhint="search"></label>
+    </div>
+    <div class="stage" id="stage" hidden>
+      <a class="pl" id="feat"><span class="plate"><img alt="" sizes="(min-width:860px) 480px, 84vw" fetchpriority="high"></span></a>
+      <div class="stcap"><div><b></b><span></span></div><button class="dice" type="button" id="dice">{{ partial "icon.html" "dice" }}Surprise me</button></div>
+    </div>
+    <script type="application/json" id="feats">{{ $feat | jsonify | safeJS }}</script>
   </div>
-
-  <div class="filter-chips">
-    {{- range (site.GetPage "/tags").Pages.ByTitle }}
-    <button type="button" class="recipe-chip filter-chip" data-tag="{{ lower .Title }}">{{ .Title }}</button>
+</section>
+{{ partial "meal_plan.html" . }}
+<section class="moods">
+  <h2>What are you in the mood for?</h2>
+  <div class="mg">
+  {{- range site.Params.moods }}{{ $m := . }}
+    {{- $n := 0 }}
+    {{- range $scored }}{{ if or (and $m.maxTime (gt .t 0) (le .t $m.maxTime)) (and $m.minProtein (ge (.p.Params.nutrition.protein | default 0) $m.minProtein)) (in (.p.Params.tags | default slice) $m.key) }}{{ $n = add $n 1 }}{{ end }}{{ end }}
+    {{- if $n }}
+    <button class="pill" type="button" aria-pressed="false" data-mood="{{ .key }}"{{ with .maxTime }} data-max="{{ . }}"{{ end }}{{ with .minProtein }} data-prot="{{ . }}"{{ end }}>{{ .name }}</button>
     {{- end }}
+  {{- end }}
   </div>
-
-  <div class="recipe-grid" id="recipe-grid">
-    {{- range (where site.RegularPages "Type" "recipes").ByDate.Reverse }}
-    {{- partial "recipe_card.html" . }}
-    {{- end }}
+</section>
+<section class="tbl">
+  <div class="th"><h2 id="count" aria-live="polite">All recipes</h2><button type="button" id="clear" hidden>Show all</button></div>
+  <p id="none" hidden>Nothing matches that. Try an ingredient instead.</p>
+  <div class="plates" id="plates">
+  {{- range $scored }}{{ $p := .p }}
+    <a class="pcard" href="{{ $p.RelPermalink }}" data-k="{{ delimit ($p.Params.tags | default slice) " " }}" data-m="{{ .t }}" data-p="{{ $p.Params.nutrition.protein | default 0 }}" data-s="{{ $p.Title }} | {{ $p.File.ContentBaseName }} | {{ delimit (partial "functions/flat-ingredients.html" $p) " | " }}">
+      {{- partial "plate.html" (dict "page" $p "sizes" "(min-width:860px) 260px, 45vw") }}
+      <h3>{{ $p.Title }}</h3>
+      <p>{{ if $p.Draft }}Draft{{ else if .t }}{{ .t }} min{{ else if .steps }}Time not noted{{ else if $p.Params.ingredients }}Ingredients only{{ else if $p.Params.source }}Saved to try{{ else }}Not written down yet{{ end }}</p>
+    </a>
+  {{- end }}
   </div>
-</div>
-{{- $fusejs := resources.Get "js/fuse.basic.min.js" }}
-<script src="{{ $fusejs.RelPermalink }}"></script>
-<script>
-  (function () {
-    var grid = document.getElementById('recipe-grid');
-    var cards = Array.prototype.slice.call(grid.querySelectorAll('.home-card'));
-    var input = document.getElementById('recipe-search');
-    var cmps = {
-      newest: function (a, b) { return b.dataset.date - a.dataset.date; },
-      oldest: function (a, b) { return a.dataset.date - b.dataset.date; },
-      title: function (a, b) { return a.dataset.title < b.dataset.title ? -1 : 1; },
-      time: function (a, b) { return (+a.dataset.time || 1e9) - (+b.dataset.time || 1e9); },
-      kcal: function (a, b) { return (+a.dataset.kcal || 1e9) - (+b.dataset.kcal || 1e9); }
-    };
-    var fuse = null;
-    var matched = null; // Set of permalinks, or null when no active query
-
-    // Same tuning as the config; Hugo lowercases the param keys
-    var raw = {{ site.Params.fuseOpts | jsonify | safeJS }} || {};
-    fetch('{{ "index.json" | relURL }}')
-      .then(function (r) { return r.json(); })
-      .then(function (data) {
-        fuse = new Fuse(data, {
-          threshold: raw.threshold != null ? raw.threshold : 0.25,
-          ignoreLocation: raw.ignorelocation != null ? raw.ignorelocation : true,
-          minMatchCharLength: raw.minmatchcharlength || 2,
-          keys: raw.keys || ['title', 'ingredients', 'tags', 'summary', 'content']
-        });
-        runSearch();
-      });
-
-    function activeTags() {
-      return Array.prototype.map.call(
-        document.querySelectorAll('.filter-chip.active'),
-        function (b) { return b.dataset.tag; });
-    }
-
-    function apply() {
-      var tags = activeTags();
-      var sorted = cards.slice().sort(cmps[document.getElementById('sort-sel').value] || cmps.newest);
-      var n = 0;
-      sorted.forEach(function (c) {
-        var ctags = c.dataset.tags.toLowerCase().split('|');
-        var show = (!matched || matched.has(c.href))
-          && tags.every(function (t) { return ctags.indexOf(t) > -1; });
-        c.style.display = show ? '' : 'none';
-        if (show) n++;
-        grid.appendChild(c);
-      });
-      document.getElementById('recipe-count').textContent = n + (n === 1 ? ' recipe' : ' recipes');
-    }
-
-    function runSearch() {
-      var q = input.value.trim();
-      matched = (q && fuse)
-        ? new Set(fuse.search(q).map(function (r) { return r.item.permalink; }))
-        : null;
-      apply();
-    }
-
-    var deb;
-    input.addEventListener('input', function () {
-      clearTimeout(deb);
-      deb = setTimeout(runSearch, 120);
-    });
-
-    Array.prototype.forEach.call(document.querySelectorAll('.filter-chip'), function (b) {
-      b.addEventListener('click', function () {
-        b.classList.toggle('active');
-        apply();
-      });
-    });
-
-    document.getElementById('sort-sel').addEventListener('change', apply);
-    apply();
-  })();
-</script>
-{{- end }}{{- /* end main */ -}}
+</section>
+</main>
+{{- end }}
+{{- define "scripts" }}
+{{- with resources.Get "js/home.js" | minify | fingerprint }}
+<script defer src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}"></script>
+{{- end }}
+{{- end }}

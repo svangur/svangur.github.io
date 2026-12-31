@@ -1,23 +1,14 @@
 ---
-title: "Enchilada"
+title: "Enchiladas"
 date: 2026-08-08
 draft: false
-description: "Enchilada recipe."
-summary: "Enchilada recipe."
-prepTime: 15
-cookTime: 30
-servings: 4
-tags: [dinner]
+description: "Chicken, cheese and small tortillas."
+summary: "Chicken, cheese and small tortillas."
+tags: [dinner, chicken]
 ingredients:
-  - "1 portion main ingredient"
-  - "Salt & pepper to taste"
+  - "500 g rifinn kjúlli"
+  - "400-500 ml passata"
+  - "enchilada krydd"
+  - "300-400 g rifinn ostur"
+  - "litlar tortillur"
 ---
-
-## Instructions
-
-- rifinn kjúlli 500gr
-- Pasta 400-500ml
-- Enchilada krydd
-- Rifinn ostur 300-400gr
-- Litlar tortillur
--

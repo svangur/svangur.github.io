@@ -2,20 +2,26 @@
 title: "Cheesy beef burrito"
 date: 2026-08-08
 draft: false
-description: "Cheesy beef burrito recipe."
-summary: "Cheesy beef burrito recipe."
-prepTime: 15
-cookTime: 30
-servings: 4
-tags: [dinner]
-cover:
-  image: cheesy-beef-burrito.jpg
-  alt: "Cheesy beef burrito"
+description: "Beef, cheese and chili mayo rolled up. From the notebook."
+summary: "Beef, cheese and chili mayo rolled up. From the notebook."
+tags: [dinner, beef, handheld]
 ingredients:
-  - "1 portion main ingredient"
-  - "Salt & pepper to taste"
+  - "500 g hakk"
+  - "120 g laukur (1)"
+  - "180 g sýrður (1 dós)"
+  - "100 g létt mayo"
+  - "40 g chili paste"
+  - "hot sauce"
+  - "kóríander"
+  - "200 g rifinn ostur"
+  - "6 tortillur"
 ---
 
-## Instructions
+## Photos
 
-#!IMG_4822.jpegBæta við refried beens og setja í 9 tortillur (~140gr)
+![Handwritten recipe for Cheesy beef burrito](cheesy-beef-burrito.jpg)
+
+## Tips
+
+- 170 g af fyllingu í hverja tortillu.
+- Bæta við refried beans og setja í 9 tortillur (um 140 g).

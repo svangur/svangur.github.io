@@ -1,25 +1,28 @@
 ---
-title: "Heill kjulli"
+title: "Heill kjúlli"
 date: 2026-08-08
 draft: false
-description: "Heill kjulli recipe."
-summary: "Heill kjulli recipe."
-prepTime: 15
-cookTime: 30
-servings: 4
-tags: [dinner]
+description: "Spatchcocked, dry brined and rubbed with herb mayo."
+summary: "Spatchcocked, dry brined and rubbed with herb mayo."
+cookTime: 50
+tags: [dinner, chicken]
 cover:
   image: whole-roast-chicken.jpg
-  alt: "Heill kjulli"
+  alt: "Heill kjúlli"
 ingredients:
-  - "1 portion main ingredient"
-  - "Salt & pepper to taste"
+  - "1 heill kjúklingur"
+  - "2 tbsp salt"
+  - "2 tsp baking powder"
+  - "mayo herb mix"
 ---
 
 ## Instructions
 
-Spatchcock (kenji)
-Dry brine 2 table sp salt 2 teasppon baking powder
-Mayo herb mix
-225c 35min
-190c 15mín
+1. Spatchcock (Kenji).
+2. Dry brine: 2 tbsp salt og 2 tsp baking powder.
+3. Mayo herb mix á kjúklinginn.
+
+   ![Heill kjúlli](whole-roast-chicken.jpg)
+
+4. Ofn 225C í 35 mín.
+5. Lækka í 190C í 15 mín.

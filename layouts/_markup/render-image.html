@@ -1,36 +1,8 @@
-{{- /* Extends PaperMod's _markup/render-image.html: page-bundle photos wider
-than 720px are served as resized 720/1440px variants via srcset (so full-size
-phone photos never ship as-is), and a Markdown title —
-![alt](img.jpg "caption") — renders as a figure caption. */ -}}
-{{- $u := urls.Parse .Destination -}}
-{{- $src := $u.String -}}
-{{- $img := "" -}}
-{{- if not $u.IsAbs -}}
-  {{- $path := strings.TrimPrefix "./" $u.Path }}
-  {{- with or (.PageInner.Resources.Get $path) (resources.Get $path) -}}
-    {{- $img = . -}}
-    {{- $src = .RelPermalink -}}
-    {{- with $u.RawQuery -}}{{- $src = printf "%s?%s" $src . -}}{{- end -}}
-    {{- with $u.Fragment -}}{{- $src = printf "%s#%s" $src . -}}{{- end -}}
-  {{- end -}}
+{{- /* Photos in a recipe body: served as 720/1440px variants, so full-size
+phone photos never ship as they are. ![alt](img.jpg "caption") adds a caption.
+A photo that does not exist fails the build. */ -}}
+{{- $img := .PageInner.Resources.Get (strings.TrimPrefix "./" .Destination) -}}
+{{- if not $img }}{{ errorf "photo %q not found (%s)" .Destination .PageInner.File.Path }}{{ else }}
+{{- $s := $img.Resize (printf "%dx webp q76" (int (math.Min 720 $img.Width))) }}{{ $l := $img.Resize (printf "%dx webp q76" (int (math.Min 1440 $img.Width))) -}}
+<figure class="photo"><a href="{{ $l.RelPermalink }}" target="_blank" aria-label="Open the photo"><img src="{{ $s.RelPermalink }}" srcset="{{ $s.RelPermalink }} {{ $s.Width }}w, {{ $l.RelPermalink }} {{ $l.Width }}w" sizes="(min-width:860px) 320px, 92vw" width="{{ $s.Width }}" height="{{ $s.Height }}" alt="{{ .Text }}" loading="lazy"></a>{{ with .Title }}<figcaption>{{ . }}</figcaption>{{ end }}</figure>
 {{- end -}}
-{{- $attrs := dict "alt" .Text "src" $src "loading" "lazy" -}}
-{{- if and $img (in (slice "jpg" "jpeg" "png" "webp" "tif" "bmp") $img.MediaType.SubType) -}}
-  {{- $full := $img -}}
-  {{- if gt $img.Width 1440 -}}{{- $full = $img.Resize "1440x" -}}{{- end -}}
-  {{- $small := $full -}}
-  {{- if gt $img.Width 720 -}}{{- $small = $img.Resize "720x" -}}{{- end -}}
-  {{- $attrs = merge $attrs (dict
-      "src" $small.RelPermalink
-      "srcset" (printf "%s 720w, %s %dw" $small.RelPermalink $full.RelPermalink $full.Width)
-      "sizes" "(min-width: 768px) 720px, 100vw"
-      "width" (string $full.Width)
-      "height" (string $full.Height)) -}}
-{{- end -}}
-{{- $attrs = merge $attrs .Attributes -}}
-<figure class="step-img">
-  {{- if $img }}<a href="{{ $img.RelPermalink }}" target="_blank" rel="noopener" aria-label="View full-size image">{{ end }}
-  <img {{- range $k, $v := $attrs -}}{{- if $v -}}{{- printf " %s=%q" $k $v | safeHTMLAttr -}}{{- end -}}{{- end -}}>
-  {{- if $img }}</a>{{ end }}
-  {{- with .Title }}<figcaption>{{ . | markdownify }}</figcaption>{{ end }}
-</figure>
