@@ -21,17 +21,44 @@
 }
 
 :root[data-theme="dark"] {
-    --theme: #1f2430;         /* page background (ui.bg) */
-    --entry: #242936;         /* cards (editor.bg) */
-    --primary: #d9d7ce;       /* headings / emphasis */
+    /* Official values: github.com/ayu-theme/ayu-colors, themes/mirage.yaml.
+       Colours it defines as see-through are flattened onto their background. */
+    --theme: #1f2430;         /* page background (surface.base) */
+    --entry: #242936;         /* cards (surface.lift) */
+    --primary: #e8e5d9;       /* headings (editor.fg ink at 90%) */
     --secondary: #707a8c;     /* muted text (ui.fg) */
-    --tertiary: #313d4f;      /* hover surfaces */
+    --tertiary: #293040;      /* hover surfaces (ui.selection.active) */
     --content: #cccac2;       /* body text (editor.fg) */
-    --code-block-bg: #1c212b; /* panels (ui.panel.bg) */
-    --code-bg: #1c212b;
-    --border: #2b3345;
-    --accent: #ffcc66;
+    --code-block-bg: #1c212c; /* panels (ui.popup.bg) */
+    --code-bg: #1c212c;
+    --border: #171b24;        /* ui.line */
+    --accent: #ffcc66;        /* common.accent.tint */
     --accent-strong: #ffcc66;
+}
+
+:root[data-theme="dark"] ::selection {
+    background: rgba(64, 159, 255, 0.25); /* editor.selection.active */
+}
+
+:root[data-theme="dark"] .md-content a:not(.anchor) {
+    color: var(--accent);
+}
+
+/* Controls get Ayu's lighter outline; ui.line is too dark to show them. */
+:root[data-theme="dark"] :is(
+    #recipe-search,
+    .recipe-toolbar select,
+    .recipe-chip,
+    .stepper button,
+    .stepper input,
+    .nutrition-card .stepper button,
+    .recipe-ingredients input[type="checkbox"]
+):not(:hover, .active, :checked) {
+    border-color: rgba(211, 227, 252, 0.23); /* ui.fg at half strength */
+}
+
+:root[data-theme="dark"] .filter-chip.active {
+    background: rgba(255, 204, 102, 0.1);
 }
 
 /* Keyboard focus, in the accent */

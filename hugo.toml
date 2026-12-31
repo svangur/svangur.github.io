@@ -49,6 +49,8 @@ favicon = 'favicon.svg'
 favicon16x16 = 'favicon-16.png'
 favicon32x32 = 'favicon-32.png'
 apple_touch_icon = 'apple-touch-icon.png'
+theme_color = '#1f2430'
+msapplication_TileColor = '#1f2430'
 
 [params.label]
 icon = 'burger.svg'
