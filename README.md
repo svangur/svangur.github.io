@@ -90,6 +90,18 @@ ingredients:
       - "400 g crushed tomato"
 ```
 
+**Private details in photos**: phones save the place a photo was taken. Turn on
+the guard once in each new clone:
+
+```bash
+git config core.hooksPath .githooks
+```
+
+It takes the location, time and phone details out of each JPEG or PNG when it is
+committed, and refuses other photo formats. It also stops a push that has an
+uncleaned photo in its history, and the publishing workflow checks once more.
+Photos uploaded on github.com skip the guard, so add photos from a computer.
+
 **The plate**: `cover.plate` is the box around the plate in the photo, as
 `[left, top, right, bottom]` in percent. The site rounds it into an ellipse.
 Without it the whole photo is used, and without a cover an empty plate with the

@@ -38,6 +38,9 @@ jobs:
           submodules: recursive
           fetch-depth: 0
 
+      - name: Stop if a photo carries a location
+        run: python3 scripts/clean_photo.py --history HEAD
+
       - name: Setup Pages
         id: pages
         uses: actions/configure-pages@v5

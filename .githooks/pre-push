@@ -1,0 +1,10 @@
+#!/bin/sh
+# Refuses to publish anything that has a photo with private details behind it,
+# also in older versions, so the history from before the clean-up cannot come back.
+while read -r _ sha _ _; do
+  case $sha in *[!0]*) ;; *) continue ;; esac   # deleting a branch
+  python3 scripts/clean_photo.py --history "$sha" || {
+    echo "Not pushed: a photo still carries private details."
+    exit 1
+  }
+done
