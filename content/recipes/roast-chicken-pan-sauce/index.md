@@ -14,7 +14,6 @@ tags: [dinner, chicken]
 cover:
   image: roast-chicken-pan-sauce.jpg
   alt: "Kjúklingur, ofnkartöflur og pan sauce"
-  plate: [1.2, 25.3, 92.1, 85.6]
 ingredients:
   - "800-900 g bökunarkartöflur (3)"
   - "450 g kjúklingabringur (1½-2)"

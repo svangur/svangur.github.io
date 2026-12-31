@@ -16,7 +16,6 @@ tags: [dinner, pasta]
 cover:
   image: bell-pepper-pasta.jpg
   alt: "Papriku pasta"
-  plate: [12.2, 20.7, 74.4, 69.9]
 ingredients:
   - "440 g rauð paprika (3)"
   - "120 g laukur (1)"

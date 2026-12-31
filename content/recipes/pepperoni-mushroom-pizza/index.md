@@ -16,7 +16,6 @@ tags: [dinner, handheld]
 cover:
   image: pepperoni-mushroom-pizza.jpg
   alt: "Pizza pepperoni & mushrooms"
-  plate: [13.2, 16.9, 78.2, 67.9]
 ingredients:
   - "300 g pizzadeig"
   - "66 g pepperoni"

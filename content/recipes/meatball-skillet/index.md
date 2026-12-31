@@ -8,7 +8,6 @@ tags: [dinner, beef]
 cover:
   image: meatball-skillet.jpg
   alt: "Meatballs, gravy and mash"
-  plate: [11.2, 11.2, 89.2, 92.8]
 ingredients:
   - name: "Gravy"
     items:

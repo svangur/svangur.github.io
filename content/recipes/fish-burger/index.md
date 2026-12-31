@@ -16,7 +16,6 @@ tags: [dinner, fish, handheld]
 cover:
   image: fish-burger.jpg
   alt: "Fish burger"
-  plate: [4.5, 15.6, 93.5, 71.9]
 ingredients:
   - "1 fish patty (Grímur kokkur)"
   - "1 slice cheese"

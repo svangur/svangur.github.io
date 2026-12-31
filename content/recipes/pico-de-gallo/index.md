@@ -11,7 +11,6 @@ tags: [components, sauce, sides]
 cover:
   image: pico-de-gallo.jpg
   alt: "Pico de Gallo"
-  plate: [11.2, 4.1, 90.2, 76.9]
 ingredients:
   - "50-60 g red onion (½)"
   - "130 g cherry tomatoes (10)"

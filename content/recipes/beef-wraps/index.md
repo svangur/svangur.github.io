@@ -16,7 +16,6 @@ tags: [dinner, beef, handheld]
 cover:
   image: beef-wraps.jpg
   alt: "Beef Wraps"
-  plate: [22.2, 22.6, 81.1, 78.8]
 ingredients:
   - "165 g ground beef (88/12)"
   - "62 g tortilla"

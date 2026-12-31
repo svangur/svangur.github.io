@@ -55,7 +55,6 @@ source: "https://..."        # optional, a video or the original recipe
 cover:
   image: beef-tacos.jpg
   alt: "Beef tacos"
-  plate: [9.8, 19.5, 74.4, 69.9]   # optional, see below
 ingredients:
   - "500 g ground beef (12%)"
   - "½ onion"
@@ -102,10 +101,12 @@ committed, and refuses other photo formats. It also stops a push that has an
 uncleaned photo in its history, and the publishing workflow checks once more.
 Photos uploaded on github.com skip the guard, so add photos from a computer.
 
-**The plate**: `cover.plate` is the box around the plate in the photo, as
-`[left, top, right, bottom]` in percent. The site rounds it into an ellipse.
-Without it the whole photo is used, and without a cover an empty plate with the
-first letter is shown.
+**The plate**: the box around the plate in the cover photo goes in
+`data/plates.yaml`, under the folder name, as `[left, top, right, bottom]` in
+percent. The site rounds it into an ellipse. Build once without `photo`, and the
+warning says what to put there. If the cover is changed later, the old box is not
+used and the build warns again. Without a box the whole photo is used, and
+without a cover an empty plate with the first letter is shown.
 
 **The text** can have three sections: `## Instructions`, `## Photos` and
 `## Tips`. Any other `##` heading stops the build. Use `### Sauce` inside the
@@ -179,4 +180,5 @@ unless Raggi says otherwise.
 | `assets/css/site.css` | All styles, also for print |
 | `assets/js/` | `site.js` theme button, `home.js` front page, `recipe.js` recipe page |
 | `data/mealplan.yaml` | The weekly plan |
+| `data/plates.yaml` | Where the plate is in each cover |
 | `data/units.yaml` | Units in both languages |

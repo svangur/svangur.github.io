@@ -8,5 +8,4 @@ tags: [dinner, pork]
 cover:
   image: pork-chops.jpg
   alt: "Svínakótelettur"
-  plate: [13.6, 9.3, 94, 94.7]
 ---

@@ -15,7 +15,6 @@ tags: [dinner, beef, handheld]
 cover:
   image: beef-refried-bean-quesadilla.jpg
   alt: "Quesadilla with ground beef and refried beans"
-  plate: [15.1, 32.2, 67.7, 90.3]
 ingredients:
   - "120 g hakk"
   - "60 g rifinn ostur"

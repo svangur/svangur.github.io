@@ -11,7 +11,6 @@ tags: [dinner, soup, handheld]
 cover:
   image: grilled-cheese-tomato-soup.jpg
   alt: "Grilled Cheese + Tomato soup"
-  plate: [12.7, 10.5, 74.9, 86.4]
 ingredients:
   - "1-2 grilled cheese"
   - "⅓ portion tómatsúpa (leftovers)"

@@ -20,7 +20,6 @@ tags: [dinner, soup]
 cover:
   image: mushroom-soup.jpg
   alt: "Sveppasúpa"
-  plate: [7.4, 22.6, 48.6, 53.9]
 ingredients:
   - "600 g sveppir"
   - "120 g laukur (1)"

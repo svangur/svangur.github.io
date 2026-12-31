@@ -17,7 +17,6 @@ source: "https://www.youtube.com/watch?v=zq8_YSxFlKM"
 cover:
   image: marry-me-chicken.jpg
   alt: "Marry me chicken"
-  plate: [0.7, 22.8, 92.1, 74.5]
 ingredients:
   - name: ""
     items:

@@ -8,7 +8,6 @@ tags: [dinner, chicken, handheld]
 cover:
   image: maple-bacon-chicken-burger.jpg
   alt: "Maple Bacon Chicken Burger"
-  plate: [15.1, 13.7, 81.6, 85.2]
 ingredients:
   - name: "Marinade"
     items:

@@ -16,7 +16,6 @@ source: "https://www.youtube.com/watch?v=lkDat_Map10"
 cover:
   image: cold-pasta-salad.jpg
   alt: "Kalt pasta salat"
-  plate: [8.4, 9.3, 84.9, 81.3]
 ingredients:
   - name: ""
     items:

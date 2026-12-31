@@ -8,7 +8,6 @@ tags: [dinner, pasta, pork]
 cover:
   image: bacon-cream-cheese-pasta.jpg
   alt: "Beikon smurosta pasta"
-  plate: [0.7, 25.7, 96.9, 78.1]
 ingredients:
   - "100-150 g beikon"
   - "⅓ pakki papriku smurostur"

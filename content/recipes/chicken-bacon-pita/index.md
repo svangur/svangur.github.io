@@ -16,7 +16,6 @@ tags: [dinner, chicken, handheld]
 cover:
   image: chicken-bacon-pita.jpg
   alt: "Pita with chicken and bacon"
-  plate: [9.3, 11.2, 89.2, 90.3]
 ingredients:
   - "120 g chicken breast (½)"
   - "45 g bacon (3 strips)"

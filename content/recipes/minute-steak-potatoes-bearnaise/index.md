@@ -16,7 +16,6 @@ tags: [dinner, beef]
 cover:
   image: minute-steak-potatoes-bearnaise.jpg
   alt: "Mínútusteik, kartöflur og béarnaise"
-  plate: [2.2, 31.8, 88.3, 75.5]
 ingredients:
   - "500 g mínútusteik (170 g á mann)"
   - "750 g bökunarkartöflur (250 g á mann)"

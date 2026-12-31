@@ -9,7 +9,6 @@ source: "https://youtu.be/_U9DNlw80W0"
 cover:
   image: cajun-rigatoni-step3.jpg
   alt: "Cajun rigatoni"
-  plate: [10.3, 1.6, 91.6, 96.7]
 ---
 
 ## Photos

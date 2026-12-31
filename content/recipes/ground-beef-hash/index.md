@@ -16,7 +16,6 @@ tags: [dinner, beef]
 cover:
   image: ground-beef-hash.jpg
   alt: "Ground Beef Hash"
-  plate: [17.5, 23.3, 80.1, 94.1]
 ingredients:
   - "900-1000 g baking potatoes"
   - "500 g ground beef (about 12% fat)"

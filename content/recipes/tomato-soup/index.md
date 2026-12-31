@@ -17,7 +17,6 @@ source: "https://www.youtube.com/watch?v=Q3CPURWTfhg"
 cover:
   image: tomato-soup.jpg
   alt: "Tómat súpa"
-  plate: [44.3, 21.4, 92.1, 75.6]
 ingredients:
   - name: "Súpan"
     items:

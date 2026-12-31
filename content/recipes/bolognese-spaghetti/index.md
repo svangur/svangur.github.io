@@ -20,7 +20,6 @@ tags: [dinner, pasta, beef]
 cover:
   image: bolognese-spaghetti.jpg
   alt: "Hakk og Spagetti"
-  plate: [14.6, 17.5, 80.1, 64.1]
 ingredients:
   - name: "Vegetables"
     items:

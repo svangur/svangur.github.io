@@ -15,7 +15,6 @@ tags: [dinner, beef]
 cover:
   image: korean-beef-bowl.jpg
   alt: "Korean beef bowl (Bulgogi)"
-  plate: [4.5, 26.4, 89.2, 77]
 ingredients:
   - name: "Pickled gúrka og gulrætur"
     items:

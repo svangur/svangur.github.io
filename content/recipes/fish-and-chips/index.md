@@ -8,7 +8,6 @@ tags: [dinner, fish]
 cover:
   image: fish-and-chips.jpg
   alt: "Fish and chips"
-  plate: [24.6, 23.9, 91.1, 82]
 ---
 
 ## Tips

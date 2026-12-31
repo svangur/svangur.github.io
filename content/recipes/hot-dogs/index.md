@@ -16,7 +16,6 @@ tags: [dinner, handheld, pork]
 cover:
   image: hot-dogs.jpg
   alt: "Pylsur"
-  plate: [7.4, 16.3, 84.4, 96]
 ingredients:
   - "1 vínarpylsa (56 g)"
   - "1 pylsubrauð (54 g)"

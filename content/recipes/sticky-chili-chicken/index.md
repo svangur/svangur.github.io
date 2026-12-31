@@ -8,7 +8,6 @@ tags: [dinner, chicken]
 cover:
   image: sticky-chili-chicken.jpg
   alt: "Sticky chili chicken"
-  plate: [6, 4.1, 92.6, 97.9]
 ---
 
 ## Photos

@@ -16,7 +16,6 @@ tags: [dinner, pasta, pork]
 cover:
   image: carbonara.jpg
   alt: "Carbonara"
-  plate: [9.8, 19.5, 74.4, 69.9]
 ingredients:
   - "200 g bacon"
   - "2 eggs"

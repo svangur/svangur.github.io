@@ -16,7 +16,6 @@ tags: [dinner, beef]
 cover:
   image: bbq-burrito-bowl.jpg
   alt: "BBQ Burrito bowl"
-  plate: [2.6, 30, 95.9, 78.4]
 ingredients:
   - name: "Í skálina"
     items:

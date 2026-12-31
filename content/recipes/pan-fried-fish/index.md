@@ -16,7 +16,6 @@ tags: [dinner, fish]
 cover:
   image: pan-fried-fish.jpg
   alt: "Steikur fiskur"
-  plate: [12.7, 22, 86.8, 96.7]
 ingredients:
   - name: ""
     items:

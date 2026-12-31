@@ -16,7 +16,6 @@ tags: [dinner, pasta, beef]
 cover:
   image: italian-meatballs.jpg
   alt: "Italian meatballs"
-  plate: [10.3, 32.1, 89.7, 70.2]
 ingredients:
   - name: "Bollur"
     items:

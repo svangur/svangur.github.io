@@ -11,7 +11,6 @@ tags: [dinner, soup]
 cover:
   image: gochujang-ramen.jpg
   alt: "Gochujang ramen"
-  plate: [26.1, 40.5, 73.4, 96.7]
 ingredients:
   - name: "The ramen eggs"
     items:

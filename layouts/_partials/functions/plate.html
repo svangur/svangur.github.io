@@ -1,14 +1,28 @@
 {{- /* Returns the cover cut out around the plate, as {src, srcset, ratio, crop}.
-cover.plate = [left, top, right, bottom] in percent of the photo is the box
-around the plate; the CSS rounds it into an ellipse. Without it the whole
-photo is used with rounded corners. Returns false when there is no cover. */ -}}
+The box around the plate is in data/plates.yaml, away from the recipe, so HQ can
+replace the folder without losing it. The CSS rounds it into an ellipse. Without
+a box, or with one made for another photo, the whole photo is used with rounded corners. Returns false when there is no cover. */ -}}
 {{- $out := false -}}
 {{- $c := .Params.cover -}}
 {{- with $c.image -}}
   {{- $img := $.Resources.Get . -}}
   {{- if not $img }}{{ errorf "cover image %q not found for %s" . $.File.Path }}{{ end -}}
   {{- $crop := false -}}
-  {{- with $c.plate -}}
+  {{- if $c.plate }}{{ errorf "%s: the plate goes in data/plates.yaml, not in the recipe" $.File.Path }}{{ end -}}
+  {{- $id := $.File.ContentBaseName }}{{ $box := index hugo.Data.plates $id -}}
+  {{- with $box -}}
+    {{- /* The photo as 4 x 4 pixels: a BMP is a 54 byte header and then the colours. */ -}}
+    {{- $look := substr (printf "%x" ($img.Resize "4x4 bmp").Content) 108 -}}
+    {{- $off := 0 }}{{ $was := string (or .photo "") -}}
+    {{- if eq (len $was) (len $look) -}}
+      {{- range seq 0 2 (sub (len $look) 2) }}{{ $off = add $off (math.Abs (sub (int (printf "0x%s" (substr $look . 2))) (int (printf "0x%s" (substr $was . 2))))) }}{{ end -}}
+    {{- end -}}
+    {{- /* Saved again it is off by less than 0.5 a colour, another photo by 10 or more. */ -}}
+    {{- if or (ne (len $was) (len $look)) (gt (div $off 48.0) 2) -}}
+      {{- warnf "data/plates.yaml: the box for %s is not used, because it was not made for this photo. If it fits, set photo: %q" $id $look }}{{ $box = false -}}
+    {{- end -}}
+  {{- end -}}
+  {{- with and $box $box.plate -}}
     {{- $W := $img.Width }}{{ $H := $img.Height -}}
     {{- $x := int (div (mul $W (float (index . 0))) 100) }}{{ $y := int (div (mul $H (float (index . 1))) 100) -}}
     {{- $w := sub (int (div (mul $W (float (index . 2))) 100)) $x }}{{ $h := sub (int (div (mul $H (float (index . 3))) 100)) $y -}}

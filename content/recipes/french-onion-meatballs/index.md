@@ -9,7 +9,6 @@ source: "https://youtu.be/mBjaBxJfCdU"
 cover:
   image: french-onion-meatballs-step1.jpg
   alt: "French onion meatballs"
-  plate: [11.2, 3.5, 86.4, 97.3]
 ingredients:
   - name: "Sósa"
     items:

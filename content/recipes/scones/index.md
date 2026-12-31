@@ -8,7 +8,6 @@ tags: [baking, dessert]
 cover:
   image: scones.jpg
   alt: "Skonsur"
-  plate: [20.8, 9.9, 76.8, 84.5]
 ingredients:
   - "300 g hveiti (2.5 bollar)"
   - "100 g sykur (0.5 bolli)"

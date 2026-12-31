@@ -49,7 +49,6 @@ tags: [baking]
 source: "https://example.org/pancakes"
 cover:
   image: pancakes.jpg
-  plate: [9.8, 19.5, 74.4, 69.9]
 ingredients:
   - amount: 2.5
     unit: dl
@@ -84,7 +83,6 @@ Nothing goes below the last `---`.
 | `tags` | The English names, lowercase, with hyphens for spaces. Tags without an English name are left out. These also fill the mood buttons on the front page: `pasta`, `chicken`, `beef`, `fish`, `soup`, `handheld`, `sides`, `baking` |
 | `source` | A web address or a few words. An address on this site is not shown |
 | `cover.image` | The main photo |
-| `cover.plate` | Optional. The box around the plate, `[left, top, right, bottom]` in percent of the photo. The site cuts the dish out with it. Without it the whole photo is shown |
 | `ingredients` | In order. For headings, use `- name: {...}` with `items:` for every group |
 | `steps` | In order, each with at most one `photo` |
 
@@ -181,13 +179,26 @@ the original hides all the versions.
 
 ## Photos
 
-Still open: if HQ keeps `cover.plate`. Without it the photo is shown whole, with
-rounded corners, and an old recipe that HQ takes over loses its cut-out plate.
-
 - JPEG, at most 1600 px on the longer side, already turned the right way up.
 - Named after the id: `<id>.jpg`, `<id>-step2.jpg`.
 - Saved again without any metadata, so nothing says where or when they were
   taken. Do it on the server even if the browser already did.
+
+## The cut-out plate
+
+HQ sends the whole photo and nothing about where the plate is. The site keeps that
+itself, in `data/plates.yaml` by id, which HQ never writes.
+
+- **A new recipe** shows its whole photo, with rounded corners, until someone adds a
+  box here. It is a small change in this repository: add the id and the box, build
+  once, copy in the `photo` line that the warning gives, and publish.
+- **A recipe that HQ takes over** keeps its box, because the id is the same. The
+  photo may be made smaller or saved again on the way.
+- **A new or cropped main photo** in HQ makes the site leave the old box out and
+  show the whole photo, until someone draws a new box. The build only warns.
+- **A removed recipe** can leave its box behind. It does no harm, and it is there if
+  the recipe comes back with the same photo.
+- **A version** has its own id, so it needs a box of its own.
 
 ## Sending
 
@@ -273,9 +284,9 @@ If a recipe is archived in HQ, it stays here until someone also removes it from
 svangur, so ask then.
 
 **Taking over a recipe that is already here.** Same id, so the address and links
-keep working. Copy `date` from the old file, and also `cover.plate` if HQ keeps it
-and it is the same photo. The old text is replaced, so `## Tips` and `mealprep` go
-away unless they are in HQ.
+keep working. Copy `date` from the old file. The cut-out plate stays by itself, see
+[The cut-out plate](#the-cut-out-plate). The old text is replaced, so `## Tips` and
+`mealprep` go away unless they are in HQ.
 
 **Removing.** First look in the clone for `/recipes/<id>"` in the other recipes,
 and for the id in `data/mealplan.yaml`. If it is there, say where and stop: the

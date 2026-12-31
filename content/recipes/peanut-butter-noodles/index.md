@@ -17,7 +17,6 @@ source: "https://aaronandclaire.com/peanut-butter-noodles/"
 cover:
   image: peanut-butter-noodles.jpg
   alt: "Peanut butter núðlur"
-  plate: [0.7, 28.5, 93.5, 73.7]
 ingredients:
   - name: ""
     items:

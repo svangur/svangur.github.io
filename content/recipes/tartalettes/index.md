@@ -16,7 +16,6 @@ tags: [dinner, chicken]
 cover:
   image: tartalettes.jpg
   alt: "Tartalettur"
-  plate: [1.2, 9.3, 84.4, 90.3]
 ingredients:
   - "400-500 g kjúklingalæri"
   - "1 dós hvítur aspas (nota vökvann líka)"

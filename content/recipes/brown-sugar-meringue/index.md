@@ -9,7 +9,6 @@ tags: [baking, dessert]
 cover:
   image: brown-sugar-meringue.jpg
   alt: "Púðursykursmarengs með rjóma"
-  plate: [21.8, 15, 73.4, 55.2]
 ingredients:
   - "4-5 eggjahvítur (eftir stærð)"
   - "270 g púðursykur (3.5-4 dl)"

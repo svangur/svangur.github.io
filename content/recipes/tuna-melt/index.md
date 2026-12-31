@@ -16,7 +16,6 @@ tags: [dinner, fish, handheld]
 cover:
   image: tuna-melt.jpg
   alt: "Open faced spicy tuna melt"
-  plate: [18.4, 21.4, 84, 90.3]
 ingredients:
   - "1 can tuna"
   - "25 g mayonnaise"

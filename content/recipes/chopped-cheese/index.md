@@ -13,7 +13,6 @@ tags: [dinner, beef, handheld]
 cover:
   image: chopped-cheese.jpg
   alt: "Chopped Cheese"
-  plate: [13.2, 20.1, 81.6, 93.5]
 ingredients:
   - name: ""
     items:

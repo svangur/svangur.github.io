@@ -16,7 +16,6 @@ tags: [dinner, beef, handheld]
 cover:
   image: sloppy-joes.jpg
   alt: "Sloppy Joes"
-  plate: [22.7, 13.7, 85.4, 76.9]
 ingredients:
   - "500 g ground beef (12%)"
   - "140 g onion (1)"

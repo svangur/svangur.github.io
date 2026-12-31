@@ -16,7 +16,6 @@ tags: [components, sauce, sides]
 cover:
   image: tartar-sauce.jpg
   alt: "Tartar sauce"
-  plate: [25.1, 18.8, 73, 67.9]
 ingredients:
   - "40 g red onion (⅓)"
   - "30 g capers (1 small jar)"

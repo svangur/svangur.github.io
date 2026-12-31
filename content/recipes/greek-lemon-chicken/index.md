@@ -17,7 +17,6 @@ source: "https://www.sipandfeast.com/greek-lemon-chicken/"
 cover:
   image: greek-lemon-chicken.jpg
   alt: "Greek Lemon Chicken"
-  plate: [9.3, 16.3, 86.8, 84.5]
 ingredients:
   - name: "Marinade"
     items:

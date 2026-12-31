@@ -16,7 +16,6 @@ tags: [dinner, beef, pasta]
 cover:
   image: beef-stroganoff.jpg
   alt: "Beef Stroganoff"
-  plate: [9.3, 38.9, 86.8, 75.5]
 ingredients:
   - "400 g sirloin (mínútusteik?)"
   - "400 g pasta"

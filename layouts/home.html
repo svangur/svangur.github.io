@@ -5,10 +5,10 @@
   {{- /* A recipe with versions gets one card. */}}
   {{- $versions := partial "functions/versions.html" . }}{{ if ne . (index $versions 0) }}{{ continue }}{{ end }}
   {{- $steps := or (in .RawContent "## Instructions") (ne .Params.steps nil) }}{{ $title := partial "functions/title.html" . }}{{ if reflect.IsMap $title }}{{ if and $title.en $title.is }}{{ $both = true }}{{ end }}{{ end }}{{ $total := partial "functions/total.html" . }}
-  {{- $s := 0 }}{{ if $steps }}{{ $s = add $s 4 }}{{ end }}{{ if .Params.cover.plate }}{{ $s = add $s 2 }}{{ else if .Params.cover.image }}{{ $s = add $s 1 }}{{ end }}{{ if .Params.ingredients }}{{ $s = add $s 2 }}{{ end }}
+  {{- $pl := partialCached "functions/plate.html" . .RelPermalink }}{{ $plate := and $pl $pl.crop }}
+  {{- $s := 0 }}{{ if $steps }}{{ $s = add $s 4 }}{{ end }}{{ if $plate }}{{ $s = add $s 2 }}{{ else if .Params.cover.image }}{{ $s = add $s 1 }}{{ end }}{{ if .Params.ingredients }}{{ $s = add $s 2 }}{{ end }}
   {{- $scored = $scored | append (dict "p" . "v" $versions "s" $s "t" $total "steps" $steps "title" (partial "functions/plain.html" $title)) }}
-  {{- if and $steps .Params.cover.plate .Params.nutrition $total }}
-    {{- $pl := partialCached "functions/plate.html" . .RelPermalink }}
+  {{- if and $steps $plate .Params.nutrition $total }}
     {{- $feat = $feat | append (dict "u" .RelPermalink "t" (partial "functions/text.html" $title) "a" (partial "functions/plain.html" $title) "m" $total "k" .Params.nutrition.calories "s" $pl.src "ss" $pl.srcset "r" $pl.ratio) }}
   {{- end }}
 {{- end }}

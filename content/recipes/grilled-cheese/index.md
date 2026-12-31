@@ -11,7 +11,6 @@ tags: [handheld, sides]
 cover:
   image: grilled-cheese.jpg
   alt: "Grilled Cheese"
-  plate: [3.1, 7.3, 74.9, 90.3]
 ingredients:
   - "40 g cheese slices (2, Skólaostur)"
   - "20 g burger cheddar (1 slice)"

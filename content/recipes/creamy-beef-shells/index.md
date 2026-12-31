@@ -9,7 +9,6 @@ source: "https://www.sipandfeast.com/creamy-beef-shells/"
 cover:
   image: creamy-beef-shells.jpg
   alt: "Creamy beef shells"
-  plate: [17.5, 21.4, 88.3, 93.5]
 ingredients:
   - "700 g bolognese (1 skammtur)"
   - "100 g parmesan"

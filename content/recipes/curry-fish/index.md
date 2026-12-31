@@ -16,7 +16,6 @@ tags: [dinner, fish]
 cover:
   image: curry-fish.jpg
   alt: "Karrý fiskur"
-  plate: [21.3, 23.3, 84, 75]
 ingredients:
   - "600 g þorskur eða ýsa"
   - "150 g laukur (1)"

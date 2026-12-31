@@ -15,7 +15,6 @@ tags: [dinner]    # also: pasta, chicken, beef, pork, fish, soup, handheld, side
 # cover:
 #   image: {{ .File.ContentBaseName }}.jpg
 #   alt: ""
-#   plate: [10, 20, 90, 95]   # box around the plate: left, top, right, bottom in percent
 ingredients:      # amount first, note in brackets
   - "500 g something (a note)"
 ---
