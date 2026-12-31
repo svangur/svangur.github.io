@@ -1,7 +1,7 @@
 {{- /* One ingredient, written in one of two ways, as {q, unit, one, many,
 name, hint, line, words}:
 - a line, "500 g ground beef (12%)". Without a leading amount it only has a name.
-- {amount: 600, unit: g, name: {en, is}, note: {en, is}}, see docs/hq-recipes.md. */ -}}
+- {amount: 600, unit: g, name: {en, is}, product: "", note: {en, is}}, see docs/hq-recipes.md. */ -}}
 {{- $out := dict -}}
 {{- if reflect.IsMap . -}}
   {{- $q := "" }}{{ $u := .unit | default "" }}{{ $label := dict -}}
@@ -11,8 +11,9 @@ name, hint, line, words}:
   {{- end -}}
   {{- $many := gt (float (.amount | default 0)) 1 }}{{ $en := or (and $many $label.en_many) $label.en -}}
   {{- $line := strings.TrimSpace (replaceRE ` +` " " (printf "%s %s %s" $q ($en | default "") (partial "functions/plain.html" .name))) -}}
+  {{- with .product }}{{ $line = printf "%s, %s" $line . }}{{ end -}}
   {{- with .note }}{{ $line = printf "%s (%s)" $line (partial "functions/plain.html" .) }}{{ end -}}
-  {{- $out = dict "q" $q "unit" $u "label" $label "many" $many "name" .name "note" .note "line" $line "words" (partial "functions/words.html" .name) -}}
+  {{- $out = dict "q" $q "unit" $u "label" $label "many" $many "name" .name "product" .product "note" .note "line" $line "words" (strings.TrimSpace (printf "%s %s" (partial "functions/words.html" .name) (.product | default ""))) -}}
 {{- else -}}
   {{- $n := `(?:\d+/\d+|\d+(?:[.,]\d+)?[½¼¾⅓⅔]?|[½¼¾⅓⅔])` -}}
   {{- $u := `kg|g|ml|dl|l|tbsp|tsp|cans?|dós|dósir|krukka|pakki|slices?|squeeze|bunch|portions?` -}}

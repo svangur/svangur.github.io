@@ -44,7 +44,7 @@ nutrition:
   protein: 9
   carbs: 42
   fat: 11
-  credit: "Matvaretabellen 2026, Mattilsynet (CC BY 4.0)"
+  credit: [matvaretabellen, open_food_facts]
 tags: [baking]
 source: "https://example.org/pancakes"
 cover:
@@ -58,6 +58,10 @@ ingredients:
     unit: piece
     name: { en: "Egg", is: "Egg" }
     note: { en: "a big one", is: "stórt" }
+  - amount: 1
+    unit: tbsp
+    name: { en: "Oat milk", is: "Haframjólk" }
+    product: "Oatly Barista"
   - name: { en: "Salt", is: "Salt" }
 steps:
   - text: { en: "Whisk everything together.", is: "Hrærið öllu saman." }
@@ -76,13 +80,17 @@ Nothing goes below the last `---`.
 | `version` | Only on a version, see [Versions](#versions) |
 | `servings` | What the amounts are for |
 | `totalTime` | Minutes. Or `prepTime` and `cookTime`, if they are known apart |
-| `nutrition` | For one serving, whole numbers. Only when HQ has everything it needs to work them out. `credit` names the food table when its numbers are used |
-| `tags` | In English, lowercase. These also fill the mood buttons on the front page: `pasta`, `chicken`, `beef`, `fish`, `soup`, `handheld`, `sides`, `baking` |
+| `nutrition` | For one serving, whole numbers. Only when HQ has everything it needs to work them out. `credit` says where the numbers are from, see [Nutrition](#nutrition) |
+| `tags` | The English names, lowercase, with hyphens for spaces. Tags without an English name are left out. These also fill the mood buttons on the front page: `pasta`, `chicken`, `beef`, `fish`, `soup`, `handheld`, `sides`, `baking` |
 | `source` | A web address or a few words. An address on this site is not shown |
 | `cover.image` | The main photo |
-| `cover.plate` | The box around the plate, `[left, top, right, bottom]` in percent of the photo. The site cuts the dish out with it. Without it the whole photo is shown |
+| `cover.plate` | Optional. The box around the plate, `[left, top, right, bottom]` in percent of the photo. The site cuts the dish out with it. Without it the whole photo is shown |
 | `ingredients` | In order. For headings, use `- name: {...}` with `items:` for every group |
 | `steps` | In order, each with at most one `photo` |
+
+`product` on an ingredient is for a line that asks for a certain product. `name` is
+still the ingredient, "Ketchup", and `product` is the name on the shelf, "Heinz Zero
+Sugar", as it is and in one language. Leave out shops, prices and barcodes.
 
 `note` on an ingredient says something about the ingredient, such as "400 ml can".
 
@@ -104,6 +112,28 @@ text the way JSON does (`serde_json::to_string`), which YAML reads the same way.
 `kg`, `ml`, `dl`, `l`, `tsp`, `tbsp`, `piece`, `clove`, `slice`, `bunch`, `can`,
 `package`, `pinch`. A new unit in HQ has to be added there first. The note
 on an ingredient doesn't change with the servings.
+
+## Nutrition
+
+Only the sums for one serving are sent, never the numbers behind them.
+
+`credit` lists where the numbers that were counted come from. The page shows the
+wording and the links from `data/credits.yaml`:
+
+- `matvaretabellen` when an ingredient has the food table's own numbers. The
+  licence is CC BY 4.0. Change the year in `data/credits.yaml` with a new table.
+- `open_food_facts` when a product with a barcode was counted. The licence is
+  ODbL 1.0, and a page like this has to say where the numbers are from and link to
+  both (4.3). Sums for a serving are a "produced work", or too little to count
+  (4.5b and 6.2), so nothing has to be shared.
+- Nothing for numbers that were typed in from a label.
+
+That stops being true if a list of products with their numbers for 100 g is
+published, or put in this repository. Then the list itself has to be shared under
+ODbL (4.2, 4.4 and 4.6). So never send those numbers. Don't send photos from Open
+Food Facts either, they have a licence of their own (CC BY-SA).
+
+This is our reading of the licence, not a lawyer's.
 
 ## Versions
 
@@ -138,7 +168,8 @@ later, it takes its place by itself.
 `of` can also be an old recipe that is already here. Then it is shown as the
 original, and nothing in it changes.
 
-**The button** is about the version that is open. Each version has its own hash.
+**The button** is about the version that is open. Each version is compared on its
+own.
 Changing the name, tags or source of the original changes all of them, so offer
 to update every version that was already sent, in one commit. Don't send a
 version that has never been sent without asking.
@@ -149,6 +180,9 @@ Its own address stops working. The same goes for archiving in HQ, where archivin
 the original hides all the versions.
 
 ## Photos
+
+Still open: if HQ keeps `cover.plate`. Without it the photo is shown whole, with
+rounded corners, and an old recipe that HQ takes over loses its cut-out plate.
 
 - JPEG, at most 1600 px on the longer side, already turned the right way up.
 - Named after the id: `<id>.jpg`, `<id>-step2.jpg`.
@@ -163,76 +197,104 @@ anything else. Nothing is sent on a schedule.
 
 1. `git fetch`, then `git reset --hard origin/main`. Never merge: the history
    here may be rewritten.
-2. Compare the folder with what HQ sent last time (see below).
+2. Compare, see [Staying in sync](#staying-in-sync).
 3. Empty the folder and write all of it again, photos too.
-4. Check it: `hugo --destination <a temporary folder>`, with the version in
-   `.github/workflows/hugo.yaml`. If it fails, show the message and stop.
-5. One commit with everything in it, and push to `main`. If the push is refused,
+4. One commit with everything in it, and push to `main`. If the push is refused,
    start again from 1. Never force it.
+5. Keep the id of the commit, and see if the site was built.
 
-The site is updated a few minutes after the push.
+**What HQ has to make sure of itself.** Everything is public the moment it is
+pushed, before the site's build has looked at it. So these can't be left to the
+build:
 
-The check stops on a field that is not in this guide, a version of a version, an
-unknown unit, a missing name or photo, a photo with a location, text below the
-front matter, and links to a recipe that is gone.
+- no names, notes or comments, see [Never send](#never-send)
+- no metadata in the photos
+
+**What the build checks.** It stops on a field that is not in this guide, an
+unknown unit, credit or tag, a missing name or photo, a version of a version, a
+photo with a location, text below the front matter, and links to a recipe that is
+gone.
+
+**If the build stops,** the site stays as it was, with the old recipes. But the
+bad file is in the repository, so nothing else is published either until it is
+fixed. Nobody sees that on the site, so HQ has to say it. This needs no key:
+
+`GET https://api.github.com/repos/svangur/svangur.github.io/actions/runs?head_sha=<commit>`
+
+| `status` and `conclusion` | Show |
+|---|---|
+| No run yet, or not `completed` | On its way to svangur |
+| `success` | On svangur |
+| `failure` | Svangur could not use this recipe. The site is unchanged. Link to `html_url`, where the reason is at the top |
+| `cancelled` | A newer one took over. Look at the newest run on `main` |
+
+Ask about once a minute, for ten minutes at most: 60 questions an hour are
+allowed. If there is still no run, publishing may be switched off, which GitHub
+does after 60 quiet days. After a failure, offer to undo it with `git revert` of
+that commit, so that the rest can be published again.
 
 ## Staying in sync
 
 It goes one way, from HQ to here, and only when someone presses the button.
 
-**Changed in HQ since it was sent.** Compare what would be sent now with what was
-sent last:
-
-1. Make the text of `index.md` with the same code that sends it. The same recipe
-   has to give the same text every time: fields in a fixed order, and the first
-   `date`.
-2. Take the SHA-256 of that text and of each photo's file name and id in HQ, in
-   order. Use the ids and not the photo files, because saving a JPEG again can
-   change it.
-3. Compare with the hash kept from the last push that went through.
-
-Don't go by the time the recipe was last saved. A renamed ingredient or new
-nutrition numbers change what is sent without the recipe being saved, and a vote
-changes nothing here. This needs no internet, so it can be done each time the
-recipe is opened.
+For each recipe HQ keeps three things: the id, the first date, and the last commit
+it sent. To see where a recipe stands, write its folder somewhere else with the
+same code that sends it, and compare that with `content/recipes/<id>` on
+`origin/main` in the clone:
 
 | | The button |
 |---|---|
 | Never sent, or removed | Add to svangur |
-| Same hash | Nothing to do, only a link to the page |
-| Another hash | Update on svangur |
+| The same | Nothing to do, only a link to the page |
+| Different | Update on svangur |
+
+This works without internet, from the last fetch. Don't go by the time the recipe
+was last saved: a renamed ingredient changes what is sent without the recipe being
+saved, and a vote changes nothing here.
+
+The same recipe has to give the same files every time. So the fields have a fixed
+order, `date` is the first one, and photos are cleaned once, when they are saved
+in HQ, and then copied as they are. A JPEG that is saved again is a different
+file.
+
+**Changed by hand here.** Look when sending, after the fetch, if the files are
+different:
+
+1. `git merge-base --is-ancestor <last commit> origin/main`. If this fails, the
+   history was rewritten or the repository made again, and HQ can't tell who
+   changed what. Ask before replacing.
+2. `git diff --quiet <last commit> origin/main -- content/recipes/<id>`. If this
+   finds something, the recipe was changed here. Ask before replacing.
+
+After sending, the new commit is kept, so it is asked only once. If a recipe is
+the same on both sides after a rewrite, nothing has to be asked or sent.
 
 If a recipe is archived in HQ, it stays here until someone also removes it from
 svangur, so ask then.
 
-**Changed by hand here.** This shows when something is about to be sent, after the
-`git fetch`. After each push, HQ keeps
-`git rev-parse HEAD:content/recipes/<id>`. It only depends on what is in the
-folder, so it also survives a rewritten history. If it is different the next
-time, someone changed the recipe here. Ask before replacing it. The old text
-stays in the git history.
-
 **Taking over a recipe that is already here.** Same id, so the address and links
-keep working. Copy `date` and `cover.plate` from the old file, and `plate` only if
-it is the same photo. The old text is replaced, so `## Tips` and `mealprep` go
+keep working. Copy `date` from the old file, and also `cover.plate` if HQ keeps it
+and it is the same photo. The old text is replaced, so `## Tips` and `mealprep` go
 away unless they are in HQ.
 
-**Removing.** Delete the folder, check, commit and push. If the check says that
-another recipe links to it, or that it is in `data/mealplan.yaml`, change that
-first. The recipe stays in the git history. If it is sent again later, use the
-same id.
+**Removing.** First look in the clone for `/recipes/<id>"` in the other recipes,
+and for the id in `data/mealplan.yaml`. If it is there, say where and stop: the
+build would fail and the recipe would stay on the site. Otherwise delete the
+folder, commit and push. The recipe stays in the git history. If it is sent again
+later, use the same id.
 
 ## Never send
 
 Names or initials of family members, votes, comments, descriptions, notes, who
-cooked what, the meal plan, what is at home, or any address of HQ. The check can't read what a step or an
-ingredient note says, so show the whole text before every send.
+cooked what, the meal plan, what is at home, or any address of HQ. The check can't
+read what a step or an ingredient note says, and it comes too late, so show the
+whole text before every send.
 
 ## If HQ stops sending
 
 Take away its deploy key. The recipes stay as they are. Delete the `origin: hq`
 line from a recipe to edit it here from then on.
 
-In HQ, keep the id, the plate box, the first date and the two hashes in a table
-of their own, and not on the recipe. Then this can be removed from HQ by deleting that table,
+In HQ, keep the id, the first date and the last commit in a table of their own,
+and not on the recipe. Then this can be removed from HQ by deleting that table,
 the clone and the code that sends.

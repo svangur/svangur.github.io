@@ -58,7 +58,8 @@ jobs:
           hugo \
             --gc \
             --minify \
-            --baseURL "${{ steps.pages.outputs.base_url }}/"
+            --baseURL "${{ steps.pages.outputs.base_url }}/" 2>&1 | tee "$RUNNER_TEMP/build.log" \
+            || { grep '^ERROR' "$RUNNER_TEMP/build.log" | sed 's/^ERROR */::error::/'; exit 1; }
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3

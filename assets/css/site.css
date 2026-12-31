@@ -21,6 +21,7 @@ svg{flex:none}
 :focus-visible{outline:3px solid var(--acctx);outline-offset:3px}
 .hi :focus-visible,.rh :focus-visible{outline-color:var(--topink)}
 .mute{color:var(--mute)}
+.credit{font-size:14px;margin-top:10px}
 .icon{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;flex:none;color:var(--ink)}
 .hi .icon,.rh .icon{color:var(--topink)}
 [data-theme=light] .i-sun,[data-theme=dark] .i-moon{display:none}

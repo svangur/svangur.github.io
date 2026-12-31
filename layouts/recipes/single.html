@@ -56,7 +56,7 @@
       {{- range slice (slice "calories" "Calories" "kcal") (slice "protein" "Protein" "g") (slice "carbs" "Carbohydrates" "g") (slice "sugar" "Sugar" "g") (slice "fiber" "Fiber" "g") (slice "fat" "Fat" "g") (slice "sodium" "Sodium" "mg") }}
         {{- $r := . }}{{ with index $n (index . 0) }}<div><dt>{{ index $r 1 }}</dt><dd>{{ . }} {{ index $r 2 }}</dd></div>{{ end }}
       {{- end }}
-    </dl>{{ with $n.credit }}<p class="mute">{{ . }}</p>{{ end }}</details>
+    </dl>{{ range $n.credit }}{{ $c := index hugo.Data.credits . }}{{ if not $c }}{{ errorf "%s: unknown credit %q, see data/credits.yaml" $.File.Path . }}{{ else }}<p class="mute credit"><a href="{{ $c.url }}" target="_blank" rel="noopener noreferrer">{{ $c.text }}</a> (<a href="{{ $c.licence_url }}" target="_blank" rel="noopener noreferrer">{{ $c.licence }}</a>)</p>{{ end }}{{ end }}</details>
     {{- end }}
   </div>
   <div class="stepp">
