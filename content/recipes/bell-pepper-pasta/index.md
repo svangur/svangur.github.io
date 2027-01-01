@@ -7,10 +7,11 @@ prepTime: 15
 cookTime: 45
 servings: 3
 nutrition:
-  calories: 870
-  protein: 25
-  fat: 37
-  sodium: 14
+  calories: 787
+  protein: 22
+  carbs: 104
+  fat: 29
+  credit: [matvaretabellen]
 tags: [dinner, pasta]
 cover:
   image: bell-pepper-pasta.jpg

@@ -6,10 +6,12 @@ summary: "Low and slow for as long as you have time for. Parmesan is not optiona
 prepTime: 40
 cookTime: 20
 servings: 6
-mealprep:
-  yields: { en: "1400 g", is: "1400 g" }
-  fridge: { en: "3–4 days", is: "3–4 dagar" }
-  freezer: { en: "2–3 months", is: "2–3 mánuðir" }
+nutrition:
+  calories: 678
+  protein: 37
+  carbs: 79
+  fat: 22
+  credit: [matvaretabellen]
 tags: [dinner, pasta, beef]
 cover:
   image: bolognese-spaghetti.jpg
@@ -85,9 +87,9 @@ steps:
   - text: { en: "Stir in the tomato paste and fry for a few minutes.", is: "Hrærið tómatpúrrunni saman við og steikið í nokkrar mínútur." }
   - text: { en: "Add the tomatoes, stock, milk, Worcestershire sauce, mustard and ketchup.", is: "Bætið tómötum, soði, mjólk, Worcestershire-sósu, sinnepi og tómatsósu út í." }
   - text: { en: "Simmer on low heat with the lid on for as long as you have time.", is: "Látið malla við vægan hita undir loki eins lengi og tími gefst." }
-  - text: { en: "Take the lid off and simmer for about 20 minutes, until as thick as you like it.", is: "Takið lokið af og látið malla í um 20 mínútur, eða þar til sósan er hæfilega þykk." }
+  - text: { en: "Take the lid off and simmer for about 20 minutes, until as thick as you like it. Makes about 1,500 g of sauce, or about 250 g per portion. The sauce keeps for 3–4 days in the fridge and 2–3 months in the freezer.", is: "Takið lokið af og látið malla í um 20 mínútur, eða þar til sósan er hæfilega þykk. Þetta verða um 1.500 g af sósu, eða um 250 g á mann. Sósan geymist í 3–4 daga í kæli og 2–3 mánuði í frysti." }
     photo: bolognese-spaghetti-step4.jpg
-  - text: { en: "Cook the spaghetti in salted water. Save some of the water.", is: "Sjóðið spagettíið í söltu vatni. Takið dálítið af vatninu frá." }
+  - text: { en: "Cook the spaghetti in salted water. Save some of the water. 370 g of dry pasta is 790 g cooked.", is: "Sjóðið spagettíið í söltu vatni. Takið dálítið af vatninu frá. 370 g af þurru pasta verða 790 g soðin." }
   - text: { en: "Toss the spaghetti and sauce in a pan with a splash of the pasta water until the sauce clings to the pasta.", is: "Veltið spagettíinu og sósunni saman á pönnu með skvettu af pastavatninu þar til sósan loðir við pastað." }
   - text: { en: "Serve with parmesan, and parsley if you like.", is: "Berið fram með parmesanosti, og steinselju ef vill." }
 ---

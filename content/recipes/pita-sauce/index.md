@@ -4,6 +4,13 @@ date: 2026-08-08
 description: "Mayo, sour cream, garlic and herbs."
 summary: "Mayo, sour cream, garlic and herbs."
 prepTime: 5
+servings: 2
+nutrition:
+  calories: 136
+  protein: 1
+  carbs: 1
+  fat: 14
+  credit: [matvaretabellen]
 tags: [components, sauce, sides]
 ingredients:
   - amount: 30

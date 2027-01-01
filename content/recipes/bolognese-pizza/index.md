@@ -4,6 +4,7 @@ date: 2026-08-08
 description: "Pizza with bolognese."
 summary: "Pizza with bolognese."
 cookTime: 15
+servings: 3
 tags: [dinner, beef, handheld]
 cover:
   image: bolognese-pizza.jpg

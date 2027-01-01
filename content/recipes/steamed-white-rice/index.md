@@ -5,6 +5,12 @@ description: "Fluffy basmati, without a rice cooker."
 summary: "Fluffy basmati, without a rice cooker."
 cookTime: 14
 servings: 3
+nutrition:
+  calories: 286
+  protein: 6
+  carbs: 63
+  fat: 1
+  credit: [matvaretabellen]
 tags: [dinner, components, sides]
 ingredients:
   - amount: 250

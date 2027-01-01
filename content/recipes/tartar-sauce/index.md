@@ -5,6 +5,12 @@ description: "Capers, pickles and dill. Made for the fish burger."
 summary: "Capers, pickles and dill. Made for the fish burger."
 prepTime: 15
 servings: 4
+nutrition:
+  calories: 147
+  protein: 1
+  carbs: 3
+  fat: 14
+  credit: [matvaretabellen]
 tags: [components, sauce, sides]
 cover:
   image: tartar-sauce.jpg

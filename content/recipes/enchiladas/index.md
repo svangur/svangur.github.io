@@ -4,6 +4,13 @@ date: 2026-08-08
 description: "Chicken, cheese and small tortillas."
 summary: "Chicken, cheese and small tortillas."
 cookTime: 20
+servings: 4
+nutrition:
+  calories: 737
+  protein: 65
+  carbs: 59
+  fat: 26
+  credit: [matvaretabellen]
 tags: [dinner, chicken]
 ingredients:
   - amount: 500

@@ -7,14 +7,11 @@ prepTime: 30
 cookTime: 25
 servings: 4
 nutrition:
-  calories: 478
-  protein: 8
-  fat: 40
-  sodium: 1132
-mealprep:
-  yields: { en: "2 litres", is: "2 lítrar" }
-  fridge: { en: "3–4 days", is: "3–4 dagar" }
-  freezer: { en: "2–3 months", is: "2–3 mánuðir" }
+  calories: 467
+  protein: 10
+  carbs: 15
+  fat: 39
+  credit: [matvaretabellen]
 tags: [dinner, soup]
 cover:
   image: mushroom-soup.jpg
@@ -59,6 +56,6 @@ steps:
   - text: { en: "Melt the butter in the pot and add the mushrooms. Fry for about 10 minutes, until almost all the water is gone.", is: "Bræðið smjörið í pottinum og bætið sveppunum við. Steikið í um 10 mínútur, þar til næstum allt vatn er gufað upp." }
   - text: { en: "Add the garlic and fry for 1–2 minutes. Stir in the flour and cook for a few minutes.", is: "Bætið hvítlauknum við og steikið í 1–2 mínútur. Hrærið hveitinu vel saman við og steikið í nokkrar mínútur." }
   - text: { en: "Add the stock slowly, stirring, and simmer for 5–10 minutes.", is: "Hellið soðinu rólega út í, hrærið á meðan og látið malla í 5–10 mínútur." }
-  - text: { en: "Add the cream, milk and soy sauce and heat through.", is: "Bætið rjóma, mjólk og sojasósu út í og hitið." }
+  - text: { en: "Add the cream, milk and soy sauce and heat through. Makes about 2 litres. Keeps for 3–4 days in the fridge and 2–3 months in the freezer.", is: "Bætið rjóma, mjólk og sojasósu út í og hitið. Gerir um 2 lítra. Geymist í 3–4 daga í kæli og 2–3 mánuði í frysti." }
     photo: mushroom-soup.jpg
 ---

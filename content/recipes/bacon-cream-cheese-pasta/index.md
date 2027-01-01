@@ -17,8 +17,9 @@ ingredients:
     unit: g
     name: { en: "Bacon", is: "Beikon" }
     note: { en: "or up to 150 g", is: "eða allt að 150 g" }
-  - name: { en: "Paprika cheese spread", is: "Paprikusmurostur" }
-    note: { en: "⅓ packet", is: "⅓ pakki" }
+  - amount: 0.3333
+    unit: package
+    name: { en: "Paprika cheese spread", is: "Paprikusmurostur" }
   - amount: 2
     unit: clove
     name: { en: "Garlic", is: "Hvítlaukur" }

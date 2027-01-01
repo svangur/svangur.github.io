@@ -5,6 +5,12 @@ description: "Tomato, red onion and cilantro. Goes on almost anything."
 summary: "Tomato, red onion and cilantro. Goes on almost anything."
 prepTime: 15
 servings: 2
+nutrition:
+  calories: 89
+  protein: 1
+  carbs: 4
+  fat: 7
+  credit: [matvaretabellen]
 tags: [components, sauce, sides]
 cover:
   image: pico-de-gallo.jpg

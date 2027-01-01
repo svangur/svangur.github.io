@@ -7,10 +7,11 @@ prepTime: 10
 cookTime: 10
 servings: 1
 nutrition:
-  calories: 447
-  protein: 15
-  fat: 24
-  sodium: 1214
+  calories: 463
+  protein: 12
+  carbs: 38
+  fat: 28
+  credit: [matvaretabellen]
 tags: [dinner, handheld, pork]
 cover:
   image: hot-dogs.jpg

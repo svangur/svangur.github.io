@@ -7,9 +7,11 @@ prepTime: 30
 cookTime: 30
 servings: 4
 nutrition:
-  calories: 1032
-  protein: 65
-  fat: 51
+  calories: 884
+  protein: 52
+  carbs: 75
+  fat: 40
+  credit: [matvaretabellen]
 tags: [dinner, pasta, chicken]
 source: "https://www.youtube.com/watch?v=lkDat_Map10"
 cover:

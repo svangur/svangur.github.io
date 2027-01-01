@@ -7,10 +7,11 @@ prepTime: 40
 cookTime: 30
 servings: 3
 nutrition:
-  calories: 944
-  protein: 74
-  fat: 22
-  sodium: 140
+  calories: 744
+  protein: 52
+  carbs: 87
+  fat: 19
+  credit: [matvaretabellen]
 tags: [dinner, chicken]
 source: "https://www.youtube.com/watch?v=zq8_YSxFlKM"
 cover:
@@ -65,11 +66,9 @@ steps:
   - text: { en: "Stir in the tomato paste and fry for 3–4 minutes. Add the sun-dried tomatoes and garlic and fry for about 2 minutes.", is: "Hrærið tómatpúrrunni saman við og steikið í 3–4 mínútur. Bætið sólþurrkuðu tómötunum og hvítlauknum við og steikið í um 2 mínútur." }
   - text: { en: "Pour in the stock and simmer for a few minutes. Add most of the basil.", is: "Hellið soðinu út í og látið malla í nokkrar mínútur. Bætið mestu af basilíkunni við." }
     photo: marry-me-chicken-step3.jpg
-  - text: { en: "Blend the sauce until smooth.", is: "Maukið sósuna í blandara." }
+  - text: { en: "Blend the sauce until smooth. You can make a double batch of the sauce and freeze half.", is: "Maukið sósuna í blandara. Gera má tvöfalda uppskrift af sósunni og frysta helminginn." }
     photo: marry-me-chicken-step4.jpg
   - text: { en: "Pour it back into the pan and stir in the parmesan and cream. Add the rest of the basil just before serving.", is: "Hellið henni aftur á pönnuna og hrærið parmesanosti og rjóma saman við. Bætið afganginum af basilíkunni við rétt áður en borið er fram." }
   - text: { en: "Serve the chicken and sauce on the rice.", is: "Berið kjúklinginn og sósuna fram á hrísgrjónunum." }
     photo: marry-me-chicken.jpg
-tips:
-  - { en: "You can make a double batch of the sauce and freeze half.", is: "Gera má tvöfalda uppskrift af sósunni og frysta helminginn." }
 ---

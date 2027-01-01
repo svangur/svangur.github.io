@@ -7,10 +7,11 @@ prepTime: 25
 cookTime: 30
 servings: 3
 nutrition:
-  calories: 1042
-  protein: 47
-  fat: 60
-  sodium: 92
+  calories: 1094
+  protein: 48
+  carbs: 67
+  fat: 68
+  credit: [matvaretabellen]
 tags: [dinner, fish]
 cover:
   image: curry-fish.jpg

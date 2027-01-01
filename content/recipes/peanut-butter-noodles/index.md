@@ -6,11 +6,6 @@ summary: "Oven roasted chicken thighs and noodles in a salty peanut sauce."
 prepTime: 25
 cookTime: 30
 servings: 2
-nutrition:
-  calories: 842
-  protein: 36
-  fat: 44
-  sodium: 95
 tags: [dinner, chicken]
 source: "https://aaronandclaire.com/peanut-butter-noodles/"
 cover:
@@ -60,7 +55,8 @@ ingredients:
     note: { en: "toasted", is: "ristuð" }
   - amount: 1
     unit: tbsp
-    name: { en: "Chicken bouillon powder", is: "Kjúklingakraftur" }
+    name: { en: "Stock concentrate", is: "Kraftur" }
+    note: { en: "chicken, powdered", is: "kjúklinga, í dufti" }
   - name: { en: "Gochugaru", is: "Gochugaru" }
     note: { en: "Korean chili flakes, to taste", is: "kóreskar chiliflögur, eftir smekk" }
   - name: { en: "Oil", is: "Olía" }

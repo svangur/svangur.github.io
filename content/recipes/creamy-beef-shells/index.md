@@ -10,10 +10,10 @@ cover:
   image: creamy-beef-shells.jpg
   alt: "Creamy Beef Shells"
 ingredients:
-  - amount: 700
+  - amount: 750
     unit: g
     name: { en: "Bolognese sauce", is: "Bolognese-sósa" }
-    note: { en: "1 batch", is: "1 skammtur" }
+    note: { en: "½ batch", is: "½ uppskrift" }
   - amount: 300
     unit: g
     name: { en: "Pasta shells", is: "Pastaskeljar" }
@@ -21,7 +21,9 @@ ingredients:
   - amount: 100
     unit: g
     name: { en: "Parmesan", is: "Parmesanostur" }
-  - name: { en: "Sour cream", is: "Sýrður rjómi" }
+  - amount: 90
+    unit: g
+    name: { en: "Sour cream", is: "Sýrður rjómi" }
     note: { en: "½ tub", is: "½ dós" }
 steps:
   - text: { en: "Cook the pasta in salted water. Save some of the water.", is: "Sjóðið pastað í söltu vatni. Takið dálítið af vatninu frá." }

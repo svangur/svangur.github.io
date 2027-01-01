@@ -1,6 +1,7 @@
 ---
 name: { en: "Meatballs with Gravy and Mash", is: "Kjötbollur með brúnni sósu og kartöflumús" }
 date: 2026-08-08
+incomplete: true
 description: "Meatballs in brown gravy with mashed potatoes."
 summary: "Meatballs in brown gravy with mashed potatoes."
 tags: [dinner, beef]

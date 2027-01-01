@@ -3,6 +3,13 @@ name: { en: "White Lasagna Soup", is: "Hvít lasagnasúpa" }
 date: 2026-08-08
 description: "Chicken, bacon and broken lasagne sheets in a creamy broth."
 summary: "Chicken, bacon and broken lasagne sheets in a creamy broth."
+servings: 4
+nutrition:
+  calories: 676
+  protein: 42
+  carbs: 37
+  fat: 39
+  credit: [matvaretabellen]
 tags: [dinner, soup, chicken, pasta]
 source: "https://youtube.com/shorts/A6gXjkbPsjY"
 ingredients:

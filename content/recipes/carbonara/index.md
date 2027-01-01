@@ -6,6 +6,12 @@ summary: "Bacon, egg, parmesan and pasta water. Nothing else."
 prepTime: 20
 cookTime: 5
 servings: 3
+nutrition:
+  calories: 816
+  protein: 43
+  carbs: 70
+  fat: 39
+  credit: [matvaretabellen]
 tags: [dinner, pasta, pork]
 cover:
   image: carbonara.jpg
@@ -40,7 +46,7 @@ steps:
   - text: { en: "Whisk the eggs, egg yolks, grated parmesan and pepper in a bowl.", is: "Hrærið saman egg, eggjarauður, rifinn parmesanost og pipar í skál." }
     photo: carbonara-step3.jpg
   - text: { en: "Whisk hot pasta water into the eggs, a little at a time so they don't scramble.", is: "Hrærið heitu pastavatni saman við eggin, litlu í einu svo að þau hlaupi ekki." }
-  - text: { en: "Take the pan off the heat. Toss the spaghetti with the bacon and the egg mixture, and add pasta water until the sauce is smooth.", is: "Takið pönnuna af hellunni. Blandið spagettíinu saman við beikonið og eggjablönduna og bætið pastavatni við þar til sósan er mjúk." }
+  - text: { en: "Take the pan off the heat. Toss the spaghetti with the bacon and the egg mixture, and add pasta water until the sauce is smooth. This is hard in a small pan.", is: "Takið pönnuna af hellunni. Blandið spagettíinu saman við beikonið og eggjablönduna og bætið pastavatni við þar til sósan er mjúk. Þetta er erfitt á lítilli pönnu." }
     photo: carbonara-step5.jpg
   - text: { en: "Serve with more parmesan on top.", is: "Berið fram með meiri parmesanosti ofan á." }
 ---

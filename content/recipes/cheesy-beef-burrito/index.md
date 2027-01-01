@@ -35,10 +35,8 @@ ingredients:
 steps:
   - text: { en: "Chop the onion and fry it with the beef until the beef is cooked through.", is: "Saxið laukinn og steikið hann með hakkinu þar til það er steikt í gegn." }
   - text: { en: "Stir in the sour cream, mayonnaise, chili paste, hot sauce, chopped coriander and cheese.", is: "Hrærið sýrðum rjóma, majónesi, chilimauki, sterkri sósu, söxuðum kóríander og osti saman við." }
-  - text: { en: "Put about 170 g of the filling in each tortilla and roll it up.", is: "Setjið um 170 g af fyllingunni í hverja tortillu og rúllið upp." }
+  - text: { en: "Put about 170 g of the filling in each tortilla and roll it up. You can also add refried beans and fill 9 tortillas with about 140 g each.", is: "Setjið um 170 g af fyllingunni í hverja tortillu og rúllið upp. Einnig má bæta baunamauki við og fylla 9 tortillur með um 140 g hverja." }
   - text: { en: "Fry the burritos in a pan until crisp on the outside.", is: "Steikið búrrítóin á pönnu þar til þau eru stökk að utan." }
-tips:
-  - { en: "You can also add refried beans and fill 9 tortillas with about 140 g each.", is: "Einnig má bæta baunamauki við og fylla 9 tortillur með um 140 g hverja." }
 ---
 
 ## Photos

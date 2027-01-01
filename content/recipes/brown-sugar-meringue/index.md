@@ -4,6 +4,13 @@ date: 2026-08-08
 description: "Two crisp brown sugar layers with whipped cream between."
 summary: "Two crisp brown sugar layers with whipped cream between."
 cookTime: 60
+servings: 8
+nutrition:
+  calories: 388
+  protein: 5
+  carbs: 34
+  fat: 26
+  credit: [matvaretabellen]
 tags: [baking, dessert]
 cover:
   image: brown-sugar-meringue.jpg

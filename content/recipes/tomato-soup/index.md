@@ -7,11 +7,11 @@ prepTime: 40
 cookTime: 30
 servings: 3
 nutrition:
-  calories: 1193
-  protein: 31
-  carbs: 115
-  fat: 66
-  fiber: 7
+  calories: 845
+  protein: 28
+  carbs: 72
+  fat: 47
+  credit: [matvaretabellen]
 tags: [dinner, soup]
 source: "https://www.youtube.com/watch?v=Q3CPURWTfhg"
 cover:
@@ -87,9 +87,7 @@ steps:
   - text: { en: "Meanwhile, boil the eggs. Butter the bread and toast it in the oven.", is: "Sjóðið eggin á meðan. Smyrjið brauðið og ristið það í ofni." }
   - text: { en: "Blend the soup with a hand blender.", is: "Maukið súpuna með töfrasprota." }
     photo: tomato-soup-step3.jpg
-  - text: { en: "Stir in the sugar, cream, soy sauce and vinegar. Season with salt and pepper.", is: "Hrærið sykri, rjóma, sojasósu og ediki saman við. Smakkið til með salti og pipar." }
+  - text: { en: "Stir in the sugar, cream, soy sauce and vinegar. Season with salt and pepper. Makes about 2.5 litres, so there is soup left over.", is: "Hrærið sykri, rjóma, sojasósu og ediki saman við. Smakkið til með salti og pipar. Gerir um 2,5 lítra, svo það verður afgangur af súpunni." }
   - text: { en: "Serve with the eggs, toast and parsley.", is: "Berið fram með eggjunum, brauðinu og steinselju." }
     photo: tomato-soup.jpg
-tips:
-  - { en: "Makes about 2.5 litres, so there is soup left over.", is: "Gerir um 2,5 lítra, svo það verður afgangur af súpunni." }
 ---

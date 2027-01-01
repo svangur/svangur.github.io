@@ -7,10 +7,11 @@ prepTime: 20
 cookTime: 30
 servings: 3
 nutrition:
-  calories: 1156
-  protein: 65
-  fat: 47
-  sodium: 761
+  calories: 890
+  protein: 51
+  carbs: 107
+  fat: 27
+  credit: [matvaretabellen]
 tags: [dinner, beef, pasta]
 cover:
   image: beef-stroganoff.jpg
@@ -71,12 +72,10 @@ steps:
   - text: { en: "Slice the mushrooms, add them with the rest of the oil and fry for 5–10 minutes. Put the pasta water on.", is: "Skerið sveppina í sneiðar, bætið þeim við ásamt afganginum af olíunni og steikið í 5–10 mínútur. Setjið pastavatnið yfir." }
     photo: beef-stroganoff-step2.jpg
   - text: { en: "Add the garlic and fry for 2 minutes. Stir in the tomato paste and fry for 2–3 minutes, then the flour and fry for a few more.", is: "Bætið hvítlauknum við og steikið í 2 mínútur. Hrærið tómatpúrrunni saman við og steikið í 2–3 mínútur, síðan hveitinu og steikið í nokkrar mínútur í viðbót." }
-  - text: { en: "Pour in the stock. Add the Worcestershire sauce, soy sauce and mustard and let it simmer.", is: "Hellið soðinu út í. Bætið Worcestershire-sósu, sojasósu og sinnepi við og látið malla." }
+  - text: { en: "Pour in the stock. Add the Worcestershire sauce, soy sauce and mustard and let it simmer. Some white wine is good in the sauce.", is: "Hellið soðinu út í. Bætið Worcestershire-sósu, sojasósu og sinnepi við og látið malla. Gott er að setja smá hvítvín í sósuna." }
   - text: { en: "Cook the pasta in salted water. Drain most of the water, but not all, and stir in the butter until it has melted.", is: "Sjóðið pastað í söltu vatni. Hellið mestu af vatninu af, en ekki öllu, og hrærið smjörinu saman við þar til það er bráðið." }
   - text: { en: "Stir the sour cream into the sauce.", is: "Hrærið sýrða rjómanum saman við sósuna." }
     photo: beef-stroganoff-step3.jpg
   - text: { en: "Cut the meat into bite-sized pieces, add it to the sauce and warm it through for 2–3 minutes. Serve with the pasta.", is: "Skerið kjötið í munnbita, bætið því út í sósuna og hitið í 2–3 mínútur. Berið fram með pastanu." }
     photo: beef-stroganoff-step4.jpg
-tips:
-  - { en: "Some white wine is good in the sauce.", is: "Gott er að setja smá hvítvín í sósuna." }
 ---

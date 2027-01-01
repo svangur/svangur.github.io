@@ -6,6 +6,12 @@ summary: "Boiled first, then roasted until crisp."
 prepTime: 10
 cookTime: 35
 servings: 3
+nutrition:
+  calories: 256
+  protein: 5
+  carbs: 48
+  fat: 4
+  credit: [matvaretabellen]
 tags: [components, sides]
 cover:
   image: roasted-potatoes.jpg

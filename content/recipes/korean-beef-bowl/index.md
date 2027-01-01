@@ -73,10 +73,8 @@ steps:
   - text: { en: "Rinse the rice. Put it in a pot with salt, stock concentrate and 1.5 ml of water for each gram of rice (450 ml). Bring to the boil, put the lid on, turn the heat down as low as it goes and simmer for 12 minutes. Leave for 2 minutes, then fluff.", is: "Skolið hrísgrjónin. Setjið þau í pott með salti, krafti og 1,5 ml af vatni fyrir hvert gramm af hrísgrjónum (450 ml). Látið suðuna koma upp, setjið lokið á, lækkið hitann eins og hægt er og sjóðið í 12 mínútur. Látið standa í 2 mínútur og losið svo um grjónin." }
   - text: { en: "Chop the onion, crush the garlic and grate the ginger. Toast the sesame seeds in a dry pan.", is: "Saxið laukinn, pressið hvítlaukinn og rífið engiferið. Ristið sesamfræin á þurri pönnu." }
     photo: korean-beef-bowl-step7.jpg
-  - text: { en: "Fry the beef and onion until the beef is almost done. Add the garlic and ginger and fry for 2–3 minutes.", is: "Steikið hakkið og laukinn þar til hakkið er næstum tilbúið. Bætið hvítlauk og engifer við og steikið í 2–3 mínútur." }
+  - text: { en: "Fry the beef and onion until the beef is almost done. Add the garlic and ginger and fry for 2–3 minutes. You can also fry some mushrooms in a little oil before the beef.", is: "Steikið hakkið og laukinn þar til hakkið er næstum tilbúið. Bætið hvítlauk og engifer við og steikið í 2–3 mínútur. Einnig má steikja sveppi í svolítilli olíu á undan kjötinu." }
   - text: { en: "Pour the sauce over and let it thicken a little. Add a splash of water if needed.", is: "Hellið sósunni yfir og látið hana þykkna aðeins. Bætið við skvettu af vatni ef þarf." }
-  - text: { en: "Serve on the rice with the pickles and sesame seeds.", is: "Berið fram á hrísgrjónunum með súrsaða grænmetinu og sesamfræjum." }
+  - text: { en: "Serve on the rice with the pickles and sesame seeds. Good with chili crisp on top.", is: "Berið fram á hrísgrjónunum með súrsaða grænmetinu og sesamfræjum. Gott með chili crisp ofan á." }
     photo: korean-beef-bowl.jpg
-tips:
-  - { en: "Good with chili crisp on top. You can also fry some mushrooms in a little oil before the beef.", is: "Gott með chili crisp ofan á. Einnig má steikja sveppi í svolítilli olíu á undan kjötinu." }
 ---

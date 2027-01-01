@@ -4,12 +4,13 @@ date: 2026-08-08
 description: "Bolognese and a béchamel or Mornay."
 summary: "Bolognese and a béchamel or Mornay."
 cookTime: 40
+servings: 6
 tags: [dinner, pasta, beef]
 ingredients:
-  - amount: 1400
+  - amount: 1500
     unit: g
     name: { en: "Bolognese sauce", is: "Bolognese-sósa" }
-    note: { en: "1 full batch", is: "1 full uppskrift" }
+    note: { en: "1 full batch", is: "1 heil uppskrift" }
   - amount: 12
     unit: piece
     name: { en: "Lasagne sheets", is: "Lasagnablöð" }

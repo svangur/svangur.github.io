@@ -7,10 +7,11 @@ prepTime: 30
 cookTime: 45
 servings: 3
 nutrition:
-  calories: 1202
-  protein: 78
-  fat: 72
-  sodium: 244
+  calories: 786
+  protein: 46
+  carbs: 54
+  fat: 41
+  credit: [matvaretabellen]
 tags: [dinner, beef]
 cover:
   image: ground-beef-hash.jpg

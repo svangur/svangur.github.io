@@ -7,10 +7,11 @@ prepTime: 30
 cookTime: 55
 servings: 3
 nutrition:
-  calories: 856
-  protein: 44
-  fat: 49
-  sodium: 7
+  calories: 851
+  protein: 37
+  carbs: 56
+  fat: 51
+  credit: [matvaretabellen]
 tags: [dinner, chicken]
 source: "https://www.sipandfeast.com/greek-lemon-chicken/"
 cover:

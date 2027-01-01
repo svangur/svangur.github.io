@@ -7,10 +7,11 @@ prepTime: 30
 cookTime: 15
 servings: 5
 nutrition:
-  calories: 589
-  protein: 30
-  fat: 23
-  sodium: 869
+  calories: 501
+  protein: 27
+  carbs: 50
+  fat: 20
+  credit: [matvaretabellen]
 tags: [dinner, beef, handheld]
 cover:
   image: sloppy-joes.jpg
