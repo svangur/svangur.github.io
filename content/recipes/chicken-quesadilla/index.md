@@ -5,16 +5,23 @@ draft: true
 incomplete: true
 description: "Chicken, peppers and cheese in a crisp tortilla."
 summary: "Chicken, peppers and cheese in a crisp tortilla."
+servings: 1
 tags: [dinner, chicken, handheld]
 cover:
   image: chicken-quesadilla.jpg
   alt: "Chicken Quesadilla"
 ingredients:
-  - name: { en: "Chicken breast", is: "Kjúklingabringur" }
+  - amount: 150
+    unit: g
+    name: { en: "Chicken breast", is: "Kjúklingabringur" }
   - name: { en: "Red bell pepper", is: "Rauð paprika" }
   - name: { en: "Onion", is: "Laukur" }
-  - name: { en: "Grated cheese", is: "Rifinn ostur" }
-  - name: { en: "Tortilla", is: "Tortilla" }
+  - amount: 150
+    unit: g
+    name: { en: "Grated cheese", is: "Rifinn ostur" }
+  - amount: 1
+    unit: piece
+    name: { en: "Tortilla", is: "Tortilla" }
   - name: { en: "Lettuce", is: "Salat" }
   - name: { en: "Sour cream", is: "Sýrður rjómi" }
 steps:
