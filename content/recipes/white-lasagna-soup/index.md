@@ -1,7 +1,6 @@
 ---
 name: { en: "White Lasagna Soup", is: "Hvít lasagnasúpa" }
 date: 2026-08-08
-incomplete: true
 description: "Chicken, bacon and broken lasagne sheets in a creamy broth."
 summary: "Chicken, bacon and broken lasagne sheets in a creamy broth."
 tags: [dinner, soup, chicken, pasta]
@@ -33,4 +32,9 @@ ingredients:
   - amount: 10
     unit: piece
     name: { en: "Lasagne sheets", is: "Lasagnablöð" }
+steps:
+  - text: { en: "Cut the bacon and chicken into pieces. Fry the bacon and then the chicken in a large pot.", is: "Skerið beikonið og kjúklinginn í bita. Steikið beikonið og síðan kjúklinginn í stórum potti." }
+  - text: { en: "Chop the onion and garlic and fry them with the meat until soft. Stir in the flour.", is: "Saxið lauk og hvítlauk og steikið með kjötinu þar til laukurinn er mjúkur. Hrærið hveitinu saman við." }
+  - text: { en: "Add the stock. Break the lasagne sheets into pieces, add them and simmer until soft.", is: "Hellið soðinu út í. Brjótið lasagnablöðin í bita, bætið þeim við og látið malla þar til þau eru mjúk." }
+  - text: { en: "Stir in the cream and heat through.", is: "Hrærið rjómanum saman við og hitið." }
 ---

@@ -1,7 +1,6 @@
 ---
 name: { en: "Icelandic Skonsur", is: "Skonsur" }
 date: 2026-08-08
-incomplete: true
 description: "Thick, soft and cooked in a pan. Makes 6 to 7."
 summary: "Thick, soft and cooked in a pan. Makes 6 to 7."
 tags: [baking, dessert]
@@ -36,12 +35,15 @@ ingredients:
     unit: g
     name: { en: "Butter", is: "Smjör" }
   - name: { en: "Vanilla extract", is: "Vanilludropar" }
+steps:
+  - text: { en: "Mix the flour, sugar, baking powder, baking soda and salt.", is: "Blandið saman hveiti, sykri, lyftidufti, matarsóda og salti." }
+  - text: { en: "Melt the butter. Whisk it into the dry ingredients with the eggs, milk and vanilla until smooth.", is: "Bræðið smjörið. Hrærið því saman við þurrefnin ásamt eggjum, mjólk og vanilludropum þar til deigið er slétt." }
+  - text: { en: "Fry thick, round pancakes in a dry pan on medium heat, until golden on both sides.", is: "Steikið þykkar, kringlóttar skonsur á þurri pönnu við miðlungshita þar til þær eru gullnar á báðum hliðum." }
+    photo: scones-step1.jpg
 tips:
   - { en: "Makes 6–7.", is: "Gerir 6–7 stykki." }
 ---
 
 ## Photos
-
-![Icelandic Skonsur](scones-step1.jpg)
 
 ![Icelandic Skonsur](scones-step2.jpg)

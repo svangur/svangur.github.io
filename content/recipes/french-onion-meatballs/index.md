@@ -1,7 +1,6 @@
 ---
 name: { en: "French Onion Meatballs", is: "Kjötbollur í franskri lauksósu" }
 date: 2026-08-08
-incomplete: true
 description: "Thick, flat meatballs in a slow onion gravy, with small potatoes."
 summary: "Thick, flat meatballs in a slow onion gravy, with small potatoes."
 tags: [dinner, beef, pork]
@@ -62,6 +61,11 @@ steps:
   - text: { en: "Mix everything for the meatballs together and shape into thick, flat patties.", is: "Blandið öllu sem fer í bollurnar saman og mótið þykk, flöt buff." }
   - text: { en: "Coat them in flour.", is: "Veltið þeim upp úr hveiti." }
   - text: { en: "Fry in 1 cm of oil for about 4½ minutes on each side, until cooked through.", is: "Steikið í 1 cm djúpri olíu í um 4½ mínútu á hvorri hlið, þar til buffin eru steikt í gegn." }
+  - text: { en: "Slice the onions and fry them slowly in a little oil until brown.", is: "Skerið laukinn í sneiðar og steikið hann rólega í svolítilli olíu þar til hann er brúnn." }
+  - text: { en: "Chop the garlic and fry it with the onions for a moment. Stir in a little flour.", is: "Saxið hvítlaukinn og steikið hann með lauknum í smástund. Hrærið svolitlu hveiti saman við." }
+  - text: { en: "Add the stock and vinegar and simmer until the sauce thickens.", is: "Hellið soðinu og edikinu út í og látið malla þar til sósan þykknar." }
+  - text: { en: "Warm the meatballs in the sauce and serve with boiled potatoes.", is: "Hitið bollurnar í sósunni og berið fram með soðnum kartöflum." }
+    photo: french-onion-meatballs-step1.jpg
 ---
 
 ## Photos
