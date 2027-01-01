@@ -39,4 +39,12 @@ ingredients:
     note: { en: "optional", is: "má sleppa" }
   - name: { en: "Salt", is: "Salt" }
   - name: { en: "Pepper", is: "Pipar" }
+steps:
+  - text: { en: "Peel the potatoes, cut them into pieces and boil them in salted water until soft.", is: "Afhýðið kartöflurnar, skerið þær í bita og sjóðið í söltu vatni þar til þær eru mjúkar." }
+  - text: { en: "Meanwhile, melt the butter for the gravy in a pot and stir in the flour.", is: "Bræðið smjörið í sósuna í potti á meðan og hrærið hveitinu saman við." }
+  - text: { en: "Whisk in the stock a little at a time and simmer until the gravy thickens.", is: "Hrærið soðinu út í smátt og smátt og látið malla þar til sósan þykknar." }
+  - text: { en: "Season with Worcestershire sauce, mustard, a little jam, salt and pepper. Add gravy browning for colour.", is: "Smakkið til með Worcestershire-sósu, sinnepi, svolítilli sultu, salti og pipar. Bætið sósulit við til að fá lit." }
+  - text: { en: "Drain the potatoes and mash them with the butter and milk, and parmesan if you like.", is: "Hellið vatninu af kartöflunum og stappið þær með smjörinu og mjólkinni, og parmesanosti ef vill." }
+  - text: { en: "Serve the meatballs with the gravy and mash.", is: "Berið kjötbollurnar fram með sósunni og kartöflumúsinni." }
+    photo: meatball-skillet.jpg
 ---
