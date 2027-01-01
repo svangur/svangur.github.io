@@ -78,9 +78,9 @@ steps:
     photo: italian-meatballs-step1.jpg
   - text: { en: "Cut the crusts off the bread. Chop the bread and parsley finely.", is: "Skerið skorpuna af brauðinu. Saxið brauðið og steinseljuna smátt." }
     photo: italian-meatballs-step2.jpg
-  - text: { en: "Mix everything for the meatballs together in a bowl.", is: "Blandið öllu sem fer í bollurnar saman í skál." }
+  - text: { en: "Mix everything for the meatballs in a bowl for 3–4 minutes, until sticky.", is: "Blandið öllu sem fer í bollurnar saman í skál í 3–4 mínútur, þar til farsið er klístrað." }
     photo: italian-meatballs-step3.jpg
-  - text: { en: "Shape into balls and put them on a baking tray lined with baking paper.", is: "Mótið bollur og raðið þeim á ofnplötu með bökunarpappír." }
+  - text: { en: "Shape into about 20 balls and put them on a baking tray lined with baking paper.", is: "Mótið um 20 bollur og raðið þeim á ofnplötu með bökunarpappír." }
     photo: italian-meatballs-step5.jpg
   - text: { en: "Bake at 200°C for 15 minutes. You can also fry them in a pan.", is: "Bakið við 200 °C í 15 mínútur. Einnig má steikja þær á pönnu." }
   - text: { en: "Meanwhile, heat the sauce in a pan. Season with salt and pepper, and with herbs if you like.", is: "Hitið sósuna á pönnu á meðan. Smakkið til með salti og pipar, og kryddjurtum ef vill." }

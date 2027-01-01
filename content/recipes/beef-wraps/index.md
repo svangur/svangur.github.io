@@ -48,7 +48,8 @@ steps:
     photo: beef-wraps-step2.jpg
   - text: { en: "Put the beef in a line down the middle.", is: "Setjið hakkið í rönd eftir miðjunni." }
     photo: beef-wraps-step3.jpg
-  - text: { en: "Add the lettuce and sour cream.", is: "Bætið salatinu og sýrða rjómanum við." }
+  - text: { en: "Spoon the sour cream onto the beef.", is: "Setjið sýrða rjómann ofan á hakkið." }
+  - text: { en: "Add the lettuce.", is: "Bætið salatinu við." }
     photo: beef-wraps-step4.jpg
   - text: { en: "Take the wrap out of the pan and roll it up.", is: "Takið vefjuna af pönnunni og rúllið henni upp." }
     photo: beef-wraps.jpg

@@ -14,4 +14,5 @@ ingredients:
   - name: { en: "Lettuce", is: "Salat" }
   - name: { en: "Cucumber", is: "Gúrka" }
   - name: { en: "Tomato", is: "Tómatur" }
+  - name: { en: "Red onion", is: "Rauðlaukur" }
 ---

@@ -20,6 +20,9 @@ ingredients:
   - name: { en: "Stock", is: "Soð" }
   - name: { en: "Cream", is: "Rjómi" }
   - name: { en: "Parmesan", is: "Parmesanostur" }
+steps:
+  - text: { en: "Season the chicken with the Cajun spice and fry it in a large pot. Take it out of the pot.", is: "Kryddið kjúklinginn með cajun-kryddinu og steikið hann í stórum potti. Takið hann upp úr pottinum." }
+    photo: cajun-rigatoni-step2.jpg
 ---
 
 ## Photos
@@ -27,5 +30,3 @@ ingredients:
 ![Creamy Cajun Chicken Rigatoni](cajun-rigatoni.jpg)
 
 ![Creamy Cajun Chicken Rigatoni](cajun-rigatoni-step1.jpg)
-
-![Creamy Cajun Chicken Rigatoni](cajun-rigatoni-step2.jpg)

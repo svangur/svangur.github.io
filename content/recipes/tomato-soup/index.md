@@ -8,9 +8,10 @@ cookTime: 30
 servings: 3
 nutrition:
   calories: 1193
-  carbs: 128
-  fiber: 12
-  sugar: 13
+  protein: 31
+  carbs: 115
+  fat: 66
+  fiber: 7
 tags: [dinner, soup]
 source: "https://www.youtube.com/watch?v=Q3CPURWTfhg"
 cover:
@@ -89,4 +90,6 @@ steps:
   - text: { en: "Stir in the sugar, cream, soy sauce and vinegar. Season with salt and pepper.", is: "Hrærið sykri, rjóma, sojasósu og ediki saman við. Smakkið til með salti og pipar." }
   - text: { en: "Serve with the eggs, toast and parsley.", is: "Berið fram með eggjunum, brauðinu og steinselju." }
     photo: tomato-soup.jpg
+tips:
+  - { en: "Makes about 2.5 litres, so there is soup left over.", is: "Gerir um 2,5 lítra, svo það verður afgangur af súpunni." }
 ---
