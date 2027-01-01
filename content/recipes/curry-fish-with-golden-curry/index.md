@@ -8,19 +8,25 @@ description: "Cod baked in Golden Curry sauce with Greek yogurt, over rice."
 summary: "Cod baked in Golden Curry sauce with Greek yogurt, over rice."
 servings: 3
 totalTime: 55
+nutrition:
+  calories: 630
+  protein: 47
+  carbs: 79
+  fat: 13
+  credit: [matvaretabellen]
 tags: [dinner, fish]
 ingredients:
   - amount: 600
     unit: g
     name: { en: "Cod or haddock", is: "Þorskur eða ýsa" }
     note: { en: "cod", is: "þorskur" }
-  - amount: 4
-    unit: piece
+  - amount: 110
+    unit: g
     name: { en: "Golden Curry", is: "Golden Curry" }
-    note: { en: "cubes", is: "teningar" }
+    note: { en: "half a 220 g box", is: "hálfur 220 g pakki" }
   - amount: 100
     unit: g
-    name: { en: "Fat-free Greek yogurt", is: "Fitulaus grísk jógúrt" }
+    name: { en: "Greek yogurt", is: "Grísk jógúrt" }
   - amount: 240
     unit: g
     name: { en: "Rice", is: "Hrísgrjón" }
@@ -31,7 +37,7 @@ steps:
   - text: { en: "Rinse the cod, pat it dry and cut it into 2–3 cm pieces.", is: "Skolið þorskinn, þerrið hann og skerið í 2–3 cm bita." }
   - text: { en: "Put the fish in an ovenproof dish and season with salt and pepper.", is: "Setjið fiskinn í eldfast mót og kryddið með salti og pipar." }
   - text: { en: "Bring 500 ml of water to the boil in a pan.", is: "Hitið 500 ml af vatni að suðu á pönnu." }
-  - text: { en: "Take the pan off the heat and stir in the Golden Curry cubes until they have dissolved. Simmer on low heat, stirring, until the sauce thickens.", is: "Takið pönnuna af hellunni og hrærið Golden Curry teningunum saman við þar til þeir hafa leyst upp. Látið malla við vægan hita og hrærið í þar til sósan þykknar." }
+  - text: { en: "Take the pan off the heat. Break the Golden Curry into cubes and stir them in until they have dissolved. Simmer on low heat, stirring, until the sauce thickens.", is: "Takið pönnuna af hellunni. Brjótið Golden Curry í teninga og hrærið þeim saman við þar til þeir hafa leyst upp. Látið malla við vægan hita og hrærið í þar til sósan þykknar." }
   - text: { en: "Take the pan off the heat again and stir in the yogurt, a little at a time.", is: "Takið pönnuna aftur af hellunni og hrærið jógúrtinni saman við, smátt og smátt." }
   - text: { en: "Pour the sauce over the fish.", is: "Hellið sósunni yfir fiskinn." }
   - text: { en: "Bake at 180°C for 30 minutes.", is: "Bakið í ofni við 180 °C í 30 mínútur." }
