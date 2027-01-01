@@ -7,8 +7,11 @@ prepTime: 45
 cookTime: 30
 servings: 3
 nutrition:
-  calories: 769
-  protein: 62
+  calories: 495
+  protein: 41
+  carbs: 52
+  fat: 13
+  credit: [matvaretabellen]
 tags: [dinner, chicken]
 cover:
   image: roast-chicken-pan-sauce.jpg
@@ -28,9 +31,13 @@ ingredients:
   - amount: 300
     unit: ml
     name: { en: "Stock", is: "Soð" }
-  - name: { en: "Cornflour", is: "Maísmjöl" }
+  - amount: 1
+    unit: tbsp
+    name: { en: "Cornflour", is: "Maísmjöl" }
     note: { en: "mixed with cold water", is: "hrært út í köldu vatni" }
-  - name: { en: "Cream", is: "Rjómi" }
+  - amount: 50
+    unit: g
+    name: { en: "Cream", is: "Rjómi" }
     note: { en: "optional", is: "má sleppa" }
   - name: { en: "Parsley", is: "Steinselja" }
     note: { en: "optional", is: "má sleppa" }

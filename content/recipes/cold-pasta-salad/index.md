@@ -7,10 +7,10 @@ prepTime: 30
 cookTime: 30
 servings: 4
 nutrition:
-  calories: 884
-  protein: 52
-  carbs: 75
-  fat: 40
+  calories: 1024
+  protein: 53
+  carbs: 76
+  fat: 55
   credit: [matvaretabellen]
 tags: [dinner, pasta, chicken]
 source: "https://www.youtube.com/watch?v=lkDat_Map10"
@@ -29,7 +29,9 @@ ingredients:
     unit: g
     name: { en: "Bacon", is: "Beikon" }
     note: { en: "½ packet", is: "½ pakki" }
-  - name: { en: "Kalamata olives", is: "Kalamata-ólífur" }
+  - amount: 160
+    unit: g
+    name: { en: "Kalamata olives", is: "Kalamata-ólífur" }
     note: { en: "1 jar", is: "1 krukka" }
   - amount: 1
     unit: piece

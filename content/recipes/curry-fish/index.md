@@ -7,9 +7,9 @@ prepTime: 25
 cookTime: 30
 servings: 3
 nutrition:
-  calories: 1094
+  calories: 1104
   protein: 48
-  carbs: 67
+  carbs: 70
   fat: 68
   credit: [matvaretabellen]
 tags: [dinner, fish]
@@ -43,7 +43,9 @@ ingredients:
     unit: g
     name: { en: "Rice", is: "Hrísgrjón" }
     note: { en: "80 g per person", is: "80 g á mann" }
-  - name: { en: "Cornflour", is: "Maísmjöl" }
+  - amount: 1
+    unit: tbsp
+    name: { en: "Cornflour", is: "Maísmjöl" }
     note: { en: "to thicken the sauce", is: "til að þykkja sósuna" }
   - name: { en: "Stock concentrate", is: "Kraftur" }
   - name: { en: "Salt", is: "Salt" }

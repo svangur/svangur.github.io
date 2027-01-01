@@ -7,10 +7,10 @@ prepTime: 30
 cookTime: 15
 servings: 5
 nutrition:
-  calories: 501
-  protein: 27
-  carbs: 50
-  fat: 20
+  calories: 522
+  protein: 28
+  carbs: 51
+  fat: 22
   credit: [matvaretabellen]
 tags: [dinner, beef, handheld]
 cover:
@@ -59,7 +59,9 @@ ingredients:
     name: { en: "Burger bun", is: "Hamborgarabrauð" }
   - name: { en: "Pickles", is: "Súrar gúrkur" }
     note: { en: "optional", is: "má sleppa" }
-  - name: { en: "Crispy fried onions", is: "Steiktur laukur" }
+  - amount: 20
+    unit: g
+    name: { en: "Crispy fried onions", is: "Steiktur laukur" }
     note: { en: "optional", is: "má sleppa" }
   - name: { en: "Salt", is: "Salt" }
   - name: { en: "Pepper", is: "Pipar" }

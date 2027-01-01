@@ -7,10 +7,10 @@ prepTime: 15
 cookTime: 45
 servings: 3
 nutrition:
-  calories: 787
-  protein: 22
+  calories: 829
+  protein: 25
   carbs: 104
-  fat: 29
+  fat: 32
   credit: [matvaretabellen]
 tags: [dinner, pasta]
 cover:
@@ -38,7 +38,9 @@ ingredients:
   - amount: 400
     unit: g
     name: { en: "Pasta", is: "Pasta" }
-  - name: { en: "Parmesan", is: "Parmesanostur" }
+  - amount: 30
+    unit: g
+    name: { en: "Parmesan", is: "Parmesanostur" }
   - name: { en: "Salt", is: "Salt" }
   - name: { en: "Pepper", is: "Pipar" }
 steps:

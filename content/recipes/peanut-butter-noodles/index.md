@@ -12,10 +12,10 @@ cover:
   image: peanut-butter-noodles.jpg
   alt: "Peanut Butter Noodles"
 ingredients:
-  - amount: 350
+  - amount: 230
     unit: g
     name: { en: "Chicken thighs", is: "Kjúklingalæri" }
-    note: { en: "4 pieces, or up to 400 g", is: "4 stykki, eða allt að 400 g" }
+    note: { en: "4 pieces, about 350 g, are enough for 3", is: "4 stykki, um 350 g, duga fyrir 3" }
   - amount: 170
     unit: g
     name: { en: "Noodles", is: "Núðlur" }

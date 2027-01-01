@@ -4,6 +4,12 @@ date: 2026-08-08
 description: "Chicken, peppers and cheese in a crisp tortilla."
 summary: "Chicken, peppers and cheese in a crisp tortilla."
 servings: 1
+nutrition:
+  calories: 890
+  protein: 78
+  carbs: 29
+  fat: 51
+  credit: [matvaretabellen]
 tags: [dinner, chicken, handheld]
 cover:
   image: chicken-quesadilla.jpg
@@ -23,7 +29,9 @@ ingredients:
     unit: piece
     name: { en: "Tortilla", is: "Tortilla" }
   - name: { en: "Lettuce", is: "Salat" }
-  - name: { en: "Sour cream", is: "Sýrður rjómi" }
+  - amount: 30
+    unit: g
+    name: { en: "Sour cream", is: "Sýrður rjómi" }
 steps:
   - text: { en: "Season the chicken thighs and bake at 220°C for 22 to 25 minutes, until cooked through. Slice them.", is: "Kryddið kjúklingalærin og bakið við 220 °C í 22 til 25 mínútur, þar til þau eru elduð í gegn. Skerið þau í sneiðar." }
   - text: { en: "Slice the pepper and onion and fry until soft.", is: "Skerið papriku og lauk í strimla og steikið þar til grænmetið er mjúkt." }
