@@ -15,6 +15,8 @@ ingredients:
   - name: { en: "Sesame seeds", is: "Sesamfræ" }
   - name: { en: "Carrot", is: "Gulrót" }
   - name: { en: "Cucumber", is: "Gúrka" }
+steps:
+  - text: { en: "Bake the chicken thighs at 220°C for 22 to 25 minutes, until cooked through. Slice them.", is: "Bakið kjúklingalærin við 220 °C í 22 til 25 mínútur, þar til þau eru elduð í gegn. Skerið þau í sneiðar." }
 tips:
   - { en: "Stir sesame oil and sesame seeds into the rice.", is: "Hrærið sesamolíu og sesamfræjum saman við hrísgrjónin." }
 ---
