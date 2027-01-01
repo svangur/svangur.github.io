@@ -1,7 +1,6 @@
 ---
-title: "BBQ Burrito bowl"
+name: { en: "BBQ Burrito Bowl", is: "BBQ-búrrítóskál" }
 date: 2026-08-08
-draft: false
 description: "Beef, corn and rice in one bowl, with pico de gallo, BBQ sauce and nachos."
 summary: "Beef, corn and rice in one bowl, with pico de gallo, BBQ sauce and nachos."
 prepTime: 40
@@ -15,38 +14,58 @@ nutrition:
 tags: [dinner, beef]
 cover:
   image: bbq-burrito-bowl.jpg
-  alt: "BBQ Burrito bowl"
+  alt: "BBQ Burrito Bowl"
 ingredients:
-  - name: "Í skálina"
-    items:
-      - "200 g hrísgrjón"
-      - "500 g nautahakk"
-      - "285 g gular baunir (1 dós)"
-      - "240 g svartar eða pinto baunir (1 dós)"
-      - "1 tbsp tomato paste"
-      - "10 g olive oil"
-      - "kál"
-      - "gúrka"
-  - name: "Pico de gallo"
-    items:
-      - "tómatur"
-      - "½ rauðlaukur"
-      - "kóríander"
-      - "½ sítróna"
-  - name: "Ofan á"
-    items:
-      - "sýrður (60 g á mann)"
-      - "BBQ sósa (40-50 g á mann)"
-      - "170 g nachos (1 poki Doritos)"
+  - amount: 500
+    unit: g
+    name: { en: "Ground beef", is: "Nautahakk" }
+  - amount: 200
+    unit: g
+    name: { en: "Rice", is: "Hrísgrjón" }
+  - amount: 1
+    unit: can
+    name: { en: "Sweetcorn", is: "Maís" }
+    note: { en: "285 g", is: "285 g" }
+  - amount: 1
+    unit: can
+    name: { en: "Black beans", is: "Svartar baunir" }
+    note: { en: "240 g, or pinto beans", is: "240 g, eða pintóbaunir" }
+  - amount: 1
+    unit: tbsp
+    name: { en: "Tomato paste", is: "Tómatpúrra" }
+  - amount: 10
+    unit: g
+    name: { en: "Olive oil", is: "Ólífuolía" }
+  - name: { en: "Spices", is: "Krydd" }
+  - name: { en: "Cabbage", is: "Hvítkál" }
+  - name: { en: "Cucumber", is: "Gúrka" }
+  - name: { en: "Tomato", is: "Tómatur" }
+  - amount: 0.5
+    unit: piece
+    name: { en: "Red onion", is: "Rauðlaukur" }
+  - name: { en: "Fresh coriander", is: "Ferskur kóríander" }
+  - amount: 0.5
+    unit: piece
+    name: { en: "Lemon", is: "Sítróna" }
+  - amount: 240
+    unit: g
+    name: { en: "Sour cream", is: "Sýrður rjómi" }
+    note: { en: "60 g per person", is: "60 g á mann" }
+  - amount: 160
+    unit: g
+    name: { en: "BBQ sauce", is: "BBQ-sósa" }
+    note: { en: "40–50 g per person", is: "40–50 g á mann" }
+  - amount: 170
+    unit: g
+    name: { en: "Tortilla chips", is: "Nachos-flögur" }
+    note: { en: "1 bag", is: "1 poki" }
+  - name: { en: "Salt", is: "Salt" }
+steps:
+  - text: { en: "Make the pico de gallo: chop the tomato, onion and coriander and mix with the lemon juice and a little salt.", is: "Búið til pico de gallo: Saxið tómat, lauk og kóríander og blandið saman við sítrónusafann og svolítið salt." }
+  - text: { en: "Rinse the rice. Put it in a pot with salt and 1.5 ml of water for each gram of rice (300 ml). Bring to the boil, put the lid on, turn the heat down as low as it goes and simmer for 12 minutes. Leave for 2 minutes.", is: "Skolið hrísgrjónin. Setjið þau í pott með salti og 1,5 ml af vatni fyrir hvert gramm af hrísgrjónum (300 ml). Látið suðuna koma upp, setjið lokið á, lækkið hitann eins og hægt er og sjóðið í 12 mínútur. Látið standa í 2 mínútur." }
+  - text: { en: "Fry the beef in the oil and season it.", is: "Steikið hakkið í olíunni og kryddið það." }
+  - text: { en: "Stir in the tomato paste and fry for a few minutes.", is: "Hrærið tómatpúrrunni saman við og steikið í nokkrar mínútur." }
+  - text: { en: "Add the sweetcorn and then the rice, and mix well.", is: "Bætið maísnum við og síðan hrísgrjónunum og blandið vel." }
+  - text: { en: "Serve with the beans, sour cream, BBQ sauce, pico de gallo, cabbage, cucumber and tortilla chips.", is: "Berið fram með baununum, sýrðum rjóma, BBQ-sósu, pico de gallo, hvítkáli, gúrku og nachos-flögum." }
+    photo: bbq-burrito-bowl.jpg
 ---
-
-## Instructions
-
-1. Gera [pico de gallo]({{< relref "/recipes/pico-de-gallo" >}}).
-2. Sjóða 200 g af hrísgrjónum.
-3. Steikja hakk og krydda.
-4. Bæta 1 tbsp af tómat paste í hakkið og steikja í nokkrar mín.
-5. Bæta öllum maís í hakkið.
-6. Bæta hrísgrjónunum út í og blanda vel.
-7. Toppa með sýrðum, BBQ sósu, pico de gallo, káli og gúrku.
-8. Bera fram með nachos.

@@ -1,7 +1,6 @@
 ---
-title: "Korean beef bowl (Bulgogi)"
+name: { en: "Korean Beef Bowl", is: "Kóresk nautahakksskál" }
 date: 2026-08-08
-draft: false
 description: "Sweet and salty beef over rice, with quick-pickled cucumber and carrots."
 summary: "Sweet and salty beef over rice, with quick-pickled cucumber and carrots."
 prepTime: 50
@@ -14,74 +13,70 @@ nutrition:
 tags: [dinner, beef]
 cover:
   image: korean-beef-bowl.jpg
-  alt: "Korean beef bowl (Bulgogi)"
+  alt: "Korean Beef Bowl"
 ingredients:
-  - name: "Pickled gúrka og gulrætur"
-    items:
-      - "250 g gúrka (½)"
-      - "250 g gulrætur"
-      - "350 ml lager edik"
-      - "350 ml vatn"
-  - name: "Bulgogi marinade"
-    items:
-      - "45 g púðursykur (3 tbsp)"
-      - "30 g soya (3 tbsp)"
-      - "45 g oyster sauce (3 tbsp)"
-      - "15 g mirin (2.5 tbsp)"
-      - "10 g sesame (2 tsp)"
-  - name: "The beef and rice"
-    items:
-      - "500 g hakk"
-      - "60 g laukur (½)"
-      - "15 g hvítlaukur"
-      - "15 g engifer"
-      - "300 g rís (basmati)"
-      - "soð (kjúklingakraftur)"
+  - amount: 500
+    unit: g
+    name: { en: "Ground beef", is: "Nautahakk" }
+  - amount: 0.5
+    unit: piece
+    name: { en: "Onion", is: "Laukur" }
+    note: { en: "60 g", is: "60 g" }
+  - amount: 15
+    unit: g
+    name: { en: "Garlic", is: "Hvítlaukur" }
+  - amount: 15
+    unit: g
+    name: { en: "Ginger", is: "Engifer" }
+  - amount: 45
+    unit: g
+    name: { en: "Brown sugar", is: "Púðursykur" }
+  - amount: 45
+    unit: g
+    name: { en: "Oyster sauce", is: "Ostrusósa" }
+  - amount: 30
+    unit: g
+    name: { en: "Soy sauce", is: "Sojasósa" }
+  - amount: 15
+    unit: g
+    name: { en: "Mirin", is: "Mirin" }
+  - amount: 10
+    unit: g
+    name: { en: "Sesame oil", is: "Sesamolía" }
+  - amount: 300
+    unit: g
+    name: { en: "Rice", is: "Hrísgrjón" }
+    note: { en: "basmati, 100 g per person", is: "basmati, 100 g á mann" }
+  - name: { en: "Stock concentrate", is: "Kraftur" }
+    note: { en: "chicken, for the rice", is: "kjúklingakraftur í hrísgrjónin" }
+  - amount: 0.5
+    unit: piece
+    name: { en: "Cucumber", is: "Gúrka" }
+    note: { en: "250 g", is: "250 g" }
+  - amount: 250
+    unit: g
+    name: { en: "Carrot", is: "Gulrót" }
+  - amount: 350
+    unit: ml
+    name: { en: "Vinegar", is: "Edik" }
+  - name: { en: "Sesame seeds", is: "Sesamfræ" }
+  - name: { en: "Salt", is: "Salt" }
+steps:
+  - text: { en: "Slice the cucumber and cut the carrots into thin strips. The pickles can be made days ahead.", is: "Skerið gúrkuna í sneiðar og gulræturnar í þunna strimla. Þetta má gera mörgum dögum áður." }
+    photo: korean-beef-bowl-step1.jpg
+  - text: { en: "Bring the vinegar and the same amount of water (350 ml) to the boil. Add spices if you like.", is: "Látið suðuna koma upp á edikinu og jafn miklu vatni (350 ml). Bætið kryddi við ef vill." }
+    photo: korean-beef-bowl-step2.jpg
+  - text: { en: "Put the cucumber and carrots in clean, heatproof jars and pour the hot vinegar over them.", is: "Setjið gúrku og gulrætur í hreinar krukkur sem þola hita og hellið heitum edikleginum yfir." }
+    photo: korean-beef-bowl-step3.jpg
+  - text: { en: "Mix the sugar, soy sauce, oyster sauce, mirin and sesame oil. Leave it to stand so the sugar dissolves.", is: "Blandið saman púðursykri, sojasósu, ostrusósu, mirin og sesamolíu. Látið standa svo að sykurinn leysist upp." }
+    photo: korean-beef-bowl-step5.jpg
+  - text: { en: "Rinse the rice. Put it in a pot with salt, stock concentrate and 1.5 ml of water for each gram of rice (450 ml). Bring to the boil, put the lid on, turn the heat down as low as it goes and simmer for 12 minutes. Leave for 2 minutes, then fluff.", is: "Skolið hrísgrjónin. Setjið þau í pott með salti, krafti og 1,5 ml af vatni fyrir hvert gramm af hrísgrjónum (450 ml). Látið suðuna koma upp, setjið lokið á, lækkið hitann eins og hægt er og sjóðið í 12 mínútur. Látið standa í 2 mínútur og losið svo um grjónin." }
+  - text: { en: "Chop the onion, crush the garlic and grate the ginger. Toast the sesame seeds in a dry pan.", is: "Saxið laukinn, pressið hvítlaukinn og rífið engiferið. Ristið sesamfræin á þurri pönnu." }
+    photo: korean-beef-bowl-step7.jpg
+  - text: { en: "Fry the beef and onion until the beef is almost done. Add the garlic and ginger and fry for 2–3 minutes.", is: "Steikið hakkið og laukinn þar til hakkið er næstum tilbúið. Bætið hvítlauk og engifer við og steikið í 2–3 mínútur." }
+  - text: { en: "Pour the sauce over and let it thicken a little. Add a splash of water if needed.", is: "Hellið sósunni yfir og látið hana þykkna aðeins. Bætið við skvettu af vatni ef þarf." }
+  - text: { en: "Serve on the rice with the pickles and sesame seeds.", is: "Berið fram á hrísgrjónunum með súrsaða grænmetinu og sesamfræjum." }
+    photo: korean-beef-bowl.jpg
+tips:
+  - { en: "Good with chili crisp on top. You can also fry some mushrooms in a little oil before the beef.", is: "Gott með chili crisp ofan á. Einnig má steikja sveppi í svolítilli olíu á undan kjötinu." }
 ---
-
-## Instructions
-
-### Pickled gúrka og gulrætur
-
-1. Skera gúrku í sneiðar og gulrætur í strimla. Má gera dögum áður.
-
-   ![Korean beef bowl (Bulgogi)](korean-beef-bowl-step1.jpg)
-
-2. Setja 350 ml lager edik og 350 ml vatn í pott og ná upp suðu. Krydd ef vill.
-
-   ![Korean beef bowl (Bulgogi)](korean-beef-bowl-step2.jpg)
-
-3. Setja gulrætur og gúrku í hrein ílát sem þola hita og hella blöndunni yfir.
-
-   ![Korean beef bowl (Bulgogi)](korean-beef-bowl-step3.jpg)
-
-### Bulgogi marinade
-
-1. Blanda púðursykri, soya, oyster, mirin og sesame. Gott að láta standa svo sykurinn leysist upp.
-
-   ![Korean beef bowl (Bulgogi)](korean-beef-bowl-step4.jpg)
-
-   ![Korean beef bowl (Bulgogi)](korean-beef-bowl-step5.jpg)
-
-### The rice
-
-1. Skola rísinn. Rís og vatn í hlutfallinu 1 á móti 1,5. Salta vatnið, soð og/eða krydd.
-2. Ná upp suðu, lækka niður í nánast ekkert og sjóða í 12 mín. Leyfa að standa í 2 mín og fluffa.
-
-### The beef
-
-1. Skera hálfan lauk. Pressa hvítlauk og rífa engifer.
-
-   ![Korean beef bowl (Bulgogi)](korean-beef-bowl-step6.jpg)
-
-2. Rista sesamfræ.
-
-   ![Korean beef bowl (Bulgogi)](korean-beef-bowl-step7.jpg)
-
-3. Steikja kjötið þar til það er nánast tilbúið. Bæta hvítlauk og engifer við og steikja í 2-3 mín.
-4. Hella marineringunni út á, má bæta smá vatni, og leyfa að þykkjast aðeins.
-
-## Tips
-
-- Toppa með chili crisp.
-- Má steikja sveppi upp úr smá olíu á undan kjötinu.

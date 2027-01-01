@@ -1,86 +1,93 @@
 ---
-title: "Hakk og Spagetti"
+name: { en: "Spaghetti Bolognese", is: "Hakk og spagettí" }
 date: 2026-08-08
-draft: false
 description: "Low and slow for as long as you have time for. Parmesan is not optional."
 summary: "Low and slow for as long as you have time for. Parmesan is not optional."
 prepTime: 40
 cookTime: 20
 servings: 6
-nutrition:
-  calories: 759
-  protein: 44
-  fat: 19
-  sodium: 783
 mealprep:
-  yields: "1400 gr."
-  fridge: "3–4 days"
-  freezer: "2–3 months"
+  yields: { en: "1400 g", is: "1400 g" }
+  fridge: { en: "3–4 days", is: "3–4 dagar" }
+  freezer: { en: "2–3 months", is: "2–3 mánuðir" }
 tags: [dinner, pasta, beef]
 cover:
   image: bolognese-spaghetti.jpg
-  alt: "Hakk og Spagetti"
+  alt: "Spaghetti Bolognese"
 ingredients:
-  - name: "Vegetables"
-    items:
-      - "140 g laukur (1)"
-      - "150 g gulrætur (2 stórar)"
-      - "90 g celery (2 stiklar)"
-      - "10 g garlic (5-6 cloves)"
-  - name: "Sauce"
-    items:
-      - "500 g ground beef (12%)"
-      - "40-50 g tomato concentrate (3-4 tbsp)"
-      - "400 g crushed tomato (1 can Mutti)"
-      - "400 ml stock (chicken or beef)"
-      - "100 g milk"
-      - "1 tbsp Worcestershire sauce"
-      - "1 tbsp Dijon"
-      - "2 tbsp ketchup"
-      - "1 tbsp olive oil"
-      - "garlic powder, onion powder, cumin, sweet paprika, herbs de Provence, salt and pepper"
-  - name: "To serve"
-    items:
-      - "720 g pasta (120 g a person)"
-      - "120 g parmesan (20 g a person)"
-      - "parsley (optional)"
+  - amount: 1
+    unit: piece
+    name: { en: "Onion", is: "Laukur" }
+  - amount: 2
+    unit: piece
+    name: { en: "Carrot", is: "Gulrót" }
+    note: { en: "large", is: "stórar" }
+  - amount: 2
+    unit: piece
+    name: { en: "Celery", is: "Sellerí" }
+    note: { en: "stalks", is: "stilkar" }
+  - amount: 3
+    unit: clove
+    name: { en: "Garlic", is: "Hvítlaukur" }
+  - amount: 1
+    unit: tbsp
+    name: { en: "Olive oil", is: "Ólífuolía" }
+  - amount: 500
+    unit: g
+    name: { en: "Ground beef", is: "Nautahakk" }
+    note: { en: "12% fat", is: "12% fita" }
+  - amount: 3
+    unit: tbsp
+    name: { en: "Tomato paste", is: "Tómatpúrra" }
+  - amount: 1
+    unit: can
+    name: { en: "Crushed tomatoes", is: "Maukaðir tómatar" }
+  - amount: 400
+    unit: ml
+    name: { en: "Stock", is: "Soð" }
+    note: { en: "chicken or beef", is: "kjúklinga- eða nautasoð" }
+  - amount: 100
+    unit: ml
+    name: { en: "Milk", is: "Mjólk" }
+  - amount: 1
+    unit: tbsp
+    name: { en: "Worcestershire sauce", is: "Worcestershire-sósa" }
+  - amount: 1
+    unit: tbsp
+    name: { en: "Dijon mustard", is: "Dijon-sinnep" }
+  - amount: 2
+    unit: tbsp
+    name: { en: "Ketchup", is: "Tómatsósa" }
+  - name: { en: "Garlic powder", is: "Hvítlauksduft" }
+  - name: { en: "Onion powder", is: "Laukduft" }
+  - name: { en: "Cumin", is: "Broddkúmen" }
+  - name: { en: "Sweet paprika", is: "Paprikuduft" }
+  - name: { en: "Herbes de Provence", is: "Herbes de Provence" }
+  - name: { en: "Salt", is: "Salt" }
+  - name: { en: "Pepper", is: "Pipar" }
+  - amount: 600
+    unit: g
+    name: { en: "Spaghetti", is: "Spagettí" }
+    note: { en: "100 g per person", is: "100 g á mann" }
+  - amount: 120
+    unit: g
+    name: { en: "Parmesan", is: "Parmesanostur" }
+    note: { en: "20 g per person", is: "20 g á mann" }
+  - name: { en: "Parsley", is: "Steinselja" }
+    note: { en: "optional", is: "má sleppa" }
+steps:
+  - text: { en: "Finely chop the onion, carrots, celery and garlic.", is: "Saxið lauk, gulrætur, sellerí og hvítlauk smátt." }
+    photo: bolognese-spaghetti-step1.jpg
+  - text: { en: "Fry the onion in the oil for 5 minutes. Add the carrots and celery and fry for another 5 minutes. Add the garlic for the last 1–2 minutes, then take the vegetables out of the pan.", is: "Steikið laukinn í olíunni í 5 mínútur. Bætið gulrótum og selleríi við og steikið í aðrar 5 mínútur. Bætið hvítlauknum við síðustu 1–2 mínúturnar og takið svo grænmetið af pönnunni." }
+    photo: bolognese-spaghetti-step2.jpg
+  - text: { en: "Brown the beef in the same pan with the spices, salt and pepper. Put the vegetables back in.", is: "Brúnið hakkið á sömu pönnu með kryddinu, salti og pipar. Setjið grænmetið svo aftur á pönnuna." }
+    photo: bolognese-spaghetti-step3.jpg
+  - text: { en: "Stir in the tomato paste and fry for a few minutes.", is: "Hrærið tómatpúrrunni saman við og steikið í nokkrar mínútur." }
+  - text: { en: "Add the tomatoes, stock, milk, Worcestershire sauce, mustard and ketchup.", is: "Bætið tómötum, soði, mjólk, Worcestershire-sósu, sinnepi og tómatsósu út í." }
+  - text: { en: "Simmer on low heat with the lid on for as long as you have time.", is: "Látið malla við vægan hita undir loki eins lengi og tími gefst." }
+  - text: { en: "Take the lid off and simmer for about 20 minutes, until as thick as you like it.", is: "Takið lokið af og látið malla í um 20 mínútur, eða þar til sósan er hæfilega þykk." }
+    photo: bolognese-spaghetti-step4.jpg
+  - text: { en: "Cook the spaghetti in salted water. Save some of the water.", is: "Sjóðið spagettíið í söltu vatni. Takið dálítið af vatninu frá." }
+  - text: { en: "Toss the spaghetti and sauce in a pan with a splash of the pasta water until the sauce clings to the pasta.", is: "Veltið spagettíinu og sósunni saman á pönnu með skvettu af pastavatninu þar til sósan loðir við pastað." }
+  - text: { en: "Serve with parmesan, and parsley if you like.", is: "Berið fram með parmesanosti, og steinselju ef vill." }
 ---
-
-## Instructions
-
-### Sauce
-
-1. Cut the vegetables.
-
-   ![Hakk og Spagetti](bolognese-spaghetti-step1.jpg)
-
-2. Sauté the onions in 1 tbsp of oil for about 5 mins.
-3. Add carrots and celery and sauté for another 5 mins.
-
-   ![Hakk og Spagetti](bolognese-spaghetti-step2.jpg)
-
-4. Add garlic and sauté for 1-2 min. Take the vegetables out of the pan and set aside.
-5. Brown the beef. Spice to taste.
-6. Add the vegetables back and mix well.
-
-   ![Hakk og Spagetti](bolognese-spaghetti-step3.jpg)
-
-7. Add tomato concentrate, mix well and cook for a few minutes.
-8. Add crushed tomatoes and stock.
-9. Add Worcestershire, Dijon, ketchup and milk.
-10. Cook covered at low heat for as long as you have time for.
-11. Cook uncovered until it is as thick as you want, about 20 mins.
-
-   ![Hakk og Spagetti](bolognese-spaghetti-step4.jpg)
-
-### Pasta
-
-1. Cook the pasta.
-2. Put a portion of bolognese (about 233 g) and a portion of pasta (about 250 g) in a pan. Add about 2 ladles of starchy pasta water and toss until emulsified.
-3. Serve with parmesan (NOT optional) and parsley (optional).
-
-## Tips
-
-- 370 g of dry pasta is 790 g cooked.
-- About 250 g of cooked pasta per portion.
-- About 233 g of bolognese per portion.

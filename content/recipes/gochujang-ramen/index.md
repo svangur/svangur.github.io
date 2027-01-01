@@ -1,57 +1,79 @@
 ---
-title: "Gochujang ramen"
+name: { en: "Gochujang Ramen", is: "Gochujang-ramen" }
 date: 2026-08-08
-draft: false
 description: "Spicy gochujang broth, chewy noodles and a jammy soy-marinated egg."
 summary: "Spicy gochujang broth, chewy noodles and a jammy soy-marinated egg."
 prepTime: 15
 cookTime: 30
-servings: 4
+servings: 3
 tags: [dinner, soup]
 cover:
   image: gochujang-ramen.jpg
-  alt: "Gochujang ramen"
+  alt: "Gochujang Ramen"
 ingredients:
-  - name: "The ramen eggs"
-    items:
-      - "3 large eggs (straight from the fridge)"
-      - "60 ml soy sauce"
-      - "60 ml mirin (or water and 1 tsp sugar)"
-      - "1 garlic clove, smashed"
-  - name: "The broth and noodles"
-    items:
-      - "1.2 l chicken or vegetable stock"
-      - "300-350 g ramen noodles (fresh or dry)"
-      - "25 ml sesame oil"
-      - "5 garlic cloves, minced"
-      - "15 g fresh ginger, grated"
-      - "80 g gochujang"
-      - "25 ml soy sauce"
-      - "8 ml rice vinegar"
-      - "8 g sugar or honey"
-  - name: "Toppings"
-    items:
-      - "spring onions, sesame seeds, spinach or bean sprouts (optional)"
+  - amount: 3
+    unit: piece
+    name: { en: "Egg", is: "Egg" }
+    note: { en: "large, straight from the fridge", is: "stór, beint úr kæli" }
+  - amount: 60
+    unit: ml
+    name: { en: "Soy sauce", is: "Sojasósa" }
+    note: { en: "for the eggs", is: "fyrir eggin" }
+  - amount: 60
+    unit: ml
+    name: { en: "Mirin", is: "Mirin" }
+    note: { en: "or water and 1 tsp sugar", is: "eða vatn og 1 tsk sykur" }
+  - amount: 1
+    unit: clove
+    name: { en: "Garlic", is: "Hvítlaukur" }
+    note: { en: "for the eggs", is: "fyrir eggin" }
+  - amount: 1.2
+    unit: l
+    name: { en: "Stock", is: "Soð" }
+    note: { en: "chicken or vegetable", is: "kjúklinga- eða grænmetissoð" }
+  - amount: 300
+    unit: g
+    name: { en: "Ramen noodles", is: "Ramen-núðlur" }
+    note: { en: "or up to 350 g", is: "eða allt að 350 g" }
+  - amount: 25
+    unit: ml
+    name: { en: "Sesame oil", is: "Sesamolía" }
+  - amount: 5
+    unit: clove
+    name: { en: "Garlic", is: "Hvítlaukur" }
+    note: { en: "for the broth", is: "í soðið" }
+  - amount: 15
+    unit: g
+    name: { en: "Ginger", is: "Engifer" }
+  - amount: 80
+    unit: g
+    name: { en: "Gochujang", is: "Gochujang" }
+  - amount: 25
+    unit: ml
+    name: { en: "Soy sauce", is: "Sojasósa" }
+    note: { en: "for the broth", is: "í soðið" }
+  - amount: 8
+    unit: ml
+    name: { en: "Rice vinegar", is: "Hrísgrjónaedik" }
+  - amount: 8
+    unit: g
+    name: { en: "Sugar", is: "Sykur" }
+    note: { en: "or honey", is: "eða hunang" }
+  - name: { en: "Spring onion", is: "Vorlaukur" }
+    note: { en: "optional", is: "má sleppa" }
+  - name: { en: "Sesame seeds", is: "Sesamfræ" }
+    note: { en: "optional", is: "má sleppa" }
+  - name: { en: "Spinach", is: "Spínat" }
+    note: { en: "or bean sprouts, optional", is: "eða baunaspírur, má sleppa" }
+steps:
+  - text: { en: "Bring a pot of water to the boil and lower the eggs in gently. Boil for exactly 6½ minutes for a soft yolk.", is: "Látið suðuna koma upp á vatni í potti og setjið eggin varlega út í. Sjóðið í nákvæmlega 6½ mínútu svo að rauðan verði mjúk." }
+  - text: { en: "Move the eggs straight into ice water for 5 minutes.", is: "Færið eggin strax í ísvatn og látið þau vera þar í 5 mínútur." }
+  - text: { en: "Peel the eggs. Crush one garlic clove and put it in a small jar or bag with the eggs, soy sauce and mirin. Keep in the fridge for 2–24 hours.", is: "Takið skurnina af eggjunum. Kremjið eitt hvítlauksrif og setjið það í litla krukku eða poka með eggjunum, sojasósunni og mirin. Geymið í kæli í 2–24 klukkustundir." }
+  - text: { en: "Chop the rest of the garlic and grate the ginger. Fry them in the sesame oil over medium heat for 1 minute.", is: "Saxið afganginn af hvítlauknum og rífið engiferið. Steikið í sesamolíunni við miðlungshita í 1 mínútu." }
+  - text: { en: "Add the gochujang and stir for 2 minutes, until it darkens slightly.", is: "Bætið gochujang við og hrærið stöðugt í 2 mínútur, þar til það dökknar aðeins." }
+  - text: { en: "Whisk in the stock, soy sauce, sugar and vinegar. Bring to the boil, then simmer gently for 10 minutes.", is: "Hrærið soðinu, sojasósunni, sykrinum og edikinu saman við. Látið suðuna koma upp og látið svo malla við vægan hita í 10 mínútur." }
+  - text: { en: "Cook the noodles in another pot for one minute less than the packet says. Drain well.", is: "Sjóðið núðlurnar í öðrum potti einni mínútu skemur en segir á pakkanum. Látið renna vel af þeim." }
+  - text: { en: "Divide the noodles between bowls and pour about 400 ml of broth over each.", is: "Skiptið núðlunum í skálar og hellið um 400 ml af soði yfir hverja." }
+  - text: { en: "Halve the eggs and put two halves in each bowl. Add the toppings you like.", is: "Skerið eggin í tvennt og setjið tvo helminga í hverja skál. Bætið við því meðlæti sem ykkur líkar." }
+    photo: gochujang-ramen.jpg
 ---
-
-## Instructions
-
-### The ramen eggs
-
-1. Bring a pot of water to a boil. Lower the eggs in gently.
-2. Simmer for exactly 6 minutes and 30 seconds for a jammy yolk.
-3. Immediately move the eggs to an ice-water bath for 5 minutes.
-4. Peel the eggs and place them in a small jar or bag with the soy sauce, mirin and garlic. Keep in the fridge until serving, at least 2 hours and up to 24.
-
-### The broth and noodles
-
-1. In a large pot over medium heat, sauté garlic and ginger in sesame oil for 1 minute until fragrant.
-2. Add the gochujang. Stir constantly for 2 minutes until it darkens slightly and smells toasted.
-3. Whisk in the stock, soy sauce, sugar and vinegar. Bring to a boil, then reduce the heat and simmer gently for 10 minutes.
-4. While the broth simmers, cook the noodles in a separate pot one minute less than the package says. Drain well.
-
-### Assembly
-
-1. Divide the noodles into 3 deep bowls.
-2. Ladle 400 ml of hot broth over each bowl.
-3. Slice the marinated eggs in half and place two halves on top of each bowl. Add the toppings you like.

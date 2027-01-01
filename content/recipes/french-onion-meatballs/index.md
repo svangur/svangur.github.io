@@ -1,45 +1,69 @@
 ---
-title: "French onion meatballs"
+name: { en: "French Onion Meatballs", is: "Kjötbollur í franskri lauksósu" }
 date: 2026-08-08
-draft: false
-description: "Hakkabuff in a slow onion gravy, with small potatoes. From the notebook."
-summary: "Hakkabuff in a slow onion gravy, with small potatoes. From the notebook."
+incomplete: true
+description: "Thick, flat meatballs in a slow onion gravy, with small potatoes."
+summary: "Thick, flat meatballs in a slow onion gravy, with small potatoes."
 tags: [dinner, beef, pork]
 source: "https://youtu.be/mBjaBxJfCdU"
 cover:
   image: french-onion-meatballs-step1.jpg
-  alt: "French onion meatballs"
+  alt: "French Onion Meatballs"
 ingredients:
-  - name: "Sósa"
-    items:
-      - "2-3 laukar"
-      - "10 hvítlauksgeirar"
-      - "400 ml soð (eða 200 ml soð og hvítvín)"
-      - "2 tbsp red wine vinegar"
-      - "smá hveiti"
-  - name: "Meatballs"
-    items:
-      - "500 g hakk"
-      - "500 g svínahakk"
-      - "100 g bread crumbs"
-      - "50 g parmesan"
-      - "steinselja"
-      - "4 hvítlauksgeirar"
-      - "2 egg (3 ef lítil)"
-      - "2 tsp salt"
-      - "½ tsp pepper"
+  - amount: 500
+    unit: g
+    name: { en: "Ground beef", is: "Nautahakk" }
+  - amount: 500
+    unit: g
+    name: { en: "Ground pork", is: "Svínahakk" }
+  - amount: 100
+    unit: g
+    name: { en: "Breadcrumbs", is: "Brauðrasp" }
+  - amount: 50
+    unit: g
+    name: { en: "Parmesan", is: "Parmesanostur" }
+  - name: { en: "Parsley", is: "Steinselja" }
+  - amount: 4
+    unit: clove
+    name: { en: "Garlic", is: "Hvítlaukur" }
+    note: { en: "for the meatballs", is: "í bollurnar" }
+  - amount: 2
+    unit: piece
+    name: { en: "Egg", is: "Egg" }
+    note: { en: "3 if small", is: "3 ef þau eru lítil" }
+  - amount: 2
+    unit: tsp
+    name: { en: "Salt", is: "Salt" }
+  - amount: 0.5
+    unit: tsp
+    name: { en: "Pepper", is: "Pipar" }
+  - name: { en: "Flour", is: "Hveiti" }
+    note: { en: "for the meatballs and the sauce", is: "á bollurnar og í sósuna" }
+  - name: { en: "Oil", is: "Olía" }
+    note: { en: "for frying", is: "til að steikja úr" }
+  - amount: 2
+    unit: piece
+    name: { en: "Onion", is: "Laukur" }
+    note: { en: "or 3", is: "eða 3" }
+  - amount: 10
+    unit: clove
+    name: { en: "Garlic", is: "Hvítlaukur" }
+    note: { en: "for the sauce", is: "í sósuna" }
+  - amount: 400
+    unit: ml
+    name: { en: "Stock", is: "Soð" }
+    note: { en: "or 200 ml stock and 200 ml white wine", is: "eða 200 ml soð og 200 ml hvítvín" }
+  - amount: 2
+    unit: tbsp
+    name: { en: "Red wine vinegar", is: "Rauðvínsedik" }
+  - name: { en: "Potatoes", is: "Kartöflur" }
+    note: { en: "small, to serve", is: "smáar, til að bera fram með" }
+steps:
+  - text: { en: "Mix everything for the meatballs together and shape into thick, flat patties.", is: "Blandið öllu sem fer í bollurnar saman og mótið þykk, flöt buff." }
+  - text: { en: "Coat them in flour.", is: "Veltið þeim upp úr hveiti." }
+  - text: { en: "Fry in 1 cm of oil for about 4½ minutes on each side, until cooked through.", is: "Steikið í 1 cm djúpri olíu í um 4½ mínútu á hvorri hlið, þar til buffin eru steikt í gegn." }
 ---
-
-## Instructions
-
-1. Blanda öllu í bollurnar saman og móta buff.
-2. Setja hveiti á buffin.
-3. Steikja í 4,5 mín á hlið í 1 cm af olíu, þar til kjarninn er 63C.
 
 ## Photos
 
-![Handwritten recipe for French onion meatballs](french-onion-meatballs.jpg)
-
-## Tips
-
-- Gefur 2x 700 g.
+![French Onion Meatballs](french-onion-meatballs.jpg)

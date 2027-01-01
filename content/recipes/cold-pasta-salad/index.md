@@ -1,7 +1,6 @@
 ---
-title: "Kalt pasta salat"
+name: { en: "Cold Pasta Salad with Chicken and Bacon", is: "Kalt pastasalat með kjúklingi og beikoni" }
 date: 2026-08-08
-draft: false
 description: "Chicken, bacon, olives and crunchy vegetables in a basil and parmesan dressing."
 summary: "Chicken, bacon, olives and crunchy vegetables in a basil and parmesan dressing."
 prepTime: 30
@@ -15,39 +14,59 @@ tags: [dinner, pasta, chicken]
 source: "https://www.youtube.com/watch?v=lkDat_Map10"
 cover:
   image: cold-pasta-salad.jpg
-  alt: "Kalt pasta salat"
+  alt: "Cold Pasta Salad with Chicken and Bacon"
 ingredients:
-  - name: ""
-    items:
-      - "400 g pasta"
-      - "450 g kjúklingabringur (2)"
-      - "175 g beikon (½ pakki)"
-      - "1 krukka kalamata ólífur"
-      - "120 g rauð paprika (1)"
-      - "120 g gul paprika (1)"
-      - "60 g celery (1 stilkur)"
-      - "20 g vorlaukur (2 stilkar)"
-  - name: "Sósa"
-    items:
-      - "70 g mayo"
-      - "100 g sýrður"
-      - "70 g parmesan (og smá extra í endann)"
-      - "2 hvítlauksgeirar"
-      - "slatti af basil"
+  - amount: 400
+    unit: g
+    name: { en: "Pasta", is: "Pasta" }
+  - amount: 2
+    unit: piece
+    name: { en: "Chicken breast", is: "Kjúklingabringur" }
+    note: { en: "450 g", is: "450 g" }
+  - amount: 175
+    unit: g
+    name: { en: "Bacon", is: "Beikon" }
+    note: { en: "½ packet", is: "½ pakki" }
+  - name: { en: "Kalamata olives", is: "Kalamata-ólífur" }
+    note: { en: "1 jar", is: "1 krukka" }
+  - amount: 1
+    unit: piece
+    name: { en: "Red bell pepper", is: "Rauð paprika" }
+    note: { en: "120 g", is: "120 g" }
+  - amount: 1
+    unit: piece
+    name: { en: "Yellow bell pepper", is: "Gul paprika" }
+    note: { en: "120 g", is: "120 g" }
+  - amount: 1
+    unit: piece
+    name: { en: "Celery", is: "Sellerí" }
+    note: { en: "60 g, stalk", is: "60 g, stilkur" }
+  - amount: 2
+    unit: piece
+    name: { en: "Spring onion", is: "Vorlaukur" }
+    note: { en: "20 g", is: "20 g" }
+  - amount: 70
+    unit: g
+    name: { en: "Mayonnaise", is: "Majónes" }
+  - amount: 100
+    unit: g
+    name: { en: "Sour cream", is: "Sýrður rjómi" }
+  - amount: 70
+    unit: g
+    name: { en: "Parmesan", is: "Parmesanostur" }
+    note: { en: "plus a little more on top", is: "og aðeins meira ofan á" }
+  - amount: 2
+    unit: clove
+    name: { en: "Garlic", is: "Hvítlaukur" }
+  - name: { en: "Fresh basil", is: "Fersk basilíka" }
+    note: { en: "a good handful", is: "vænn slatti" }
+steps:
+  - text: { en: "Cook the pasta, chicken and bacon and let them cool. Cut the chicken and bacon into pieces.", is: "Sjóðið pastað, eldið kjúklinginn og beikonið og látið kólna. Skerið kjúklinginn og beikonið í bita." }
+    photo: cold-pasta-salad-step1.jpg
+  - text: { en: "Cut the peppers, celery, spring onions and olives into small pieces.", is: "Skerið paprikurnar, selleríið, vorlaukinn og ólífurnar í litla bita." }
+    photo: cold-pasta-salad-step2.jpg
+  - text: { en: "Blend the mayonnaise, sour cream, garlic and basil.", is: "Maukið majónes, sýrðan rjóma, hvítlauk og basilíku í blandara." }
+    photo: cold-pasta-salad-step4.jpg
+  - text: { en: "Mix everything together with the parmesan. Serve with a little more on top.", is: "Blandið öllu saman við parmesanostinn. Berið fram með svolitlu meira ofan á." }
+    photo: cold-pasta-salad.jpg
 ---
-
-## Instructions
-
-1. Skera grænmetið og hafa allt klárt.
-
-   ![Kalt pasta salat](cold-pasta-salad-step1.jpg)
-
-   ![Kalt pasta salat](cold-pasta-salad-step2.jpg)
-
-2. Setja mayo, sýrðan, hvítlauk og basil í blandara.
-
-   ![Kalt pasta salat](cold-pasta-salad-step3.jpg)
-
-   ![Kalt pasta salat](cold-pasta-salad-step4.jpg)
-
-3. Mixa öllu saman og voilà!

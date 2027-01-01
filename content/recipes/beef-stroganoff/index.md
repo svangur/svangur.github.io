@@ -1,11 +1,10 @@
 ---
-title: "Beef Stroganoff"
+name: { en: "Beef Stroganoff", is: "Nautastroganoff" }
 date: 2026-08-08
-draft: false
 description: "Seared sirloin and mushrooms in a sour cream sauce, tossed with buttered pasta."
 summary: "Seared sirloin and mushrooms in a sour cream sauce, tossed with buttered pasta."
-prepTime: 45
-cookTime: 5
+prepTime: 20
+cookTime: 30
 servings: 3
 nutrition:
   calories: 1156
@@ -17,51 +16,67 @@ cover:
   image: beef-stroganoff.jpg
   alt: "Beef Stroganoff"
 ingredients:
-  - "400 g sirloin (mínútusteik?)"
-  - "400 g pasta"
-  - "400 ml soð"
-  - "140 g laukur (1)"
-  - "250 g sveppir (1 pakki)"
-  - "18 g hvítlaukur (5-6 geirar)"
-  - "1 tbsp tómat paste"
-  - "15 g hveiti"
-  - "1 tbsp Dijon"
-  - "80 g sýrður"
-  - "2 tbsp olía"
-  - "2 tbsp Worcestershire sauce"
-  - "1 tbsp soya"
-  - "25 g smjör"
+  - amount: 400
+    unit: g
+    name: { en: "Minute steak", is: "Mínútusteik" }
+    note: { en: "sirloin, for example", is: "til dæmis sirloin" }
+  - amount: 400
+    unit: g
+    name: { en: "Pasta", is: "Pasta" }
+  - amount: 400
+    unit: ml
+    name: { en: "Stock", is: "Soð" }
+  - amount: 250
+    unit: g
+    name: { en: "Mushrooms", is: "Sveppir" }
+  - amount: 1
+    unit: piece
+    name: { en: "Onion", is: "Laukur" }
+    note: { en: "140 g", is: "140 g" }
+  - amount: 5
+    unit: clove
+    name: { en: "Garlic", is: "Hvítlaukur" }
+    note: { en: "18 g", is: "18 g" }
+  - amount: 1
+    unit: tbsp
+    name: { en: "Tomato paste", is: "Tómatpúrra" }
+  - amount: 15
+    unit: g
+    name: { en: "Flour", is: "Hveiti" }
+  - amount: 1
+    unit: tbsp
+    name: { en: "Dijon mustard", is: "Dijon-sinnep" }
+  - amount: 2
+    unit: tbsp
+    name: { en: "Worcestershire sauce", is: "Worcestershire-sósa" }
+  - amount: 1
+    unit: tbsp
+    name: { en: "Soy sauce", is: "Sojasósa" }
+  - amount: 80
+    unit: g
+    name: { en: "Sour cream", is: "Sýrður rjómi" }
+  - amount: 2
+    unit: tbsp
+    name: { en: "Oil", is: "Olía" }
+  - amount: 25
+    unit: g
+    name: { en: "Butter", is: "Smjör" }
+  - name: { en: "Salt", is: "Salt" }
+  - name: { en: "Pepper", is: "Pipar" }
+steps:
+  - text: { en: "Pat the meat dry, prick it with a fork and season with salt and pepper.", is: "Þerrið kjötið, pikkið það með gaffli og kryddið með salti og pipar." }
+    photo: beef-stroganoff-step1.jpg
+  - text: { en: "Fry the meat for about 2 minutes on each side. Let it rest while you make the sauce.", is: "Steikið kjötið í um 2 mínútur á hvorri hlið. Látið það hvíla á meðan sósan er búin til." }
+  - text: { en: "Chop the onion and fry it in half of the oil for about 5 minutes.", is: "Saxið laukinn og steikið hann í helmingnum af olíunni í um 5 mínútur." }
+  - text: { en: "Slice the mushrooms, add them with the rest of the oil and fry for 5–10 minutes. Put the pasta water on.", is: "Skerið sveppina í sneiðar, bætið þeim við ásamt afganginum af olíunni og steikið í 5–10 mínútur. Setjið pastavatnið yfir." }
+    photo: beef-stroganoff-step2.jpg
+  - text: { en: "Add the garlic and fry for 2 minutes. Stir in the tomato paste and fry for 2–3 minutes, then the flour and fry for a few more.", is: "Bætið hvítlauknum við og steikið í 2 mínútur. Hrærið tómatpúrrunni saman við og steikið í 2–3 mínútur, síðan hveitinu og steikið í nokkrar mínútur í viðbót." }
+  - text: { en: "Pour in the stock. Add the Worcestershire sauce, soy sauce and mustard and let it simmer.", is: "Hellið soðinu út í. Bætið Worcestershire-sósu, sojasósu og sinnepi við og látið malla." }
+  - text: { en: "Cook the pasta in salted water. Drain most of the water, but not all, and stir in the butter until it has melted.", is: "Sjóðið pastað í söltu vatni. Hellið mestu af vatninu af, en ekki öllu, og hrærið smjörinu saman við þar til það er bráðið." }
+  - text: { en: "Stir the sour cream into the sauce.", is: "Hrærið sýrða rjómanum saman við sósuna." }
+    photo: beef-stroganoff-step3.jpg
+  - text: { en: "Cut the meat into bite-sized pieces, add it to the sauce and warm it through for 2–3 minutes. Serve with the pasta.", is: "Skerið kjötið í munnbita, bætið því út í sósuna og hitið í 2–3 mínútur. Berið fram með pastanu." }
+    photo: beef-stroganoff-step4.jpg
+tips:
+  - { en: "Some white wine is good in the sauce.", is: "Gott er að setja smá hvítvín í sósuna." }
 ---
-
-## Instructions
-
-1. Þurrka, forka og krydda kjötið með salti og pipar.
-
-   ![Beef Stroganoff](beef-stroganoff-step1.jpg)
-
-2. Steikja kjöt í um 2 mín á hlið. Láta hvíla á meðan restin er græjuð.
-3. Steikja laukinn í 1 tbsp af olíu í um 5 mín.
-4. Bæta sveppum við með annarri 1 tbsp af olíu og steikja í 5-10 mín.
-
-   ![Beef Stroganoff](beef-stroganoff-step2.jpg)
-
-5. Byrja að sjóða vatn fyrir pasta.
-6. Bæta hvítlauk við og steikja í 2 mín.
-7. Bæta 1 tbsp af tómat paste við og steikja í 2-3 mín.
-8. Bæta hveiti við og steikja í nokkrar mín.
-9. Bæta soði við.
-10. Bæta Worcestershire, soya og Dijon við og láta malla.
-
-   ![Beef Stroganoff](beef-stroganoff-step3.jpg)
-
-11. Skera kjöt í bite size bita.
-
-   ![Beef Stroganoff](beef-stroganoff-step4.jpg)
-
-12. Hella mestu af pastavatninu af (ekki öllu) og bæta smjöri í pottinn. Hræra þar til smjörið hefur blandast.
-13. Bæta sýrðum í sósuna og blanda vel.
-14. Bæta kjöti við og ná upp hita aftur, 2-3 mín.
-
-## Tips
-
-- Gott að nota hvítvín.

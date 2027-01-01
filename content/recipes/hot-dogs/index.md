@@ -1,9 +1,8 @@
 ---
-title: "Pylsur"
+name: { en: "Icelandic Hot Dog", is: "Pylsa með öllu" }
 date: 2026-08-08
-draft: false
-description: "Eina með öllu."
-summary: "Eina með öllu."
+description: "One with everything."
+summary: "One with everything."
 prepTime: 10
 cookTime: 30
 servings: 1
@@ -15,13 +14,34 @@ nutrition:
 tags: [dinner, handheld, pork]
 cover:
   image: hot-dogs.jpg
-  alt: "Pylsur"
+  alt: "Icelandic Hot Dog"
 ingredients:
-  - "1 vínarpylsa (56 g)"
-  - "1 pylsubrauð (54 g)"
-  - "12 g steiktur laukur"
-  - "12 g laukur"
-  - "12 g remúlaði"
-  - "12 g sinnep"
-  - "22 g tómatsósa"
+  - amount: 1
+    unit: piece
+    name: { en: "Hot dog sausage", is: "Vínarpylsa" }
+    note: { en: "56 g", is: "56 g" }
+  - amount: 1
+    unit: piece
+    name: { en: "Hot dog bun", is: "Pylsubrauð" }
+    note: { en: "54 g", is: "54 g" }
+  - amount: 12
+    unit: g
+    name: { en: "Crispy fried onions", is: "Steiktur laukur" }
+  - amount: 12
+    unit: g
+    name: { en: "Onion", is: "Laukur" }
+    note: { en: "raw, chopped", is: "hrár, saxaður" }
+  - amount: 22
+    unit: g
+    name: { en: "Ketchup", is: "Tómatsósa" }
+  - amount: 12
+    unit: g
+    name: { en: "Mustard", is: "Sinnep" }
+  - amount: 12
+    unit: g
+    name: { en: "Remoulade", is: "Remúlaði" }
+steps:
+  - text: { en: "Heat the sausage and warm the bun.", is: "Hitið pylsuna og brauðið." }
+  - text: { en: "Put the sausage in the bun with the onions, ketchup, mustard and remoulade.", is: "Setjið pylsuna í brauðið með lauknum, tómatsósu, sinnepi og remúlaði." }
+    photo: hot-dogs.jpg
 ---

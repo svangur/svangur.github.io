@@ -1,24 +1,31 @@
 ---
-title: "Cajun rigatoni"
+name: { en: "Creamy Cajun Chicken Rigatoni", is: "Rigatoni með cajun-kjúklingi í rjómasósu" }
 date: 2026-08-08
-draft: false
+incomplete: true
 description: "Creamy rigatoni with cajun chicken. The video has the recipe."
 summary: "Creamy rigatoni with cajun chicken. The video has the recipe."
 tags: [dinner, pasta, chicken]
 source: "https://youtu.be/_U9DNlw80W0"
 cover:
   image: cajun-rigatoni-step3.jpg
-  alt: "Cajun rigatoni"
+  alt: "Creamy Cajun Chicken Rigatoni"
+ingredients:
+  - name: { en: "Rigatoni", is: "Rigatoni" }
+  - name: { en: "Chicken breast", is: "Kjúklingabringur" }
+  - name: { en: "Cajun seasoning", is: "Cajun-krydd" }
+  - name: { en: "Bacon", is: "Beikon" }
+  - name: { en: "Red bell pepper", is: "Rauð paprika" }
+  - name: { en: "Onion", is: "Laukur" }
+  - name: { en: "Garlic", is: "Hvítlaukur" }
+  - name: { en: "Stock", is: "Soð" }
+  - name: { en: "Cream", is: "Rjómi" }
+  - name: { en: "Parmesan", is: "Parmesanostur" }
 ---
 
 ## Photos
 
-![Cajun rigatoni](cajun-rigatoni.jpg)
+![Creamy Cajun Chicken Rigatoni](cajun-rigatoni.jpg)
 
-![Cajun rigatoni](cajun-rigatoni-step1.jpg)
+![Creamy Cajun Chicken Rigatoni](cajun-rigatoni-step1.jpg)
 
-![Cajun rigatoni](cajun-rigatoni-step2.jpg)
-
-## Tips
-
-- [Cajun spice mix](https://www.allrecipes.com/recipe/149221/cajun-spice-mix/)
+![Creamy Cajun Chicken Rigatoni](cajun-rigatoni-step2.jpg)

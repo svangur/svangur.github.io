@@ -1,24 +1,26 @@
 ---
-title: "Grilled Cheese + Tomato soup"
+name: { en: "Tomato Soup with Grilled Cheese", is: "Tómatsúpa með ostasamloku" }
 date: 2026-08-08
-draft: false
 description: "What to do with leftover tomato soup."
 summary: "What to do with leftover tomato soup."
 prepTime: 20
 cookTime: 30
-servings: 4
+servings: 1
 tags: [dinner, soup, handheld]
 cover:
   image: grilled-cheese-tomato-soup.jpg
-  alt: "Grilled Cheese + Tomato soup"
+  alt: "Tomato Soup with Grilled Cheese"
 ingredients:
-  - "1-2 grilled cheese"
-  - "⅓ portion tómatsúpa (leftovers)"
-  - "parsley"
-  - "parmesan"
+  - name: { en: "Tomato soup", is: "Tómatsúpa" }
+    note: { en: "⅓ of a batch, leftovers", is: "⅓ af uppskrift, afgangur" }
+  - amount: 1
+    unit: piece
+    name: { en: "Grilled cheese sandwich", is: "Ostasamloka" }
+    note: { en: "or 2", is: "eða 2" }
+  - name: { en: "Parsley", is: "Steinselja" }
+  - name: { en: "Parmesan", is: "Parmesanostur" }
+steps:
+  - text: { en: "Heat the soup and top it with parsley and parmesan.", is: "Hitið súpuna og setjið steinselju og parmesanost ofan á." }
+  - text: { en: "Serve with the grilled cheese.", is: "Berið fram með ostasamlokunni." }
+    photo: grilled-cheese-tomato-soup.jpg
 ---
-
-## Instructions
-
-1. Top the leftover [soup]({{< relref "/recipes/tomato-soup" >}}) with parsley and parmesan.
-2. Serve with a [grilled cheese]({{< relref "/recipes/grilled-cheese" >}}) sandwich.

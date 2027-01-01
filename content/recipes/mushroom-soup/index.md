@@ -1,11 +1,10 @@
 ---
-title: "Sveppasúpa"
+name: { en: "Mushroom Soup", is: "Sveppasúpa" }
 date: 2026-08-08
-draft: false
-description: "Sveppir, smjör og rjómi. Freezes well for two to three months."
-summary: "Sveppir, smjör og rjómi. Freezes well for two to three months."
+description: "Mushrooms, butter and cream. Freezes well for two to three months."
+summary: "Mushrooms, butter and cream. Freezes well for two to three months."
 prepTime: 30
-cookTime: 5
+cookTime: 25
 servings: 4
 nutrition:
   calories: 478
@@ -13,36 +12,53 @@ nutrition:
   fat: 40
   sodium: 1132
 mealprep:
-  yields: "2l"
-  fridge: "3–4 days"
-  freezer: "2–3 months"
+  yields: { en: "2 litres", is: "2 lítrar" }
+  fridge: { en: "3–4 days", is: "3–4 dagar" }
+  freezer: { en: "2–3 months", is: "2–3 mánuðir" }
 tags: [dinner, soup]
 cover:
   image: mushroom-soup.jpg
-  alt: "Sveppasúpa"
+  alt: "Mushroom Soup"
 ingredients:
-  - "600 g sveppir"
-  - "120 g laukur (1)"
-  - "2 hvítlauksgeirar"
-  - "1000 ml kjúklingakraftur (2 teningar)"
-  - "50 g smjör"
-  - "40 g hveiti"
-  - "1 tbsp olía"
-  - "250 ml rjómi"
-  - "250 ml mjólk"
-  - "1 tbsp soya"
+  - amount: 600
+    unit: g
+    name: { en: "Mushrooms", is: "Sveppir" }
+  - amount: 1
+    unit: piece
+    name: { en: "Onion", is: "Laukur" }
+    note: { en: "120 g", is: "120 g" }
+  - amount: 2
+    unit: clove
+    name: { en: "Garlic", is: "Hvítlaukur" }
+  - amount: 1
+    unit: tbsp
+    name: { en: "Oil", is: "Olía" }
+  - amount: 50
+    unit: g
+    name: { en: "Butter", is: "Smjör" }
+  - amount: 40
+    unit: g
+    name: { en: "Flour", is: "Hveiti" }
+  - amount: 1000
+    unit: ml
+    name: { en: "Stock", is: "Soð" }
+    note: { en: "chicken, 2 cubes", is: "kjúklingasoð, 2 teningar" }
+  - amount: 250
+    unit: ml
+    name: { en: "Cream", is: "Rjómi" }
+  - amount: 250
+    unit: ml
+    name: { en: "Milk", is: "Mjólk" }
+  - amount: 1
+    unit: tbsp
+    name: { en: "Soy sauce", is: "Sojasósa" }
+steps:
+  - text: { en: "Slice the mushrooms. Chop the onion and garlic.", is: "Skerið sveppina í sneiðar. Saxið lauk og hvítlauk." }
+    photo: mushroom-soup-step1.jpg
+  - text: { en: "Fry the onion in the oil for 5 minutes.", is: "Steikið laukinn í olíunni í 5 mínútur." }
+  - text: { en: "Melt the butter in the pot and add the mushrooms. Fry for about 10 minutes, until almost all the water is gone.", is: "Bræðið smjörið í pottinum og bætið sveppunum við. Steikið í um 10 mínútur, þar til næstum allt vatn er gufað upp." }
+  - text: { en: "Add the garlic and fry for 1–2 minutes. Stir in the flour and cook for a few minutes.", is: "Bætið hvítlauknum við og steikið í 1–2 mínútur. Hrærið hveitinu vel saman við og steikið í nokkrar mínútur." }
+  - text: { en: "Add the stock slowly, stirring, and simmer for 5–10 minutes.", is: "Hellið soðinu rólega út í, hrærið á meðan og látið malla í 5–10 mínútur." }
+  - text: { en: "Add the cream, milk and soy sauce and heat through.", is: "Bætið rjóma, mjólk og sojasósu út í og hitið." }
+    photo: mushroom-soup.jpg
 ---
-
-## Instructions
-
-1. Steikja lauk upp úr olíu í 5 mín.
-
-   ![Sveppasúpa](mushroom-soup-step1.jpg)
-
-2. Bæta smjöri við og leyfa að bráðna.
-3. Bæta sveppum við. Steikja þar til næstum allt vatn er farið, um 10 mín.
-4. Bæta hvítlauk við og steikja í 1-2 mín.
-5. Bæta við hveiti, hræra vel og leyfa að eldast í nokkrar mín.
-6. Bæta soði rólega út í.
-7. Blanda vel í 5-10 mín.
-8. Rjómi og mjólk.

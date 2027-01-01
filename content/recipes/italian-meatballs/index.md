@@ -1,7 +1,6 @@
 ---
-title: "Italian meatballs"
+name: { en: "Spaghetti and Meatballs", is: "Spagettí með ítölskum kjötbollum" }
 date: 2026-08-08
-draft: false
 description: "Oven baked meatballs straight into marinara, over spaghetti."
 summary: "Oven baked meatballs straight into marinara, over spaghetti."
 prepTime: 40
@@ -15,60 +14,80 @@ nutrition:
 tags: [dinner, pasta, beef]
 cover:
   image: italian-meatballs.jpg
-  alt: "Italian meatballs"
+  alt: "Spaghetti and Meatballs"
 ingredients:
-  - name: "Bollur"
-    items:
-      - "500 g hakk"
-      - "130 g laukur (1)"
-      - "110 g egg (1-2 eftir stærð)"
-      - "60 g brauð án skorpu (3 sneiðar)"
-      - "50 g parmesan"
-      - "10 g parsley"
-      - "10 g hvítlaukur (2-4 geirar)"
-      - "50 g mjólk"
-      - "1 tbsp Dijon"
-      - "7 g salt (1.5%)"
-      - "3 g pipar"
-      - "1-2 tbsp olive oil"
-  - name: "To serve"
-    items:
-      - "400 g spaghetti (100 g á mann)"
-      - "680 g marinara sauce (Bowl & Basket)"
-      - "parmesan og parsley (garnish)"
+  - amount: 500
+    unit: g
+    name: { en: "Ground beef", is: "Nautahakk" }
+  - amount: 1
+    unit: piece
+    name: { en: "Onion", is: "Laukur" }
+    note: { en: "130 g", is: "130 g" }
+  - amount: 10
+    unit: g
+    name: { en: "Garlic", is: "Hvítlaukur" }
+    note: { en: "2–4 cloves", is: "2–4 rif" }
+  - amount: 2
+    unit: piece
+    name: { en: "Egg", is: "Egg" }
+    note: { en: "or 1 very large", is: "eða 1 mjög stórt" }
+  - amount: 3
+    unit: slice
+    name: { en: "Bread", is: "Brauð" }
+    note: { en: "60 g, without crusts", is: "60 g, án skorpu" }
+  - amount: 50
+    unit: g
+    name: { en: "Parmesan", is: "Parmesanostur" }
+    note: { en: "plus more to serve", is: "og meira til að bera fram með" }
+  - amount: 10
+    unit: g
+    name: { en: "Parsley", is: "Steinselja" }
+    note: { en: "plus more to serve", is: "og meira til að bera fram með" }
+  - amount: 50
+    unit: ml
+    name: { en: "Milk", is: "Mjólk" }
+  - amount: 1
+    unit: tbsp
+    name: { en: "Dijon mustard", is: "Dijon-sinnep" }
+  - amount: 7
+    unit: g
+    name: { en: "Salt", is: "Salt" }
+  - amount: 3
+    unit: g
+    name: { en: "Pepper", is: "Pipar" }
+  - amount: 1
+    unit: tbsp
+    name: { en: "Olive oil", is: "Ólífuolía" }
+    note: { en: "or 2", is: "eða 2" }
+  - amount: 400
+    unit: g
+    name: { en: "Spaghetti", is: "Spagettí" }
+    note: { en: "100 g per person", is: "100 g á mann" }
+  - amount: 680
+    unit: g
+    name: { en: "Marinara sauce", is: "Marinara-sósa" }
+    note: { en: "1 jar", is: "1 krukka" }
+  - name: { en: "Fresh basil", is: "Fersk basilíka" }
+    note: { en: "optional", is: "má sleppa" }
+  - name: { en: "Dried oregano", is: "Þurrkað óreganó" }
+    note: { en: "optional", is: "má sleppa" }
+  - name: { en: "Herbes de Provence", is: "Herbes de Provence" }
+    note: { en: "optional", is: "má sleppa" }
+steps:
+  - text: { en: "Finely chop the onion and garlic and fry them in the oil.", is: "Saxið lauk og hvítlauk smátt og steikið í olíunni." }
+    photo: italian-meatballs-step1.jpg
+  - text: { en: "Cut the crusts off the bread. Chop the bread and parsley finely.", is: "Skerið skorpuna af brauðinu. Saxið brauðið og steinseljuna smátt." }
+    photo: italian-meatballs-step2.jpg
+  - text: { en: "Mix everything for the meatballs together in a bowl.", is: "Blandið öllu sem fer í bollurnar saman í skál." }
+    photo: italian-meatballs-step3.jpg
+  - text: { en: "Shape into balls and put them on a baking tray lined with baking paper.", is: "Mótið bollur og raðið þeim á ofnplötu með bökunarpappír." }
+    photo: italian-meatballs-step5.jpg
+  - text: { en: "Bake at 200°C for 15 minutes. You can also fry them in a pan.", is: "Bakið við 200 °C í 15 mínútur. Einnig má steikja þær á pönnu." }
+  - text: { en: "Meanwhile, heat the sauce in a pan. Season with salt and pepper, and with herbs if you like.", is: "Hitið sósuna á pönnu á meðan. Smakkið til með salti og pipar, og kryddjurtum ef vill." }
+  - text: { en: "Cook the spaghetti in salted water and drain it.", is: "Sjóðið spagettíið í söltu vatni og hellið vatninu af." }
+  - text: { en: "Put the meatballs straight from the oven into the sauce.", is: "Setjið bollurnar beint úr ofninum út í sósuna." }
+    photo: italian-meatballs-step6.jpg
+  - text: { en: "Toss the spaghetti with a little oil and some of the sauce.", is: "Blandið spagettíinu saman við svolitla olíu og dálítið af sósunni." }
+  - text: { en: "Serve the meatballs on the spaghetti with parmesan and parsley.", is: "Berið bollurnar fram ofan á spagettíinu með parmesanosti og steinselju." }
+    photo: italian-meatballs.jpg
 ---
-
-## Instructions
-
-### Bollur
-
-1. Steikja lauk og hvítlauk.
-
-   ![Italian meatballs](italian-meatballs-step1.jpg)
-
-2. Skera skorpuna af brauðinu og saxa parsley.
-
-   ![Italian meatballs](italian-meatballs-step2.jpg)
-
-3. Blanda öllu í bollurnar saman.
-
-   ![Italian meatballs](italian-meatballs-step3.jpg)
-
-   ![Italian meatballs](italian-meatballs-step4.jpg)
-
-4. Móta bollur.
-
-   ![Italian meatballs](italian-meatballs-step5.jpg)
-
-5. Steikja á pönnu eða í ofni, 200C í 15 mín.
-
-### Sósa og spaghetti
-
-1. Hita sósu á pönnu, salt og pipar to taste. Bónus: basil, oregano, herbs de Provence.
-2. Þegar bollurnar koma úr ofninum fara þær beint í sósuna.
-
-   ![Italian meatballs](italian-meatballs-step6.jpg)
-
-3. Sjóða spaghetti, 100 g á mann.
-4. Hella vatni af spaghetti. Setja smá olíu og sósu frá kjötbollunum og blanda vel.
-5. Plate up!
