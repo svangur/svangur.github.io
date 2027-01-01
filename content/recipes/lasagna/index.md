@@ -1,7 +1,6 @@
 ---
 name: { en: "Lasagna", is: "Lasagna" }
 date: 2026-08-08
-draft: true
 description: "Bolognese and a béchamel or Mornay."
 summary: "Bolognese and a béchamel or Mornay."
 cookTime: 40

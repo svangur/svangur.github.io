@@ -3,6 +3,7 @@ name: { en: "French Onion Meatballs", is: "Kjötbollur í franskri lauksósu" }
 date: 2026-08-08
 description: "Thick, flat meatballs in a slow onion gravy, with small potatoes."
 summary: "Thick, flat meatballs in a slow onion gravy, with small potatoes."
+servings: 6
 tags: [dinner, beef, pork]
 source: "https://youtu.be/mBjaBxJfCdU"
 cover:

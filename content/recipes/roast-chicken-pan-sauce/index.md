@@ -25,7 +25,9 @@ ingredients:
   - amount: 10
     unit: g
     name: { en: "Oil", is: "Olía" }
-  - name: { en: "Stock", is: "Soð" }
+  - amount: 300
+    unit: ml
+    name: { en: "Stock", is: "Soð" }
   - name: { en: "Cornflour", is: "Maísmjöl" }
     note: { en: "mixed with cold water", is: "hrært út í köldu vatni" }
   - name: { en: "Cream", is: "Rjómi" }

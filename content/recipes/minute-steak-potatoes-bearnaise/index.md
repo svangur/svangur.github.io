@@ -27,7 +27,7 @@ ingredients:
   - amount: 200
     unit: g
     name: { en: "Béarnaise sauce", is: "Béarnaise-sósa" }
-    note: { en: "about 70 g per person", is: "um 70 g á mann" }
+    note: { en: "bought or homemade, about 70 g per person", is: "keypt eða heimagerð, um 70 g á mann" }
   - amount: 10
     unit: g
     name: { en: "Oil", is: "Olía" }

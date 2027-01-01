@@ -3,6 +3,7 @@ name: { en: "Cold Tuna Pasta", is: "Kalt túnfiskpasta" }
 date: 2026-08-08
 description: "Tuna, mayo, sour cream and crunchy vegetables with cold pasta."
 summary: "Tuna, mayo, sour cream and crunchy vegetables with cold pasta."
+servings: 1
 tags: [dinner, fish, pasta]
 ingredients:
   - amount: 1

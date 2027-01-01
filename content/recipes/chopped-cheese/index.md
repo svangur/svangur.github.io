@@ -1,7 +1,6 @@
 ---
 name: { en: "Chopped Cheese Sandwich", is: "Chopped cheese-samloka" }
 date: 2026-08-08
-draft: true
 description: "Beef, onions and melted cheese in a hoagie roll."
 summary: "Beef, onions and melted cheese in a hoagie roll."
 prepTime: 30

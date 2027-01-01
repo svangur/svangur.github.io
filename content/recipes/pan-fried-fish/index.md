@@ -19,7 +19,7 @@ ingredients:
   - amount: 500
     unit: g
     name: { en: "Cod or haddock", is: "Þorskur eða ýsa" }
-    note: { en: "breaded, or up to 600 g", is: "í raspi, eða allt að 600 g" }
+    note: { en: "breaded, bought or homemade, or up to 600 g", is: "í raspi, keyptur eða heimagerður, eða allt að 600 g" }
   - amount: 500
     unit: g
     name: { en: "Potatoes", is: "Kartöflur" }

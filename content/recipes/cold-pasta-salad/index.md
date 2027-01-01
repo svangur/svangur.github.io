@@ -61,7 +61,7 @@ ingredients:
   - name: { en: "Fresh basil", is: "Fersk basilíka" }
     note: { en: "a good handful", is: "vænn slatti" }
 steps:
-  - text: { en: "Cook the pasta, chicken and bacon and let them cool. Cut the chicken and bacon into pieces.", is: "Sjóðið pastað, eldið kjúklinginn og beikonið og látið kólna. Skerið kjúklinginn og beikonið í bita." }
+  - text: { en: "Cook the pasta. Fry the chicken in a pan until cooked through, and fry the bacon. Let everything cool. Cut the chicken and bacon into pieces.", is: "Sjóðið pastað. Steikið kjúklinginn á pönnu þar til hann er steiktur í gegn og steikið beikonið. Látið allt kólna. Skerið kjúklinginn og beikonið í bita." }
     photo: cold-pasta-salad-step1.jpg
   - text: { en: "Cut the peppers, celery, spring onions and olives into small pieces.", is: "Skerið paprikurnar, selleríið, vorlaukinn og ólífurnar í litla bita." }
     photo: cold-pasta-salad-step2.jpg

@@ -4,7 +4,7 @@ date: 2026-08-08
 description: "One with everything."
 summary: "One with everything."
 prepTime: 10
-cookTime: 30
+cookTime: 10
 servings: 1
 nutrition:
   calories: 447
@@ -41,7 +41,8 @@ ingredients:
     unit: g
     name: { en: "Remoulade", is: "Remúlaði" }
 steps:
-  - text: { en: "Heat the sausage and warm the bun.", is: "Hitið pylsuna og brauðið." }
+  - text: { en: "Heat the sausage in hot water for about 10 minutes, without letting it boil.", is: "Hitið pylsuna í heitu vatni í um 10 mínútur án þess að láta suðuna koma upp." }
+  - text: { en: "Warm the bun.", is: "Hitið brauðið." }
   - text: { en: "Put the sausage in the bun with the onions, ketchup, mustard and remoulade.", is: "Setjið pylsuna í brauðið með lauknum, tómatsósu, sinnepi og remúlaði." }
     photo: hot-dogs.jpg
 ---

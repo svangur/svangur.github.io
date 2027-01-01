@@ -3,6 +3,7 @@ name: { en: "Cheesy Beef Burrito", is: "Búrrító með nautahakki og osti" }
 date: 2026-08-08
 description: "Beef, cheese and chili mayo rolled up."
 summary: "Beef, cheese and chili mayo rolled up."
+servings: 3
 tags: [dinner, beef, handheld]
 ingredients:
   - amount: 500

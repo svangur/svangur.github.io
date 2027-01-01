@@ -1,7 +1,6 @@
 ---
 name: { en: "Creamy Bacon Pasta", is: "Beikonpasta með paprikusmurosti" }
 date: 2026-08-08
-draft: true
 description: "Bacon, paprika cream cheese and parmesan."
 summary: "Bacon, paprika cream cheese and parmesan."
 servings: 2

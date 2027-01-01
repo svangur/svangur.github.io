@@ -36,7 +36,11 @@ ingredients:
   - amount: 10
     unit: g
     name: { en: "Olive oil", is: "Ólífuolía" }
-  - name: { en: "Spices", is: "Krydd" }
+  - name: { en: "Cumin", is: "Broddkúmen" }
+  - name: { en: "Smoked paprika", is: "Reykt paprikuduft" }
+  - name: { en: "Garlic powder", is: "Hvítlauksduft" }
+  - name: { en: "Onion powder", is: "Laukduft" }
+  - name: { en: "Chili powder", is: "Chiliduft" }
   - name: { en: "Cabbage", is: "Hvítkál" }
   - name: { en: "Cucumber", is: "Gúrka" }
   - name: { en: "Tomato", is: "Tómatur" }
@@ -63,7 +67,7 @@ ingredients:
 steps:
   - text: { en: "Make the pico de gallo: chop the tomato, onion and coriander and mix with the lemon juice and a little salt.", is: "Búið til pico de gallo: Saxið tómat, lauk og kóríander og blandið saman við sítrónusafann og svolítið salt." }
   - text: { en: "Rinse the rice. Put it in a pot with salt and 1.5 ml of water for each gram of rice (300 ml). Bring to the boil, put the lid on, turn the heat down as low as it goes and simmer for 12 minutes. Leave for 2 minutes.", is: "Skolið hrísgrjónin. Setjið þau í pott með salti og 1,5 ml af vatni fyrir hvert gramm af hrísgrjónum (300 ml). Látið suðuna koma upp, setjið lokið á, lækkið hitann eins og hægt er og sjóðið í 12 mínútur. Látið standa í 2 mínútur." }
-  - text: { en: "Fry the beef in the oil and season it.", is: "Steikið hakkið í olíunni og kryddið það." }
+  - text: { en: "Fry the beef in the oil and season it with the spices and salt.", is: "Steikið hakkið í olíunni og kryddið það með kryddunum og salti." }
   - text: { en: "Stir in the tomato paste and fry for a few minutes.", is: "Hrærið tómatpúrrunni saman við og steikið í nokkrar mínútur." }
   - text: { en: "Add the sweetcorn and then the rice, and mix well.", is: "Bætið maísnum við og síðan hrísgrjónunum og blandið vel." }
   - text: { en: "Serve with the beans, sour cream, BBQ sauce, pico de gallo, cabbage, cucumber and tortilla chips.", is: "Berið fram með baununum, sýrðum rjóma, BBQ-sósu, pico de gallo, hvítkáli, gúrku og nachos-flögum." }
