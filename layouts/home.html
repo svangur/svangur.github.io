@@ -50,7 +50,7 @@
     <a class="pcard" href="{{ $p.RelPermalink }}" data-k="{{ delimit ($p.Params.tags | default slice) " " }}" data-m="{{ .t }}" data-p="{{ $p.Params.nutrition.protein | default 0 }}" data-s="{{ partial "functions/words.html" (partial "functions/title.html" $p) }} | {{ $p.File.ContentBaseName }}{{ range .v }}{{ with .Params.version }} | {{ partial "functions/words.html" .label }}{{ end }}{{ range partial "functions/flat-ingredients.html" . }} | {{ .words }}{{ end }}{{ end }}">
       {{- partial "plate.html" (dict "page" $p "sizes" "(min-width:860px) 260px, 45vw") }}
       <h3>{{ partial "functions/text.html" (partial "functions/title.html" $p) }}</h3>
-      <p>{{ if $p.Draft }}Draft{{ else if .t }}{{ .t }} min{{ else if .steps }}Time not noted{{ else if $p.Params.ingredients }}Ingredients only{{ else if $p.Params.source }}Saved to try{{ else }}Not written down yet{{ end }}{{ if gt (len .v) 1 }}, {{ len .v }} versions{{ end }}</p>
+      <p>{{ if $p.Draft }}Draft{{ else if .t }}{{ .t }} min{{ else if .steps }}Time not noted{{ else if $p.Params.ingredients }}Ingredients only{{ else if $p.Params.source }}Saved to try{{ else }}Not written down yet{{ end }}{{ if gt (len .v) 1 }}, {{ len .v }} versions{{ end }}{{ if $p.Params.incomplete }}<span class="unfin">Not finished yet</span>{{ end }}</p>
     </a>
   {{- end }}
   </div>

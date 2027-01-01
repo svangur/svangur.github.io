@@ -13,6 +13,7 @@
 {{- end }}
 {{- range $k, $v := $sec }}{{ if not (in (slice "instructions" "photos" "tips") $k) }}{{ errorf "%s: unknown section %q. Use Instructions, Photos and Tips." $.File.Path $k }}{{ end }}{{ end }}
 {{- $steps := replaceRE `<li>(.+?)</li>` "<li><p>$1</p></li>" ($sec.instructions | default "") }}
+{{- if and $sec.instructions .Params.steps }}{{ errorf "%s: steps are both in the front matter and under ## Instructions. Use one" .File.Path }}{{ end }}
 {{- with .Params.steps }}{{ $steps = partial "steps.html" $ }}{{ end }}
 {{- $both := findRE `lang="?is` (printf "%s%s" (partial "functions/text.html" (partial "functions/title.html" .)) $steps) 1 }}
 <main class="recipe" data-slug="{{ .File.ContentBaseName }}" data-title="{{ $title }}" data-servings="{{ .Params.servings | default 1 }}">
@@ -22,6 +23,7 @@
     <div>
       <h1>{{ partial "functions/text.html" (partial "functions/title.html" .) }}</h1>
       {{- partial "versions.html" . }}
+      {{- if .Params.incomplete }}<p class="unfin">Not finished yet</p>{{ end }}
       {{- with .Description }}<p class="sub">{{ partial "functions/text.html" . }}</p>{{ end }}
       {{- if or $total $n.calories $n.protein }}
       <div class="facts">
@@ -48,7 +50,7 @@
     </div>
     {{- with .Params.mealprep }}
     <div class="panel"><h2>Leftovers</h2><dl class="rows">
-      {{- range slice (slice "yields" "Makes") (slice "fridge" "Fridge") (slice "freezer" "Freezer") (slice "reheat" "Reheat") }}{{ $r := . }}{{ with index $.Params.mealprep (index . 0) }}<div><dt>{{ index $r 1 }}</dt><dd>{{ . }}</dd></div>{{ end }}{{ end }}
+      {{- range slice (slice "yields" "Makes") (slice "fridge" "Fridge") (slice "freezer" "Freezer") (slice "reheat" "Reheat") }}{{ $r := . }}{{ with index $.Params.mealprep (index . 0) }}<div><dt>{{ index $r 1 }}</dt><dd>{{ partial "functions/text.html" . }}</dd></div>{{ end }}{{ end }}
     </dl></div>
     {{- end }}
     {{- if $n }}
@@ -68,7 +70,9 @@
     <p class="todo">{{ if .Params.source }}No steps written down here yet. The original recipe has them.{{ else }}No steps written down for this one yet.{{ end }}</p>
     {{- end }}
     {{- with .Params.source }}{{ if not (findRE `^https?://` .) }}<p class="mute">From {{ . }}</p>{{ else if not (in . "://svangur.github.io") }}<p><a class="src" href="{{ . }}" target="_blank" rel="noopener noreferrer">{{ partial "icon.html" "link" }}{{ if findRE `youtu` . }}Watch the video{{ else }}See the original recipe{{ end }}</a></p>{{ end }}{{ end }}
+    {{- if and $sec.tips .Params.tips }}{{ errorf "%s: tips are both in the front matter and under ## Tips. Use one" .File.Path }}{{ end }}
     {{- with $sec.tips }}<div class="tips"><h2>Tips</h2>{{ . | safeHTML }}</div>{{ end }}
+    {{- with .Params.tips }}<div class="tips"><h2>Tips</h2><ul>{{ range . }}<li>{{ partial "functions/text.html" . }}</li>{{ end }}</ul></div>{{ end }}
     {{- with $sec.photos }}<div class="photos"><h2>Photos</h2><div>{{ . | safeHTML }}</div></div>{{ end }}
     {{- $more := slice }}{{ range site.Params.moods }}{{ if in ($.Params.tags | default slice) .key }}{{ $more = $more | append . }}{{ end }}{{ end }}
     {{- with $more }}<nav class="more" aria-label="More like this"><h2>More like this</h2>{{ range . }}<a class="pill" href="{{ site.Home.RelPermalink }}?mood={{ .key }}">{{ .name }}</a>{{ end }}</nav>{{ end }}

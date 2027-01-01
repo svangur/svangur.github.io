@@ -128,6 +128,19 @@ format and the rules are in [docs/hq-recipes.md](docs/hq-recipes.md). A recipe
 written by hand can use the same fields, without the `origin` line. That also goes
 for `version`, which puts versions of a dish together.
 
+A recipe written by hand in that shape can also have these, each in two languages
+if you like, such as `{ en: "...", is: "..." }`:
+
+- `tips:` is a list. Use it instead of `## Tips`, which has only one language.
+- `mealprep:` takes both languages in each line.
+
+`description` and `summary` only take plain text in one language. Steps are either
+in `steps:` or under `## Instructions`, never both.
+
+**Not finished**: `incomplete: true` puts a "Not finished yet" label on the recipe and
+its card. Take the line out when the recipe is complete. Keep what is missing out of
+the file, since everyone can read it here. HQ never sends this.
+
 ## The front page
 
 - **Mood buttons** are listed in `hugo.toml` under `params.moods`. Most of them

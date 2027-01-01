@@ -30,5 +30,5 @@ the recipe as a rich result (photo, cook time, calories) in search. */ -}}
 {{- with .Params.cover.image }}{{ with $.Resources.Get . }}{{ $schema = merge $schema (dict "image" (.Resize "1200x q75").Permalink) }}{{ end }}{{ end }}
 {{- $steps := slice }}{{ range .Params.steps }}{{ $steps = $steps | append (partial "functions/plain.html" .text) }}{{ end }}
 {{- with $steps }}{{ $schema = merge $schema (dict "recipeInstructions" .) }}{{ end }}
-{{- with .Plain }}{{ $schema = merge $schema (dict "recipeInstructions" (. | htmlUnescape | chomp)) }}{{ end }}
+{{- with and (not $steps) .Plain }}{{ $schema = merge $schema (dict "recipeInstructions" (. | htmlUnescape | chomp)) }}{{ end }}
 <script type="application/ld+json">{{ $schema | jsonify | safeJS }}</script>
